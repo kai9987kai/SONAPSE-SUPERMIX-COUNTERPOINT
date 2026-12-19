@@ -1,0 +1,270 @@
+{
+  "files": 8210,
+  "seeds": 2048,
+  "distinct": 24,
+  "model_slots": 286720,
+  "locked_groups": 112640,
+  "validation_replays": 57344,
+  "panels": {
+    "scan": {
+      "winner": "myopic",
+      "peak": {
+        "1": {
+          "strict": false,
+          "consistent": true,
+          "informative": 334,
+          "win_share": 1.0,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": 0.9910708455031754
+        },
+        "2": {
+          "strict": false,
+          "consistent": true,
+          "informative": 287,
+          "win_share": 1.0,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": 0.9896161962807842
+        }
+      },
+      "consistent": true,
+      "strict": false,
+      "promotion": false
+    },
+    "fixture": {
+      "winner": "myopic",
+      "peak": {
+        "1": {
+          "strict": false,
+          "consistent": true,
+          "informative": 490,
+          "win_share": 1.0,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": 0.9939049115423153
+        },
+        "2": {
+          "strict": false,
+          "consistent": true,
+          "informative": 487,
+          "win_share": 1.0,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": 0.9938674801595957
+        }
+      },
+      "consistent": true,
+      "strict": false,
+      "promotion": false
+    },
+    "open": {
+      "winner": "myopic",
+      "peak": {
+        "1": {
+          "strict": false,
+          "consistent": false,
+          "informative": 168,
+          "win_share": 1.0,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": 0.9823263049491539
+        },
+        "2": {
+          "strict": false,
+          "consistent": true,
+          "informative": 243,
+          "win_share": 1.0,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": 0.9877475635581704
+        }
+      },
+      "consistent": false,
+      "strict": false,
+      "promotion": false
+    },
+    "burst": {
+      "winner": "myopic",
+      "peak": {
+        "1": {
+          "strict": false,
+          "consistent": false,
+          "informative": 63,
+          "win_share": 1.0,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": 0.9535615485160618
+        },
+        "2": {
+          "strict": false,
+          "consistent": false,
+          "informative": 155,
+          "win_share": 1.0,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": 0.9808582698912317
+        }
+      },
+      "consistent": false,
+      "strict": false,
+      "promotion": false
+    },
+    "static": {
+      "winner": "peak",
+      "peak": {
+        "1": {
+          "strict": false,
+          "consistent": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": null
+        },
+        "2": {
+          "strict": false,
+          "consistent": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": null
+        }
+      },
+      "consistent": false,
+      "strict": false,
+      "promotion": false
+    },
+    "shuffled": {
+      "winner": "peak",
+      "peak": {
+        "1": {
+          "strict": false,
+          "consistent": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": null
+        },
+        "2": {
+          "strict": false,
+          "consistent": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": null
+        }
+      },
+      "consistent": false,
+      "strict": false,
+      "promotion": false
+    },
+    "cold": {
+      "winner": "peak",
+      "peak": {
+        "1": {
+          "strict": false,
+          "consistent": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": null
+        },
+        "2": {
+          "strict": false,
+          "consistent": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0014616905873806388,
+          "win_lower95": null
+        }
+      },
+      "consistent": false,
+      "strict": false,
+      "promotion": false
+    }
+  },
+  "common_predictor_recomputed": true,
+  "peak_splits_checked": true,
+  "entropy_splits_checked": true,
+  "focal_same_or_exact": {
+    "scan": {
+      "1": {
+        "unchanged": 1714,
+        "repaired": 334,
+        "both_exact": 0
+      },
+      "2": {
+        "unchanged": 1761,
+        "repaired": 287,
+        "both_exact": 0
+      }
+    },
+    "fixture": {
+      "1": {
+        "unchanged": 1558,
+        "repaired": 490,
+        "both_exact": 0
+      },
+      "2": {
+        "unchanged": 1561,
+        "repaired": 487,
+        "both_exact": 0
+      }
+    },
+    "open": {
+      "1": {
+        "unchanged": 1880,
+        "repaired": 168,
+        "both_exact": 0
+      },
+      "2": {
+        "unchanged": 1805,
+        "repaired": 243,
+        "both_exact": 0
+      }
+    },
+    "burst": {
+      "1": {
+        "unchanged": 1985,
+        "repaired": 63,
+        "both_exact": 0
+      },
+      "2": {
+        "unchanged": 1893,
+        "repaired": 155,
+        "both_exact": 0
+      }
+    },
+    "static": {
+      "1": {
+        "unchanged": 2048,
+        "repaired": 0,
+        "both_exact": 0
+      },
+      "2": {
+        "unchanged": 2048,
+        "repaired": 0,
+        "both_exact": 0
+      }
+    },
+    "shuffled": {
+      "1": {
+        "unchanged": 2048,
+        "repaired": 0,
+        "both_exact": 0
+      },
+      "2": {
+        "unchanged": 2048,
+        "repaired": 0,
+        "both_exact": 0
+      }
+    },
+    "cold": {
+      "1": {
+        "unchanged": 2048,
+        "repaired": 0,
+        "both_exact": 0
+      },
+      "2": {
+        "unchanged": 2048,
+        "repaired": 0,
+        "both_exact": 0
+      }
+    }
+  },
+  "intervals_recomputed": false,
+  "binomial_bounds_recomputed": true,
+  "locked_source": "independent stepwise replay including tick accuracy"
+}

@@ -1,6 +1,6 @@
 "use strict";
 
-const editions = {3: "frontier", 4: "focus", 5: "pinpoint", 6: "horizon"};
+const editions = {3: "frontier", 4: "focus", 5: "pinpoint", 6: "horizon", 7: "prism"};
 function startLab(data, preset) {
   const E = LiveEngine;
   const $ = id => document.getElementById(id);
@@ -211,7 +211,7 @@ function startLab(data, preset) {
   function mount() {
     const {run, cfg} = view;
     if (data.version >= 5) {
-      const panels = data.version === 6 ? globalThis.CP_MODELS_V6.panels : globalThis.CP_MODELS_V5;
+      const panels = data.version >= 6 ? globalThis["CP_MODELS_V" + data.version].panels : globalThis.CP_MODELS_V5;
       const keys = Object.keys(panels);
       const panel = keys[(keys.indexOf(data.panel)+1)%keys.length];
       const peer = panels[panel].arms.includes(cfg.peer) ? cfg.peer : panels[panel].arms[1];
@@ -493,7 +493,7 @@ function startLab(data, preset) {
     else $("compare").scrollIntoView({block:"center"});
   }
   window.addEventListener("hashchange", () => {
-    if (preset || /^#v[3456]=/.test(location.hash)) location.reload();
+    if (preset || /^#v[34567]=/.test(location.hash)) location.reload();
     else linked();
   });
   linked();
@@ -505,7 +505,7 @@ function labFailure(error) {
 }
 
 // Load only the requested edition's controller library.
-const editionHash = /^#v([3456])=/.exec(location.hash);
+const editionHash = /^#v([34567])=/.exec(location.hash);
 if (editionHash) {
   const version = Number(editionHash[1]);
   const script = document.createElement("script");
@@ -517,18 +517,18 @@ if (editionHash) {
       const library = globalThis["CP_MODELS_V" + version];
       const preset = location.hash.slice(4).split(",");
       const panel = version >= 5 ? preset.pop() : null;
-      const panels = version === 6 ? library.panels : library;
+      const panels = version >= 6 ? library.panels : library;
       if (version >= 5 && (!panel || !Object.hasOwn(panels,panel))) throw Error("Invalid V" + version + " panel.");
       const data = panel ? panels[panel] : library;
       if (panel && data?.panel !== panel) throw Error("Mismatched V" + version + " panel.");
       if (data?.version !== version || !data.receipt) throw Error("Mismatched controller library.");
-      const bytes = (version === 6 ? library.tables : data.tables).map(x => Array.from(atob(x), c => c.charCodeAt(0)));
+      const bytes = (version >= 6 ? library.tables : data.tables).map(x => Array.from(atob(x), c => c.charCodeAt(0)));
       data.reference = bytes[data.reference];
       for (const seed of data.seeds) for (const b of data.budgets) {
         const row = data.models[seed][b];
         for (const arm of data.arms) row[arm] = bytes[row[arm]];
       }
-      if (version === 6) {
+      if (version >= 6) {
         // Archived links reuse these exact tables. Imported files must
         // still supply and match every controller byte in readReplay().
         for (const saved of Object.values(data.archived)) {

@@ -1,5 +1,15 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V7 · Can Targeted beat Peak with the same predictor?
+
+**Yes when flag readings are scheduled. The unrestricted comparisons tied.** On Scan, Targeted scored **60.33% vs 44.02%** at one replay and **94.54% vs 80.53%** at two. The fixed-sensor replication gained 23.93 and 23.78 percentage points. Most seeds tied. No seed lost to Peak. Both scheduled panels passed the registered consistency test. The stricter all-seed and promotion tests failed. The simpler Myopic planner beat Targeted by 1.48 points at one Scan replay and tied at two.
+
+[Explore the results](demo/prism.html) · [Replay seed 50002](demo/live.html?archive=handoff-50002-1-win#v7=50002,1,peak,scan) · [Inspect a loss to Myopic](examples/v7/scan-loss/questions.csv) · [Full verdict](VERDICT-v7.md) · [Reproduce](REPRODUCE.md)
+
+* Each replay buys two terminal replies. The [planner](docs/v7-planning.md) accounts for which measurements will be available later and protects Peak's predictions for each leading candidate. Both use the same V5 predictor and 476-byte controller format. This guarantee assumes a deterministic device from the leading family.
+* The [registered test](PROTOCOL-v7.md) uses 2,048 seeds, seven conditions and 112,640 new pairs across 22 families. The four [harder primary families](docs/v7-cohort.md) require at least eight active edits and eight adjacent inactive attempts per history. Every tick of both histories must be correct.
+* Follow all 24 leading assignments through each answer in [the inspector](docs/v7-viewer.md). Explore scheduled and unrestricted conditions, change the comparator, replay a held-out example or open the continuous [Live lab](demo/live.html#v7=50002,1,peak,scan). Earlier campaigns and dashboards remain available below.
+
 ## V6 · Can Targeted beat Entropy with the same predictor?
 
 **Yes on the familiar and shuffled calibration tasks at both one and two replays.** With one initial reading per command, Targeted scored 40.08% versus 18.56% after one replay and 94.34% versus 67.87% after two. When four command bindings changed at random, the gains were 10.66 and 16.89 percentage points. These results passed the registered consistency test. Most seeds tied, so the historical 80% strict-win test failed.

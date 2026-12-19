@@ -1,5 +1,33 @@
 # Reproduction and resumption
 
+## V7 · Scheduled replay with Peak
+
+From the project root use CPython 3.12 and the pinned NumPy version used for V6. Keep LF endings. [The registered schedule](PROTOCOL-v7.md) fixes the seven panels, all training seeds, data generation and assessment. The first command checks the existing seal and exits. Full verification regenerates each decision from recorded terminal replies, verifies canonical model bytes, regenerates the histories, rescores all cases and recomputes the paired intervals. The [independent audit](docs/v7-audit.md) implements the predictor separately and checks each input tick. The [identification solver](docs/v7-planning.md) needs only the configuration.
+
+~~~sh
+python -B -m prism run --out runs/v7
+python -B tools/audit_prism.py --run runs/v7
+python -B -m prism verify --run runs/v7
+python -B -m prism verify --run runs/v7-dev
+python -B -m tools.prism_bounds
+python -B -m unittest discover -s tests
+python -B -m tools.check_prism
+~~~
+
+The browser check uses Playwright and Chromium. Open [the dashboard](demo/prism.html) directly or serve the demo folder locally as below. The [viewer guide](docs/v7-viewer.md) covers controller filters, leading assignments and archived live replay. To run another copy use `python -B -m prism develop --out build/v7-dev` and `python -B -m prism run --out build/v7-repeat`. Resume with the same directory. Repetitions use the same registered cases. The [existing freeze](configs/freeze-v7.json) binds the original development receipt.
+
+~~~sh
+python -B -m tools.prism_report --run runs/v7 --out build/v7-report
+python -B -m tools.publish_local_v7 --run runs/v7 --demo build/v7-assets
+python -B -m tools.prism_export --panel scan --seed 50001 --budget 1 --peer peak --cell handoff --pair 1 --out build/v7-pair
+python -B -m tools.native_prism --run runs/v7 --native runs/v2-arm64 --out build/v7-arm64.json
+python -B -m tools.native_prism --run runs/v7 --native runs/v2-x64 --out build/v7-x64.json
+~~~
+
+Choose an empty pair output folder. Replace the pair selector with `--cell primary --find win` for a seed with a Targeted-only success or `--find loss` for a peer-only success. The native commands require the [matching Windows builds](docs/v2-native.md). They check every Targeted and Peak slot at both focal budgets under canonical and R1 event order.
+
+The [configuration](configs/prism-v7.json) fixes storage order. Each seed has a checkpoint, costs, a compressed record of common and purchased labels, and 140 consecutive 476-byte CPT1 tables in panel, budget and method order. Use `ids.json` to look up a table by panel, seed, budget and method. Each zero-based ID indexes `tables.bin`, `scores.json.gz` and `products.json`. Unpack `cases.gz` as signed int8 with shape (24, 112640, 2, 2). The last axis stores terminal answer and first error tick, with −1 for a clean history. The final four families are the primary endpoint.
+
 ## V6 · Planning with a fixed predictor
 
 Run from the root with CPython 3.12.10 and NumPy 2.4.3. Preserve LF line endings and keep the V2–V5 evidence folders. Open [the dashboard](demo/horizon.html) directly, or use `python -m http.server 8794 --bind 127.0.0.1 --directory demo` and visit [Horizon](http://127.0.0.1:8794/horizon.html). The [viewer guide](docs/v6-viewer.md) covers the five panels, surviving programs, question logs and Live lab handoff.

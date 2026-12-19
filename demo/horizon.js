@@ -2,15 +2,15 @@
 
 // Horizon shares one question dictionary and one verified score registry
 // across all panels. Collapse identical content, never training seeds.
-function showHorizon({panels,families,vocabulary,scores,exact}) {
-  const fixed = "entropy";
+function showHorizon({panels,families,vocabulary,scores,exact}, options = {}) {
+  const fixed = options.fixed || "entropy";
   const shared = {};
   for (const [name,panel] of Object.entries(panels)) {
     Object.assign(panel,{scores,exact});
     shared[name] = panel.common;
   }
   const $ = id => document.getElementById(id);
-  const descriptions = {
+  const descriptions = options.descriptions || {
     targeted:"Plans through four answers to separate the most probable programs. Breaks ties by favoring solutions recoverable by simulated Entropy.",
     entropy:"Greedy weighted Gini disagreement over the same program candidates and weights.",
     previous:"V5 Targeted. Maximizes the expected mass of the most probable program after two answers.",
@@ -37,17 +37,18 @@ function showHorizon({panels,families,vocabulary,scores,exact}) {
   function trials(card,r,add) {
     const row = add(card,"div","","trials");
     add(row,"span","Seed–pair trials solved by one method only");
-    for (const [label,key,cls] of [["Targeted","only_targeted","pos"],["Entropy","only_baseline","neg"]]) {
+    for (const [label,key,cls] of [["Targeted","only_targeted","pos"],[fixed[0].toUpperCase()+fixed.slice(1),"only_baseline","neg"]]) {
       add(row,"strong",label + " " + r[key].toLocaleString("en-US"),cls);
     }
   }
 
   function summary(data,{reset,add,pp,tone,title}) {
-    const role = {calibration:"Primary comparison",shuffled:"Binding check",cold:"Stress test",
+    const role = options.role || {calibration:"Primary comparison",shuffled:"Binding check",cold:"Stress test",
       standard:"Historical comparison",lean:"Historical comparison"};
     $("panelNote").replaceChildren();
     add($("panelNote"),"strong",role[data.panel] + " · ");
     $("panelNote").append(data.description);
+    options.onPanel?.(data,{reset,add,pp,tone,title});
     const grid = $("familyGrid");
     grid.replaceChildren();
     const gain = (b,c) => data.contrast[b][fixed].by_cell[c];
@@ -109,7 +110,8 @@ function showHorizon({panels,families,vocabulary,scores,exact}) {
       return " Only the bracketed command uses the device binding. Other events use fixed calibration inputs. " +
         "Recorded binding for this seed · " + map.join(" · ") + ".";
     },
-    rule:"A result robust to binding changes requires consistency in both Calibration and Shuffled. " +
+    ...options,
+    rule:options.rule || "A result robust to binding changes requires consistency in both Calibration and Shuffled. " +
       (panels.calibration.decision.consistent && panels.shuffled.decision.consistent
         ? "Both passed." : "That requirement was missed.") +
       " All panels reuse the same test pairs and training seeds."});

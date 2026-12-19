@@ -1,6 +1,6 @@
 "use strict";
 
-// V5 and V6 use the same per-seed explorer. The fixed decision, labels
+// V5 through V7 use the same per-seed explorer. The fixed decision, labels
 // and data schema are selected before rendering any interactive filters.
 function showPinpoint(library, experiment = {}) {
   const {fixed = "matched", version = 5} = experiment;
@@ -245,6 +245,7 @@ function showPinpoint(library, experiment = {}) {
 
   function render() {
     peer = $("peer").value;
+    experiment.controls?.(data,budget,peer);
     metric = $("metric").value;
     const task = $("task").value;
     tasks = task === "primary" ? core : task === "secondary" ? earlier() : [task];
@@ -333,7 +334,8 @@ function showPinpoint(library, experiment = {}) {
     const f = $("filter").value;
     for (const btn of document.querySelectorAll("#matrix button,#exactRows button"))
       btn.setAttribute("aria-pressed",btn.value === f);
-    visible = stats[budget].rows.filter((r,i) => f === "all" || f === r.result || f === r.eq ||
+    const extra = experiment.filter?.(f,data,budget);
+    visible = stats[budget].rows.filter((r,i) => extra ? extra(r.s) : f === "all" || f === r.result || f === r.eq ||
       (f === "inexact" && !exact(r.s,budget,"targeted")) || (f === "mixed" && mixed(r.s,budget)) ||
       (f === "unresolved" && !r.d && r.eq !== "both") ||
       f === stats[1].rows[i].result + "-" + stats[2].rows[i].result).sort((a,b) => a.d-b.d || a.s-b.s);
@@ -405,6 +407,7 @@ function showPinpoint(library, experiment = {}) {
     $("example").textContent = "Find a " + (side === "peer" ? title(peer) : "Targeted") + " win";
     ledger();
     experiment.trajectory?.(data,seed,budget,peer,{add,title});
+    experiment.inspect?.(data,seed,budget,peer,{add,title});
   }
 
   function ledger() {
@@ -415,7 +418,9 @@ function showPinpoint(library, experiment = {}) {
     if (!$("ledger").open) return;
     const prefix = shared[panel], csv = ["panel,seed,replays,peer,label,targeted_input,targeted_answer,peer_input,peer_answer"];
     const candidates = data.remaining?.[seed];
+    const menus = experiment.menusFor?.(data,seed);
     if (candidates) csv[0] += ",targeted_before,targeted_after,peer_before,peer_after";
+    if (menus) csv[0] += ",targeted_eligible,peer_eligible";
     const container = $("questions");
     container.replaceChildren();
     const head = add(container,"div","","question");
@@ -435,8 +440,10 @@ function showPinpoint(library, experiment = {}) {
           const [before,after] = candidates[a].slice(i,i+2);
           add(col,"small",before + " → " + after + " possible programs","remaining");
           line.push(before,after);
+          if (menus) add(col,"small",menus[a][i]+" eligible questions","remaining");
         }
       }
+      if (menus) line.push(menus.targeted[i],menus[peer][i]);
       csv.push(line.join(","));
     }
     $("ledgerNote").textContent = prefix + " shared labels came first. Shading marks " + diffs +
@@ -446,21 +453,31 @@ function showPinpoint(library, experiment = {}) {
   }
   function download(key, lines) {
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([lines.join("\r\n") + "\r\n"],{type:"text/csv;charset=utf-8"}));
+    const pieces = lines instanceof Blob ? [lines] : [lines.join("\r\n") + "\r\n"];
+    a.href = URL.createObjectURL(new Blob(pieces,{type:"text/csv;charset=utf-8"}));
     a.download = "counterpoint-v" + version + "-" + panel + "-" + key + "-" + data.receipt.slice(0,10) + ".csv";
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href),1000);
   }
   $("export").onclick = () => {
+    // The full panel can contain over a million rows. Keep only a small
+    // chunk of transient strings and let the browser manage the rest.
+    const parts = [];
     const csv = ["panel,seed,replays,labels,method,table_id,cell,groups,complete,successes,exact"];
+    const flush = () => {
+      if (csv.length) parts.push(new Blob([csv.join("\r\n") + "\r\n"]));
+      csv.length = 0;
+    };
     for (const s of data.seeds) for (const b of data.budgets) for (const a of data.arms) {
       const key = id(s,b,a);
       for (const c of data.cells) {
         const r = data.scores[key][c];
         csv.push([panel,s,b,labels(b),a,key,c,r.groups,r.complete,r.successes,+data.exact[key]].join(","));
+        if (csv.length >= 8192) flush();
       }
     }
-    download("scores",csv);
+    flush();
+    download("scores",new Blob(parts));
   };
   $("exportSeeds").onclick = () => {
     const csv = ["panel,seed,replays,peer,task,metric,targeted_fraction,baseline_fraction,gain_pp,first,second,exact_targeted,exact_peer"];
@@ -542,9 +559,10 @@ function showPinpoint(library, experiment = {}) {
   openPanel();
 }
 
-const horizon = document.body.dataset.edition === "6";
+const edition = document.body.dataset.edition;
 try {
-  if (horizon) showHorizon(globalThis.CP_HORIZON);
+  if (edition === "7") showPrism(globalThis.CP_PRISM);
+  else if (edition === "6") showHorizon(globalThis.CP_HORIZON);
   else showPinpoint(globalThis.CP_PINPOINT);
 }
 catch (error) {
@@ -552,6 +570,7 @@ catch (error) {
   const issue = document.getElementById("issue");
   issue.hidden = false;
   issue.textContent = "Cannot display this report. Check that " +
-    (horizon ? "horizon-data.js matches the current V6" : "pinpoint-data.js matches the current V5") + " campaign.";
+    (edition === "7" ? "prism-data.js matches the current V7" :
+     edition === "6" ? "horizon-data.js matches the current V6" : "pinpoint-data.js matches the current V5") + " campaign.";
   console.error(error);
 }
