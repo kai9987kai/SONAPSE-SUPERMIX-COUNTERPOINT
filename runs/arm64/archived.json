@@ -1,0 +1,15 @@
+{
+  "groups": 1152,
+  "episodes": 2016,
+  "extra_resets": 2016,
+  "ticks_per_view": 101856,
+  "controller": "6ba36f3705473a627d2a3efad943903cb8e3455b6349bf14eafd3d3e838afb6c",
+  "binary": "e295ffb9d879e7c231e11be6c07d978779578f170f4f9d02b01abe4e42b3c421",
+  "archive": "75f13db871f9b2588057130c705c9726712a2633334d1ff2daa8c1087b07d720",
+  "trace": "a4d02d4c174aa7356f5ad3cf3a7ec091f6a4e2d14ca0cd8cb03db01762e541b2",
+  "streams": {
+    "canonical": "fbe9d8f127317296f74599cae553dbe93b2d59b2acbbf6970afa754568765d8a",
+    "r0": "0df5c321df14663e4f4c91360da087ca2a34e159863223e24f0a94d32ba251f8",
+    "r1": "f5724bde465406b24e5dac020a2584544df77f7d336ea1147cdaac7fd52b08f4"
+  }
+}

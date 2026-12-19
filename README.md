@@ -1,0 +1,35 @@
+# SONAPSE × SUPERMIX COUNTERPOINT
+
+**A nine-state controller fits in 242 bytes. The proposed advantage of targeted replay failed its preregistered test.** Both targeted replay and the strongest matched learner solved 576 of 576 unseen pairs on each of five seeds. They produced identical tables. A two-register rule and exact search solved the task too.
+
+[Open the live offline demo](demo/index.html) · [Explore the results](demo/results.html) · [Read the verdict](VERDICT.md) · [Reproduce](REPRODUCE.md)
+
+## Try the failure
+
+Open `demo/index.html` directly in a browser. Both histories end with the same query. The controller remembers different writes through two ignored drafts and eight distractors. Click **Replay**, then **Merge memory states**. The second history now gives the wrong answer. Expand **Inspect controller bytes** to see the two bytes read at the current step. Nothing is written back.
+
+**Results** opens a separate view of the sealed campaign. Switch between the two held-out compositions, compare controller sizes and select a failed case. That panel is playback of recorded inputs, first-error positions and final answers. The first page executes the actual [seed 11 table](runs/v1/11/targeted.cpt) in JavaScript. Neither page uses a server.
+
+## Why keep the benchmark?
+
+A six-state compression still got every final answerable pair right. It answered only **139 of 288** missing-information probes correctly. After `SET_A0`, asking for B exposes one failure in two inputs. The certificate shows why exactly preserving all possible histories takes nine states. Its [independent checker](tools/verify_witness.py) uses only Python's standard library.
+
+~~~sh
+python -I -S tools/verify_witness.py
+python -I -S tools/audit_cases.py --run runs/v1
+~~~
+
+The second command checks the saved cases and replays every serialized table. Training and full neural replay need the [CPU environment](REPRODUCE.md). The prebuilt [Windows ARM64 runtime](runs/arm64/) has no Python dependency.
+
+## Map of the experiment
+
+| Question | Evidence |
+|---|---|
+| Exactly what could a controller see? | [Events and proof scope](docs/events.md), [generator](counterpoint/benchmark.py), [split manifest](data/manifest.json) |
+| What was fixed in advance? | [Protocol](PROTOCOL.md), [settings](configs/protocol-v1.json), [source freeze](configs/freeze-v1.json), [execution ledger](LEDGER.md) |
+| What did it learn? | [Training and replay](docs/method.md), [extraction](counterpoint/refine.py), [bounded synthesis](docs/synthesis.md) |
+| How did each trial turn out? | [Scores by seed](docs/scores.md), [all cell counts](docs/cells.csv), [paired contrast](runs/v1/contrast.json), [receipt](runs/v1/receipt.json) |
+| Can another process continue? | [C99 source](runtime/c99/controller.c), [encoding and restart](docs/runtime.md), [measurements](docs/footprint.md) |
+| How does this relate to previous work? | [Prior art](docs/prior-art.md), [portfolio review](docs/PORTFOLIO.md), [pins and licenses](docs/portfolio.json) |
+
+This is a local research prototype for deterministic synthetic streams. It uses supplied probes, supervised examples and explicit task conventions. It makes no priority, planning, general remapping or neural-host transfer claim. No portfolio code, model or dataset was bundled.

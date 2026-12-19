@@ -1,0 +1,264 @@
+{
+  "selected": "2026-12-19T15:19:16.935602+00:00",
+  "checkpoint_sha256": {
+    "11": "dd1f940a44c4102c038798897abfe6da11b1aaa8bc169afef8d96c03f6b6904a",
+    "29": "34d3c902208a7a80fdac5b815850085407a736541bd49b37d5c9c15c280bafb8",
+    "47": "588ef1f223c0e56fb420eaae9f754d444d931b68c0b1246763bb4239539feb10",
+    "71": "2e47d90acba47c86804f1a980e10beb393d9205a433c7e50376dc8b8cf48c76b",
+    "101": "c0910246c5e677b108b799f5daa6a127d10c4709a92475db3fe798af8ddd6481"
+  },
+  "choice": {
+    "comparator": "predictive",
+    "validation": {
+      "plain": [
+        0.3680555555555555,
+        0.5052083333333333
+      ],
+      "uniform": [
+        0.3986111111111111,
+        0.5888888888888889
+      ],
+      "predictive": [
+        1.0,
+        1.0
+      ]
+    },
+    "by_seed": [
+      {
+        "plain": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 92,
+            "correct": 207,
+            "trials": 576,
+            "abstain": 296,
+            "ticks": 28416,
+            "tick_correct": 28047,
+            "teacher_agree": 207,
+            "teacher_tick_agree": 28047,
+            "perfect_traces": 207
+          }
+        },
+        "uniform": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 92,
+            "correct": 281,
+            "trials": 576,
+            "abstain": 200,
+            "ticks": 28416,
+            "tick_correct": 28121,
+            "teacher_agree": 281,
+            "teacher_tick_agree": 28121,
+            "perfect_traces": 281
+          }
+        },
+        "predictive": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 288,
+            "correct": 576,
+            "trials": 576,
+            "abstain": 0,
+            "ticks": 28416,
+            "tick_correct": 28416,
+            "teacher_agree": 576,
+            "teacher_tick_agree": 28416,
+            "perfect_traces": 576
+          }
+        }
+      },
+      {
+        "plain": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 140,
+            "correct": 428,
+            "trials": 576,
+            "abstain": 100,
+            "ticks": 28416,
+            "tick_correct": 28268,
+            "teacher_agree": 428,
+            "teacher_tick_agree": 28268,
+            "perfect_traces": 428
+          }
+        },
+        "uniform": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 114,
+            "correct": 402,
+            "trials": 576,
+            "abstain": 100,
+            "ticks": 28416,
+            "tick_correct": 28242,
+            "teacher_agree": 402,
+            "teacher_tick_agree": 28242,
+            "perfect_traces": 402
+          }
+        },
+        "predictive": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 288,
+            "correct": 576,
+            "trials": 576,
+            "abstain": 0,
+            "ticks": 28416,
+            "tick_correct": 28416,
+            "teacher_agree": 576,
+            "teacher_tick_agree": 28416,
+            "perfect_traces": 576
+          }
+        }
+      },
+      {
+        "plain": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 114,
+            "correct": 402,
+            "trials": 576,
+            "abstain": 100,
+            "ticks": 28416,
+            "tick_correct": 28242,
+            "teacher_agree": 402,
+            "teacher_tick_agree": 28242,
+            "perfect_traces": 402
+          }
+        },
+        "uniform": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 114,
+            "correct": 328,
+            "trials": 576,
+            "abstain": 200,
+            "ticks": 28416,
+            "tick_correct": 28168,
+            "teacher_agree": 328,
+            "teacher_tick_agree": 28168,
+            "perfect_traces": 328
+          }
+        },
+        "predictive": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 288,
+            "correct": 576,
+            "trials": 576,
+            "abstain": 0,
+            "ticks": 28416,
+            "tick_correct": 28416,
+            "teacher_agree": 576,
+            "teacher_tick_agree": 28416,
+            "perfect_traces": 576
+          }
+        }
+      },
+      {
+        "plain": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 92,
+            "correct": 209,
+            "trials": 576,
+            "abstain": 296,
+            "ticks": 28416,
+            "tick_correct": 28049,
+            "teacher_agree": 209,
+            "teacher_tick_agree": 28049,
+            "perfect_traces": 209
+          }
+        },
+        "uniform": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 114,
+            "correct": 354,
+            "trials": 576,
+            "abstain": 100,
+            "ticks": 28416,
+            "tick_correct": 28194,
+            "teacher_agree": 354,
+            "teacher_tick_agree": 28194,
+            "perfect_traces": 354
+          }
+        },
+        "predictive": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 288,
+            "correct": 576,
+            "trials": 576,
+            "abstain": 0,
+            "ticks": 28416,
+            "tick_correct": 28416,
+            "teacher_agree": 576,
+            "teacher_tick_agree": 28416,
+            "perfect_traces": 576
+          }
+        }
+      },
+      {
+        "plain": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 92,
+            "correct": 209,
+            "trials": 576,
+            "abstain": 296,
+            "ticks": 28416,
+            "tick_correct": 28049,
+            "teacher_agree": 209,
+            "teacher_tick_agree": 28049,
+            "perfect_traces": 209
+          }
+        },
+        "uniform": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 140,
+            "correct": 331,
+            "trials": 576,
+            "abstain": 148,
+            "ticks": 28416,
+            "tick_correct": 28171,
+            "teacher_agree": 331,
+            "teacher_tick_agree": 28171,
+            "perfect_traces": 331
+          }
+        },
+        "predictive": {
+          "bytes": 242,
+          "id": {
+            "groups": 288,
+            "successes": 288,
+            "correct": 576,
+            "trials": 576,
+            "abstain": 0,
+            "ticks": 28416,
+            "tick_correct": 28416,
+            "teacher_agree": 576,
+            "teacher_tick_agree": 28416,
+            "perfect_traces": 576
+          }
+        }
+      }
+    ]
+  }
+}

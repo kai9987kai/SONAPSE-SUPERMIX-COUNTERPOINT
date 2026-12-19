@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Counterpoint · Memory replay</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="controller.js"></script>
+  <script defer src="view.js"></script>
+</head>
+<body>
+  <header class="wrap masthead">
+    <div class="brand">
+      <svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true">
+        <path d="M4 7H14C23 7 21 25 31 25H40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+        <path d="M4 25H14C23 25 21 7 31 7H40" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+        <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
+        <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
+      </svg>
+      <strong>Counterpoint</strong>
+      <span class="byline">SONAPSE × SUPERMIX</span>
+    </div>
+    <a class="page-link" href="results.html">Results →</a>
+  </header>
+  <main class="wrap">
+    <noscript>Enable JavaScript to run the controller in this page.</noscript>
+    <div id="failure" role="alert" hidden></div>
+    <div id="viewer" hidden>
+      <div class="intro">
+        <div>
+          <h1>Did it keep the first bit?</h1>
+          <p>Two different writes, then 11 identical inputs. Follow each memory state to the final query.</p>
+        </div>
+        <label class="merge">
+          <span>Merge memory states<small id="mergeHint"></small></span>
+          <input type="checkbox" id="merge" role="switch" aria-label="Merge memory states">
+        </label>
+      </div>
+      <section class="console" aria-label="Calibration replay">
+        <div class="tape">
+          <div class="tape-title">
+            <span class="kicker" id="progress"></span>
+            <strong id="input"></strong>
+          </div>
+          <div id="events" aria-label="Select an event"></div>
+          <div class="brackets" aria-hidden="true">
+            <span>Cue</span><span>Drafts and delay</span><span>Probe</span>
+          </div>
+        </div>
+
+        <div class="tracks">
+          <article class="track">
+            <h2><span>History A</span><code>SET_A0</code></h2>
+            <div class="readouts">
+              <div><span class="kicker">Memory</span><strong class="state"></strong><small class="prior"></small></div>
+              <div><span class="kicker">Action</span><strong class="action"></strong><small class="expected"></small></div>
+            </div>
+          </article>
+          <article class="track">
+            <h2><span>History B</span><code>SET_A1</code></h2>
+            <div class="readouts">
+              <div><span class="kicker">Memory</span><strong class="state"></strong><small class="prior"></small></div>
+              <div><span class="kicker">Action</span><strong class="action"></strong><small class="expected"></small></div>
+            </div>
+          </article>
+        </div>
+
+        <div id="finding" role="status">
+          <span id="mark" aria-hidden="true"></span>
+          <div><strong id="result"></strong><p id="reason"></p></div>
+        </div>
+        <div class="controls">
+          <button id="play" type="button"></button>
+          <button id="back" type="button" title="Previous event (←)" aria-label="Previous event">
+            <svg viewBox="0 0 20 20"><path d="M13 4 7 10 13 16"/></svg>
+          </button>
+          <input type="range" id="seek" min="0" step="1" aria-label="Current event">
+          <button id="next" type="button" title="Next event (→)" aria-label="Next event">
+            <svg viewBox="0 0 20 20"><path d="M7 4 13 10 7 16"/></svg>
+          </button>
+          <button id="jump" type="button" title="Jump to the query (End)">Probe</button>
+          <select id="speed" aria-label="Playback speed">
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+          </select>
+        </div>
+      </section>
+
+      <aside class="shortcuts">
+        <span><kbd>Space</kbd> Play or pause</span>
+        <span><kbd>←</kbd> <kbd>→</kbd> Step</span>
+        <span><kbd>M</kbd> Toggle merge</span>
+      </aside>
+
+      <details>
+        <summary><span>Inspect controller bytes</span><code id="metadata"></code></summary>
+        <div class="artifact">
+          <p id="file"></p>
+          <p>These are the original CPT1 bytes. The merge redirects incoming transitions in this simulation only.</p>
+          <code id="digest"></code>
+          <p id="cells"></p>
+          <pre id="hex"></pre>
+        </div>
+      </details>
+      <footer>Calibration · The shortest distinguishing suffix after the writes is <code>QUERY_A</code>. Here both histories also receive two ignored drafts and eight distractors before the query.</footer>
+    </div>
+  </main>
+</body>
+</html>
