@@ -1,0 +1,552 @@
+{
+  "calibration": {
+    "1": {
+      "targeted": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 290
+      },
+      "entropy": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 290
+      },
+      "previous": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 290
+      },
+      "peak": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 292
+      },
+      "random": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 294
+      }
+    },
+    "2": {
+      "targeted": {
+        "labels": 85,
+        "unique": 84,
+        "ticks": 302
+      },
+      "entropy": {
+        "labels": 85,
+        "unique": 85,
+        "ticks": 301
+      },
+      "previous": {
+        "labels": 85,
+        "unique": 84,
+        "ticks": 302
+      },
+      "peak": {
+        "labels": 85,
+        "unique": 85,
+        "ticks": 303
+      },
+      "random": {
+        "labels": 85,
+        "unique": 85,
+        "ticks": 302
+      }
+    },
+    "4": {
+      "targeted": {
+        "labels": 89,
+        "unique": 88,
+        "ticks": 319
+      },
+      "entropy": {
+        "labels": 89,
+        "unique": 88,
+        "ticks": 319
+      },
+      "previous": {
+        "labels": 89,
+        "unique": 88,
+        "ticks": 319
+      },
+      "peak": {
+        "labels": 89,
+        "unique": 89,
+        "ticks": 320
+      },
+      "random": {
+        "labels": 89,
+        "unique": 89,
+        "ticks": 325
+      }
+    },
+    "8": {
+      "targeted": {
+        "labels": 97,
+        "unique": 94,
+        "ticks": 355
+      },
+      "entropy": {
+        "labels": 97,
+        "unique": 94,
+        "ticks": 355
+      },
+      "previous": {
+        "labels": 97,
+        "unique": 94,
+        "ticks": 355
+      },
+      "peak": {
+        "labels": 97,
+        "unique": 95,
+        "ticks": 356
+      },
+      "random": {
+        "labels": 97,
+        "unique": 97,
+        "ticks": 355
+      }
+    }
+  },
+  "shuffled": {
+    "1": {
+      "targeted": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 293
+      },
+      "entropy": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 290
+      },
+      "previous": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 293
+      },
+      "peak": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 292
+      },
+      "random": {
+        "labels": 83,
+        "unique": 83,
+        "ticks": 294
+      }
+    },
+    "2": {
+      "targeted": {
+        "labels": 85,
+        "unique": 85,
+        "ticks": 301
+      },
+      "entropy": {
+        "labels": 85,
+        "unique": 85,
+        "ticks": 301
+      },
+      "previous": {
+        "labels": 85,
+        "unique": 85,
+        "ticks": 301
+      },
+      "peak": {
+        "labels": 85,
+        "unique": 85,
+        "ticks": 303
+      },
+      "random": {
+        "labels": 85,
+        "unique": 85,
+        "ticks": 302
+      }
+    },
+    "4": {
+      "targeted": {
+        "labels": 89,
+        "unique": 89,
+        "ticks": 317
+      },
+      "entropy": {
+        "labels": 89,
+        "unique": 89,
+        "ticks": 317
+      },
+      "previous": {
+        "labels": 89,
+        "unique": 89,
+        "ticks": 317
+      },
+      "peak": {
+        "labels": 89,
+        "unique": 89,
+        "ticks": 320
+      },
+      "random": {
+        "labels": 89,
+        "unique": 89,
+        "ticks": 325
+      }
+    },
+    "8": {
+      "targeted": {
+        "labels": 97,
+        "unique": 96,
+        "ticks": 355
+      },
+      "entropy": {
+        "labels": 97,
+        "unique": 96,
+        "ticks": 355
+      },
+      "previous": {
+        "labels": 97,
+        "unique": 96,
+        "ticks": 355
+      },
+      "peak": {
+        "labels": 97,
+        "unique": 97,
+        "ticks": 356
+      },
+      "random": {
+        "labels": 97,
+        "unique": 97,
+        "ticks": 355
+      }
+    }
+  },
+  "cold": {
+    "1": {
+      "targeted": {
+        "labels": 74,
+        "unique": 74,
+        "ticks": 251
+      },
+      "entropy": {
+        "labels": 74,
+        "unique": 74,
+        "ticks": 250
+      },
+      "previous": {
+        "labels": 74,
+        "unique": 74,
+        "ticks": 250
+      },
+      "peak": {
+        "labels": 74,
+        "unique": 74,
+        "ticks": 253
+      },
+      "random": {
+        "labels": 74,
+        "unique": 74,
+        "ticks": 250
+      }
+    },
+    "2": {
+      "targeted": {
+        "labels": 76,
+        "unique": 76,
+        "ticks": 260
+      },
+      "entropy": {
+        "labels": 76,
+        "unique": 76,
+        "ticks": 260
+      },
+      "previous": {
+        "labels": 76,
+        "unique": 76,
+        "ticks": 262
+      },
+      "peak": {
+        "labels": 76,
+        "unique": 76,
+        "ticks": 262
+      },
+      "random": {
+        "labels": 76,
+        "unique": 76,
+        "ticks": 257
+      }
+    },
+    "4": {
+      "targeted": {
+        "labels": 80,
+        "unique": 79,
+        "ticks": 280
+      },
+      "entropy": {
+        "labels": 80,
+        "unique": 80,
+        "ticks": 282
+      },
+      "previous": {
+        "labels": 80,
+        "unique": 80,
+        "ticks": 282
+      },
+      "peak": {
+        "labels": 80,
+        "unique": 79,
+        "ticks": 280
+      },
+      "random": {
+        "labels": 80,
+        "unique": 79,
+        "ticks": 272
+      }
+    },
+    "8": {
+      "targeted": {
+        "labels": 88,
+        "unique": 87,
+        "ticks": 311
+      },
+      "entropy": {
+        "labels": 88,
+        "unique": 88,
+        "ticks": 310
+      },
+      "previous": {
+        "labels": 88,
+        "unique": 88,
+        "ticks": 310
+      },
+      "peak": {
+        "labels": 88,
+        "unique": 87,
+        "ticks": 311
+      },
+      "random": {
+        "labels": 88,
+        "unique": 87,
+        "ticks": 310
+      }
+    }
+  },
+  "standard": {
+    "1": {
+      "targeted": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 615
+      },
+      "entropy": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 615
+      },
+      "previous": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 615
+      },
+      "peak": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 615
+      },
+      "random": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 612
+      }
+    },
+    "2": {
+      "targeted": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 625
+      },
+      "entropy": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 625
+      },
+      "previous": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 625
+      },
+      "peak": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 625
+      },
+      "random": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 624
+      }
+    },
+    "4": {
+      "targeted": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 646
+      },
+      "entropy": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 646
+      },
+      "previous": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 646
+      },
+      "peak": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 646
+      },
+      "random": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 642
+      }
+    },
+    "8": {
+      "targeted": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 682
+      },
+      "entropy": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 682
+      },
+      "previous": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 682
+      },
+      "peak": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 682
+      },
+      "random": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 679
+      }
+    }
+  },
+  "lean": {
+    "1": {
+      "targeted": {
+        "labels": 101,
+        "unique": 100,
+        "ticks": 374
+      },
+      "entropy": {
+        "labels": 101,
+        "unique": 100,
+        "ticks": 374
+      },
+      "previous": {
+        "labels": 101,
+        "unique": 100,
+        "ticks": 374
+      },
+      "peak": {
+        "labels": 101,
+        "unique": 100,
+        "ticks": 374
+      },
+      "random": {
+        "labels": 101,
+        "unique": 100,
+        "ticks": 372
+      }
+    },
+    "2": {
+      "targeted": {
+        "labels": 103,
+        "unique": 102,
+        "ticks": 382
+      },
+      "entropy": {
+        "labels": 103,
+        "unique": 102,
+        "ticks": 382
+      },
+      "previous": {
+        "labels": 103,
+        "unique": 102,
+        "ticks": 382
+      },
+      "peak": {
+        "labels": 103,
+        "unique": 102,
+        "ticks": 382
+      },
+      "random": {
+        "labels": 103,
+        "unique": 102,
+        "ticks": 384
+      }
+    },
+    "4": {
+      "targeted": {
+        "labels": 107,
+        "unique": 106,
+        "ticks": 399
+      },
+      "entropy": {
+        "labels": 107,
+        "unique": 106,
+        "ticks": 399
+      },
+      "previous": {
+        "labels": 107,
+        "unique": 106,
+        "ticks": 399
+      },
+      "peak": {
+        "labels": 107,
+        "unique": 106,
+        "ticks": 399
+      },
+      "random": {
+        "labels": 107,
+        "unique": 106,
+        "ticks": 404
+      }
+    },
+    "8": {
+      "targeted": {
+        "labels": 115,
+        "unique": 114,
+        "ticks": 435
+      },
+      "entropy": {
+        "labels": 115,
+        "unique": 114,
+        "ticks": 435
+      },
+      "previous": {
+        "labels": 115,
+        "unique": 114,
+        "ticks": 435
+      },
+      "peak": {
+        "labels": 115,
+        "unique": 114,
+        "ticks": 435
+      },
+      "random": {
+        "labels": 115,
+        "unique": 114,
+        "ticks": 436
+      }
+    }
+  }
+}
