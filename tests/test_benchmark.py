@@ -14,7 +14,12 @@ class Benchmark(unittest.TestCase):
         self.assertEqual(a, generate("train"))
         audit({"train": a, "dev": b})
         with self.assertRaises(ValueError):
-            audit({"train": a, "again": a})
+            audit({"train": a, "dev": b[:-1]})
+        with self.assertRaises(ValueError):
+            from dataclasses import replace
+            audit({"dev": [replace(b[0], words=b[0].words * 2)] + b[1:]})
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            audit({"dev": [b[0], replace(b[0], index=1)] + b[2:]})
         views, scores = decode_views(b)
         self.assertEqual(views["canonical"], views["fit1"])
         self.assertLess(scores["blind1"]["correct"], scores["blind1"]["ticks"])

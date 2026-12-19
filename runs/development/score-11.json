@@ -1,0 +1,1521 @@
+{
+  "bytes": {
+    "rule": null,
+    "window4": null,
+    "all_edges": 242,
+    "gru": 4102,
+    "int8": 1054,
+    "ngram": 1341,
+    "plain": 242,
+    "plain_4": 112,
+    "plain_6": 164,
+    "predictive": 242,
+    "predictive_4": 112,
+    "predictive_6": 164,
+    "reactive": 10,
+    "reference": 242,
+    "shuffled": 1341,
+    "synthesis": 242,
+    "targeted": 242,
+    "targeted_4": 112,
+    "targeted_6": 164,
+    "teacher_all_edges": 242,
+    "teacher_plain": 242,
+    "teacher_predictive": 242,
+    "teacher_targeted": 242,
+    "teacher_uniform": 242,
+    "uniform": 242,
+    "uniform_4": 112,
+    "uniform_6": 164
+  },
+  "fits": {
+    "256": [
+      "all_edges",
+      "plain",
+      "plain_4",
+      "plain_6",
+      "predictive",
+      "predictive_4",
+      "predictive_6",
+      "reactive",
+      "reference",
+      "synthesis",
+      "targeted",
+      "targeted_4",
+      "targeted_6",
+      "teacher_all_edges",
+      "teacher_plain",
+      "teacher_predictive",
+      "teacher_targeted",
+      "teacher_uniform",
+      "uniform",
+      "uniform_4",
+      "uniform_6"
+    ],
+    "512": [
+      "all_edges",
+      "plain",
+      "plain_4",
+      "plain_6",
+      "predictive",
+      "predictive_4",
+      "predictive_6",
+      "reactive",
+      "reference",
+      "synthesis",
+      "targeted",
+      "targeted_4",
+      "targeted_6",
+      "teacher_all_edges",
+      "teacher_plain",
+      "teacher_predictive",
+      "teacher_targeted",
+      "teacher_uniform",
+      "uniform",
+      "uniform_4",
+      "uniform_6"
+    ],
+    "1024": [
+      "all_edges",
+      "plain",
+      "plain_4",
+      "plain_6",
+      "predictive",
+      "predictive_4",
+      "predictive_6",
+      "reactive",
+      "reference",
+      "synthesis",
+      "targeted",
+      "targeted_4",
+      "targeted_6",
+      "teacher_all_edges",
+      "teacher_plain",
+      "teacher_predictive",
+      "teacher_targeted",
+      "teacher_uniform",
+      "uniform",
+      "uniform_4",
+      "uniform_6"
+    ]
+  },
+  "aliases": {
+    "canonical": "canonical",
+    "known0": "canonical",
+    "known1": "canonical",
+    "fit0": "canonical",
+    "fit1": "canonical",
+    "blind1": "blind1"
+  },
+  "cells": {
+    "canonical": {
+      "rule": {
+        "id": {
+          "groups": 96,
+          "successes": 96,
+          "correct": 192,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 9376,
+          "teacher_agree": 165,
+          "teacher_tick_agree": 9329,
+          "perfect_traces": 192
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "window4": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 0,
+          "trials": 192,
+          "abstain": 192,
+          "ticks": 9376,
+          "tick_correct": 8220,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 8206,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 982,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 968,
+          "perfect_traces": 0
+        }
+      },
+      "all_edges": {
+        "id": {
+          "groups": 96,
+          "successes": 96,
+          "correct": 192,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 9376,
+          "teacher_agree": 165,
+          "teacher_tick_agree": 9329,
+          "perfect_traces": 192
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "gru": {
+        "id": {
+          "groups": 96,
+          "successes": 70,
+          "correct": 165,
+          "trials": 192,
+          "abstain": 2,
+          "ticks": 9376,
+          "tick_correct": 9329,
+          "teacher_agree": 192,
+          "teacher_tick_agree": 9376,
+          "perfect_traces": 152
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 12,
+          "correct": 12,
+          "trials": 24,
+          "abstain": 12,
+          "ticks": 1104,
+          "tick_correct": 1090,
+          "teacher_agree": 24,
+          "teacher_tick_agree": 1104,
+          "perfect_traces": 12
+        }
+      },
+      "int8": {
+        "id": {
+          "groups": 96,
+          "successes": 70,
+          "correct": 166,
+          "trials": 192,
+          "abstain": 1,
+          "ticks": 9376,
+          "tick_correct": 9330,
+          "teacher_agree": 191,
+          "teacher_tick_agree": 9375,
+          "perfect_traces": 153
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 9,
+          "correct": 9,
+          "trials": 24,
+          "abstain": 9,
+          "ticks": 1104,
+          "tick_correct": 1087,
+          "teacher_agree": 21,
+          "teacher_tick_agree": 1101,
+          "perfect_traces": 9
+        }
+      },
+      "ngram": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 46,
+          "trials": 192,
+          "abstain": 100,
+          "ticks": 9376,
+          "tick_correct": 8196,
+          "teacher_agree": 65,
+          "teacher_tick_agree": 8215,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 16,
+          "correct": 16,
+          "trials": 24,
+          "abstain": 16,
+          "ticks": 1104,
+          "tick_correct": 971,
+          "teacher_agree": 16,
+          "teacher_tick_agree": 971,
+          "perfect_traces": 0
+        }
+      },
+      "plain": {
+        "id": {
+          "groups": 96,
+          "successes": 34,
+          "correct": 75,
+          "trials": 192,
+          "abstain": 100,
+          "ticks": 9376,
+          "tick_correct": 9259,
+          "teacher_agree": 63,
+          "teacher_tick_agree": 9227,
+          "perfect_traces": 75
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "plain_4": {
+        "id": {
+          "groups": 96,
+          "successes": 20,
+          "correct": 49,
+          "trials": 192,
+          "abstain": 114,
+          "ticks": 9376,
+          "tick_correct": 8661,
+          "teacher_agree": 44,
+          "teacher_tick_agree": 8636,
+          "perfect_traces": 31
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1057,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1043,
+          "perfect_traces": 15
+        }
+      },
+      "plain_6": {
+        "id": {
+          "groups": 96,
+          "successes": 20,
+          "correct": 61,
+          "trials": 192,
+          "abstain": 100,
+          "ticks": 9376,
+          "tick_correct": 8637,
+          "teacher_agree": 55,
+          "teacher_tick_agree": 8615,
+          "perfect_traces": 40
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 19,
+          "correct": 19,
+          "trials": 24,
+          "abstain": 19,
+          "ticks": 1104,
+          "tick_correct": 1040,
+          "teacher_agree": 17,
+          "teacher_tick_agree": 1036,
+          "perfect_traces": 15
+        }
+      },
+      "predictive": {
+        "id": {
+          "groups": 96,
+          "successes": 96,
+          "correct": 192,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 9376,
+          "teacher_agree": 165,
+          "teacher_tick_agree": 9329,
+          "perfect_traces": 192
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "predictive_4": {
+        "id": {
+          "groups": 96,
+          "successes": 63,
+          "correct": 159,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 8177,
+          "teacher_agree": 137,
+          "teacher_tick_agree": 8141,
+          "perfect_traces": 1
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 7,
+          "correct": 7,
+          "trials": 24,
+          "abstain": 7,
+          "ticks": 1104,
+          "tick_correct": 929,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 922,
+          "perfect_traces": 0
+        }
+      },
+      "predictive_6": {
+        "id": {
+          "groups": 96,
+          "successes": 96,
+          "correct": 192,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 8544,
+          "teacher_agree": 165,
+          "teacher_tick_agree": 8503,
+          "perfect_traces": 56
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 11,
+          "correct": 11,
+          "trials": 24,
+          "abstain": 11,
+          "ticks": 1104,
+          "tick_correct": 963,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 956,
+          "perfect_traces": 4
+        }
+      },
+      "reactive": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 32,
+          "trials": 192,
+          "abstain": 128,
+          "ticks": 9376,
+          "tick_correct": 8042,
+          "teacher_agree": 51,
+          "teacher_tick_agree": 8045,
+          "perfect_traces": 1
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 16,
+          "correct": 16,
+          "trials": 24,
+          "abstain": 16,
+          "ticks": 1104,
+          "tick_correct": 956,
+          "teacher_agree": 16,
+          "teacher_tick_agree": 954,
+          "perfect_traces": 0
+        }
+      },
+      "reference": {
+        "id": {
+          "groups": 96,
+          "successes": 96,
+          "correct": 192,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 9376,
+          "teacher_agree": 165,
+          "teacher_tick_agree": 9329,
+          "perfect_traces": 192
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "shuffled": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 8,
+          "trials": 192,
+          "abstain": 176,
+          "ticks": 9376,
+          "tick_correct": 8004,
+          "teacher_agree": 10,
+          "teacher_tick_agree": 7990,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 959,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 945,
+          "perfect_traces": 0
+        }
+      },
+      "synthesis": {
+        "id": {
+          "groups": 96,
+          "successes": 96,
+          "correct": 192,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 9376,
+          "teacher_agree": 165,
+          "teacher_tick_agree": 9329,
+          "perfect_traces": 192
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "targeted": {
+        "id": {
+          "groups": 96,
+          "successes": 96,
+          "correct": 192,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 9376,
+          "teacher_agree": 165,
+          "teacher_tick_agree": 9329,
+          "perfect_traces": 192
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "targeted_4": {
+        "id": {
+          "groups": 96,
+          "successes": 63,
+          "correct": 159,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 8177,
+          "teacher_agree": 137,
+          "teacher_tick_agree": 8141,
+          "perfect_traces": 1
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 7,
+          "correct": 7,
+          "trials": 24,
+          "abstain": 7,
+          "ticks": 1104,
+          "tick_correct": 929,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 922,
+          "perfect_traces": 0
+        }
+      },
+      "targeted_6": {
+        "id": {
+          "groups": 96,
+          "successes": 96,
+          "correct": 192,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 8544,
+          "teacher_agree": 165,
+          "teacher_tick_agree": 8503,
+          "perfect_traces": 56
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 11,
+          "correct": 11,
+          "trials": 24,
+          "abstain": 11,
+          "ticks": 1104,
+          "tick_correct": 963,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 956,
+          "perfect_traces": 4
+        }
+      },
+      "teacher_all_edges": {
+        "id": {
+          "groups": 96,
+          "successes": 71,
+          "correct": 167,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 9351,
+          "teacher_agree": 178,
+          "teacher_tick_agree": 9342,
+          "perfect_traces": 167
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "teacher_plain": {
+        "id": {
+          "groups": 96,
+          "successes": 25,
+          "correct": 66,
+          "trials": 192,
+          "abstain": 100,
+          "ticks": 9376,
+          "tick_correct": 9250,
+          "teacher_agree": 72,
+          "teacher_tick_agree": 9236,
+          "perfect_traces": 66
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "teacher_predictive": {
+        "id": {
+          "groups": 96,
+          "successes": 77,
+          "correct": 173,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 9357,
+          "teacher_agree": 184,
+          "teacher_tick_agree": 9348,
+          "perfect_traces": 173
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "teacher_targeted": {
+        "id": {
+          "groups": 96,
+          "successes": 71,
+          "correct": 167,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 9351,
+          "teacher_agree": 178,
+          "teacher_tick_agree": 9342,
+          "perfect_traces": 167
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "teacher_uniform": {
+        "id": {
+          "groups": 96,
+          "successes": 25,
+          "correct": 88,
+          "trials": 192,
+          "abstain": 72,
+          "ticks": 9376,
+          "tick_correct": 9272,
+          "teacher_agree": 92,
+          "teacher_tick_agree": 9256,
+          "perfect_traces": 88
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "uniform": {
+        "id": {
+          "groups": 96,
+          "successes": 34,
+          "correct": 97,
+          "trials": 192,
+          "abstain": 72,
+          "ticks": 9376,
+          "tick_correct": 9281,
+          "teacher_agree": 83,
+          "teacher_tick_agree": 9247,
+          "perfect_traces": 97
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 24,
+          "correct": 24,
+          "trials": 24,
+          "abstain": 24,
+          "ticks": 1104,
+          "tick_correct": 1104,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1090,
+          "perfect_traces": 24
+        }
+      },
+      "uniform_4": {
+        "id": {
+          "groups": 96,
+          "successes": 34,
+          "correct": 118,
+          "trials": 192,
+          "abstain": 0,
+          "ticks": 9376,
+          "tick_correct": 8112,
+          "teacher_agree": 93,
+          "teacher_tick_agree": 8073,
+          "perfect_traces": 1
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 11,
+          "correct": 11,
+          "trials": 24,
+          "abstain": 11,
+          "ticks": 1104,
+          "tick_correct": 940,
+          "teacher_agree": 5,
+          "teacher_tick_agree": 932,
+          "perfect_traces": 0
+        }
+      },
+      "uniform_6": {
+        "id": {
+          "groups": 96,
+          "successes": 22,
+          "correct": 84,
+          "trials": 192,
+          "abstain": 84,
+          "ticks": 9376,
+          "tick_correct": 8742,
+          "teacher_agree": 71,
+          "teacher_tick_agree": 8715,
+          "perfect_traces": 25
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 19,
+          "correct": 19,
+          "trials": 24,
+          "abstain": 19,
+          "ticks": 1104,
+          "tick_correct": 1022,
+          "teacher_agree": 12,
+          "teacher_tick_agree": 1013,
+          "perfect_traces": 12
+        }
+      }
+    },
+    "blind1": {
+      "rule": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "window4": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 0,
+          "trials": 192,
+          "abstain": 64,
+          "ticks": 9376,
+          "tick_correct": 6318,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 6320,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 8,
+          "correct": 8,
+          "trials": 24,
+          "abstain": 8,
+          "ticks": 1104,
+          "tick_correct": 791,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 785,
+          "perfect_traces": 0
+        }
+      },
+      "all_edges": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "gru": {
+        "id": {
+          "groups": 96,
+          "successes": 4,
+          "correct": 24,
+          "trials": 192,
+          "abstain": 8,
+          "ticks": 9376,
+          "tick_correct": 6275,
+          "teacher_agree": 39,
+          "teacher_tick_agree": 6290,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "int8": {
+        "id": {
+          "groups": 96,
+          "successes": 3,
+          "correct": 22,
+          "trials": 192,
+          "abstain": 10,
+          "ticks": 9376,
+          "tick_correct": 6276,
+          "teacher_agree": 37,
+          "teacher_tick_agree": 6291,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "ngram": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 0,
+          "trials": 192,
+          "abstain": 64,
+          "ticks": 9376,
+          "tick_correct": 6318,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 6320,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 8,
+          "correct": 8,
+          "trials": 24,
+          "abstain": 8,
+          "ticks": 1104,
+          "tick_correct": 791,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 785,
+          "perfect_traces": 0
+        }
+      },
+      "plain": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "plain_4": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 23,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6341,
+          "teacher_agree": 38,
+          "teacher_tick_agree": 6356,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "plain_6": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 23,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6341,
+          "teacher_agree": 38,
+          "teacher_tick_agree": 6356,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "predictive": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "predictive_4": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 13,
+          "trials": 192,
+          "abstain": 41,
+          "ticks": 9376,
+          "tick_correct": 6331,
+          "teacher_agree": 11,
+          "teacher_tick_agree": 6329,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 4,
+          "correct": 4,
+          "trials": 24,
+          "abstain": 4,
+          "ticks": 1104,
+          "tick_correct": 787,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "predictive_6": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 8,
+          "trials": 192,
+          "abstain": 46,
+          "ticks": 9376,
+          "tick_correct": 6326,
+          "teacher_agree": 8,
+          "teacher_tick_agree": 6326,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 8,
+          "correct": 8,
+          "trials": 24,
+          "abstain": 8,
+          "ticks": 1104,
+          "tick_correct": 791,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 785,
+          "perfect_traces": 0
+        }
+      },
+      "reactive": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 0,
+          "trials": 192,
+          "abstain": 64,
+          "ticks": 9376,
+          "tick_correct": 6318,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 6320,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 8,
+          "correct": 8,
+          "trials": 24,
+          "abstain": 8,
+          "ticks": 1104,
+          "tick_correct": 791,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 785,
+          "perfect_traces": 0
+        }
+      },
+      "reference": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "shuffled": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 0,
+          "trials": 192,
+          "abstain": 64,
+          "ticks": 9376,
+          "tick_correct": 6318,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 6320,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 8,
+          "correct": 8,
+          "trials": 24,
+          "abstain": 8,
+          "ticks": 1104,
+          "tick_correct": 791,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 785,
+          "perfect_traces": 0
+        }
+      },
+      "synthesis": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "targeted": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "targeted_4": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 13,
+          "trials": 192,
+          "abstain": 41,
+          "ticks": 9376,
+          "tick_correct": 6331,
+          "teacher_agree": 11,
+          "teacher_tick_agree": 6329,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 4,
+          "correct": 4,
+          "trials": 24,
+          "abstain": 4,
+          "ticks": 1104,
+          "tick_correct": 787,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "targeted_6": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 8,
+          "trials": 192,
+          "abstain": 46,
+          "ticks": 9376,
+          "tick_correct": 6326,
+          "teacher_agree": 8,
+          "teacher_tick_agree": 6326,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 8,
+          "correct": 8,
+          "trials": 24,
+          "abstain": 8,
+          "ticks": 1104,
+          "tick_correct": 791,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 785,
+          "perfect_traces": 0
+        }
+      },
+      "teacher_all_edges": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "teacher_plain": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "teacher_predictive": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "teacher_targeted": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "teacher_uniform": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "uniform": {
+        "id": {
+          "groups": 96,
+          "successes": 8,
+          "correct": 21,
+          "trials": 192,
+          "abstain": 15,
+          "ticks": 9376,
+          "tick_correct": 6339,
+          "teacher_agree": 35,
+          "teacher_tick_agree": 6353,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 0,
+          "correct": 0,
+          "trials": 24,
+          "abstain": 0,
+          "ticks": 1104,
+          "tick_correct": 783,
+          "teacher_agree": 6,
+          "teacher_tick_agree": 789,
+          "perfect_traces": 0
+        }
+      },
+      "uniform_4": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 0,
+          "trials": 192,
+          "abstain": 64,
+          "ticks": 9376,
+          "tick_correct": 6318,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 6320,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 8,
+          "correct": 8,
+          "trials": 24,
+          "abstain": 8,
+          "ticks": 1104,
+          "tick_correct": 791,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 785,
+          "perfect_traces": 0
+        }
+      },
+      "uniform_6": {
+        "id": {
+          "groups": 96,
+          "successes": 0,
+          "correct": 8,
+          "trials": 192,
+          "abstain": 46,
+          "ticks": 9376,
+          "tick_correct": 6326,
+          "teacher_agree": 8,
+          "teacher_tick_agree": 6326,
+          "perfect_traces": 0
+        },
+        "unknown": {
+          "groups": 24,
+          "successes": 8,
+          "correct": 8,
+          "trials": 24,
+          "abstain": 8,
+          "ticks": 1104,
+          "tick_correct": 791,
+          "teacher_agree": 2,
+          "teacher_tick_agree": 785,
+          "perfect_traces": 0
+        }
+      }
+    }
+  },
+  "cases_sha256": "8150ca7322cb7e7da58ea7f1113b1deb9b55d13ae313e40e966f0d70793278c5"
+}

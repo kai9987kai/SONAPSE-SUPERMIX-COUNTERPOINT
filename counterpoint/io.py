@@ -53,10 +53,21 @@ def sources():
 
 def cohort(out, split, *, readonly=False):
     path = out / f"{split}.json.gz"
+    binding = out / f"{split}.sha256"
     if not path.exists() and not readonly:
+        if binding.exists():
+            raise ValueError(f"missing committed {split} cohort")
         groups = generate(split)
         payload = [[g.cell, g.index, [w.hex() for w in g.words], g.delay, g.density,
                     g.changed, g.noise.hex()] for g in groups]
         write(path, packed(payload))
-    return [Group(c, i, tuple(map(bytes.fromhex, ws)), d, r, z, bytes.fromhex(n))
-            for c, i, ws, d, r, z, n in unpack(path)]
+        write(binding, (digest(path) + "\n").encode())
+    if binding.read_text().strip() != digest(path):
+        raise ValueError(f"changed cached cohort {split}")
+    decoded = [Group(c, i, tuple(map(bytes.fromhex, ws)), d, r, z, bytes.fromhex(n))
+               for c, i, ws, d, r, z, n in unpack(path)]
+    # Normal continuation uses the immutable cached words. An explicit
+    # verification reconstructs the design to check the archived material.
+    if readonly and decoded != generate(split):
+        raise ValueError(f"cohort does not match frozen design {split}")
+    return decoded

@@ -1,0 +1,133 @@
+{
+  "cohorts": {
+    "train": {
+      "groups": {
+        "id": 192,
+        "unknown": 48
+      },
+      "sha256": "3f78554c4390660ce45b8c10e93dc6e3e1259255a1cef7e2799143bdf8c86d51",
+      "balance": {
+        "id": {
+          "query": {
+            "9": 64,
+            "10": 64,
+            "11": 64
+          },
+          "delay": {
+            "8": 48,
+            "16": 48,
+            "32": 48,
+            "48": 48
+          },
+          "density": {
+            "0": 112,
+            "1": 40,
+            "2": 40
+          },
+          "change": {
+            "False": 72,
+            "None": 64,
+            "True": 56
+          }
+        },
+        "unknown": {
+          "query": {
+            "9": 16,
+            "10": 16,
+            "11": 16
+          },
+          "delay": {
+            "8": 12,
+            "16": 12,
+            "32": 12,
+            "48": 12
+          },
+          "density": {
+            "0": 48
+          },
+          "change": {
+            "None": 48
+          }
+        }
+      }
+    },
+    "dev": {
+      "groups": {
+        "id": 96,
+        "unknown": 24
+      },
+      "sha256": "bc318078a7177b52e9dff66c17de8f30caca50c28ee1d9f02492e70cd32f3919",
+      "balance": {
+        "id": {
+          "query": {
+            "9": 32,
+            "10": 32,
+            "11": 32
+          },
+          "delay": {
+            "8": 24,
+            "16": 24,
+            "32": 24,
+            "48": 24
+          },
+          "density": {
+            "0": 56,
+            "1": 24,
+            "2": 16
+          },
+          "change": {
+            "False": 40,
+            "None": 32,
+            "True": 24
+          }
+        },
+        "unknown": {
+          "query": {
+            "9": 8,
+            "10": 8,
+            "11": 8
+          },
+          "delay": {
+            "8": 6,
+            "16": 6,
+            "32": 6,
+            "48": 6
+          },
+          "density": {
+            "0": 24
+          },
+          "change": {
+            "None": 24
+          }
+        }
+      }
+    }
+  },
+  "decoding": {
+    "known0": {
+      "correct": 10480,
+      "ticks": 10480,
+      "lut_sha256": "52f35229f616726cabb44b5ef008cdbe6849c2c7f88ae33ec23d8c2da90634a7"
+    },
+    "known1": {
+      "correct": 10480,
+      "ticks": 10480,
+      "lut_sha256": "49297e7da3b0f96a457bf34a1e8e22a6d0b54c0e1f032e93f94382470db60010"
+    },
+    "fit0": {
+      "correct": 10480,
+      "ticks": 10480,
+      "lut_sha256": "52f35229f616726cabb44b5ef008cdbe6849c2c7f88ae33ec23d8c2da90634a7"
+    },
+    "fit1": {
+      "correct": 10480,
+      "ticks": 10480,
+      "lut_sha256": "49297e7da3b0f96a457bf34a1e8e22a6d0b54c0e1f032e93f94382470db60010"
+    },
+    "blind1": {
+      "correct": 0,
+      "ticks": 10480,
+      "lut_sha256": "52f35229f616726cabb44b5ef008cdbe6849c2c7f88ae33ec23d8c2da90634a7"
+    }
+  }
+}

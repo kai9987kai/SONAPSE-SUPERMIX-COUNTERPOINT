@@ -74,8 +74,10 @@ def inference(per_seed, comparator, config):
             part += draws.mean(axis=1) / len(SHIFTS)
     ci = np.quantile(boot, [.025, .975], method="linear")
     gate = config["gate"]
-    checks = {"gain": diff.mean() >= gate["gain"], "interval": ci[0] > 0,
-              "absolute": a.mean() >= gate["absolute"], "id": id_diff.mean() >= -gate["id_loss"]}
+    eps = 1e-12  # Only for inclusive cutoffs at round-off boundaries.
+    checks = {"gain": diff.mean() >= gate["gain"] - eps, "interval": ci[0] > 0,
+              "absolute": a.mean() >= gate["absolute"] - eps,
+              "id": id_diff.mean() >= -gate["id_loss"] - eps}
     return {"result": "pass" if all(checks.values()) else "fail",
             "checks": {k: bool(v) for k, v in checks.items()}, "comparator": comparator,
             "targeted": a.tolist(), "baseline": b.tolist(), "differences": diff.tolist(),

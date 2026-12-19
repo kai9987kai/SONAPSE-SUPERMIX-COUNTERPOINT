@@ -3,8 +3,8 @@ from time import perf_counter
 
 from tools.verify_witness import check_candidate
 from . import baselines as base, export, metrics, oracle, recurrent, refine, synthesis
-from .benchmark import adapter, decode_views, trace
-from .io import digest, index, packed, read, save, utc, write
+from .benchmark import adapter, trace
+from .io import index, read, save, utc, write
 
 
 def fit(root, words, config, seed):
@@ -50,8 +50,9 @@ def fit(root, words, config, seed):
         data = bytes([k]) + b"".join(bytes([len(w)]) + w + bytes([y]) for w, y in sorted(lut.items()))
         write(root / f"{name}.lut", data)
     save(checkpoint, {"seed": seed, "time": utc(), "seconds": perf_counter() - start,
-                      "files": index(root), "training_words": len(words),
-                      "training_ticks": sum(map(len, words)), "steps": config["gru_steps"]})
+                      "files": index(root), "long_words": len(words), "short_words": len(samples),
+                      "long_ticks": sum(map(len, words)), "short_ticks": sum(map(len, samples)),
+                      "batch_size": 48, "steps": config["gru_steps"]})
 
 
 def predictors(root):

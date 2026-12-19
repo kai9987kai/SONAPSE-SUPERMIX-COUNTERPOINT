@@ -131,15 +131,23 @@ def decode_views(groups):
 def audit(splits):
     seen, report = set(), {}
     for split, groups in splits.items():
+        layout = SPEC["splits"][split]
+        expected = [(c, i) for c, n in layout.items() if c != "key" for i in range(n)]
+        if [(g.cell, g.index) for g in groups] != expected:
+            raise ValueError("missing, misplaced or extra groups")
         digest = sha256()
         counts, balance = {}, {}
         for g in groups:
+            if (g.delay not in SPEC["delay"] or len(g.noise) != len(g.words[0]) or
+                    not set(g.noise).issubset(SPEC["decoder_test"])):
+                raise ValueError("unexpected delay or renderer variant")
             a, b = g.words[0], g.words[-1]
             if g.cell == "unknown":
                 if trace(a)[-1] != 3 or len(g.words) != 1:
                     raise ValueError("bad abstention control")
             else:
-                if len(a) != len(b) or sorted([trace(a)[-1], trace(b)[-1]]) != [1, 2]:
+                if (len(g.words) != 2 or len(a) != len(b) or
+                        sorted([trace(a)[-1], trace(b)[-1]]) != [1, 2]):
                     raise ValueError("invalid complementary pair")
                 for r in range(2):
                     x, y = render(a, g.noise, r), render(b, g.noise, r)
