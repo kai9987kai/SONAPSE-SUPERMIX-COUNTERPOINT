@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "seeds": [
+    113,
+    127,
+    139,
+    151,
+    163,
+    179,
+    193,
+    211,
+    223,
+    239
+  ],
+  "budgets": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "primary": 16,
+  "controls": [
+    "predictive",
+    "adaptive",
+    "coverage",
+    "original",
+    "plain",
+    "uniform"
+  ],
+  "dev": {
+    "n": 96,
+    "key": 936517
+  },
+  "validation": {
+    "n": 192,
+    "key": 7933551
+  },
+  "locked": {
+    "n": 384,
+    "key": 58319073
+  },
+  "bootstrap": 10000,
+  "bootstrap_seed": 834013,
+  "gate": {
+    "gain": 0.1,
+    "absolute": 0.9,
+    "id_loss": 0.02,
+    "unknown_loss": 0.02,
+    "bytes": 512
+  }
+}

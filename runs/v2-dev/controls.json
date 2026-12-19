@@ -1,0 +1,27 @@
+{
+  "reference": {
+    "id": {
+      "groups": 96,
+      "successes": 96,
+      "complete": 96,
+      "correct": 192,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "false_abstain": 0,
+      "tick_correct": 11520,
+      "ticks": 11520
+    },
+    "unknown": {
+      "groups": 96,
+      "successes": 96,
+      "complete": 96,
+      "correct": 192,
+      "unknown_correct": 96,
+      "unknown_total": 96,
+      "false_abstain": 0,
+      "tick_correct": 11520,
+      "ticks": 11520
+    }
+  },
+  "last8_possible_both_correct": 0
+}

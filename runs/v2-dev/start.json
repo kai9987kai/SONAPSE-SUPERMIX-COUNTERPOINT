@@ -1,0 +1,86 @@
+{
+  "config": {
+    "version": 2,
+    "seeds": [
+      113,
+      127,
+      139
+    ],
+    "budgets": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "primary": 16,
+    "controls": [
+      "predictive",
+      "adaptive",
+      "coverage",
+      "original",
+      "plain",
+      "uniform"
+    ],
+    "dev": {
+      "n": 96,
+      "key": 936517
+    },
+    "validation": {
+      "n": 192,
+      "key": 7933551
+    },
+    "locked": {
+      "n": 384,
+      "key": 58319073
+    },
+    "bootstrap": 10000,
+    "bootstrap_seed": 834013,
+    "gate": {
+      "gain": 0.1,
+      "absolute": 0.9,
+      "id_loss": 0.02,
+      "unknown_loss": 0.02,
+      "bytes": 512
+    }
+  },
+  "mode": "development",
+  "files": {
+    "configs/challenge-v2.json": "26421b40802732ffaf345da04daaab9da983182883106865a2aa61fd125c2335",
+    "PROTOCOL-v2.md": "7c7f89861eb5978e96d859387b4db354d0b32fd55ef20775d765469f66cea2dd",
+    "tools/verify_v2.py": "9ed68d4ef0aa3867786af32f404f28a3f71eef15145f3f6acee827ff00eadc83",
+    "challenge/__init__.py": "40f761537316d75c906d4cdbb597d69528f541fafa30e230a0f208c34810cc57",
+    "challenge/__main__.py": "286827898fb729c4a0510343def6c210f4bfe291d939e523f9523c09bd8cd4c1",
+    "challenge/campaign.py": "d668d647acb8381af8b841e7025030dfb5aef016f3d7894b99591841c2a1764b",
+    "challenge/certificate.py": "64775160c9b569ab98534dd3fa9c64d8868409a9628bdcc6cd4399dce930014c",
+    "challenge/domain.py": "bfb73b417eaa0db2f49d109aa4ea4daca88678c707414e02a2560ed0f1b22d4a",
+    "challenge/layouts.py": "a91e0615e64c40b72ee8939b89b8b1ec1b3aad5684db55d79827344b14bc0cc0",
+    "challenge/learn.py": "df7adcc980c1299da7bee9af3b34e3b16c370728a6684fd98b9dfdcd5d0da97a",
+    "challenge/measure.py": "2aaa1c9ee314bac8a09aed4618f59d03c36f2f45e323494530e365cc5fc24006",
+    "counterpoint/__init__.py": "2804f22858bc8be07e7fc2ad123abeece9eaedadeb15ddbe42e688ffbb8bb9dd",
+    "counterpoint/__main__.py": "a3d0d8c0993c94096d6123ab8bc24e1042d3255b4e7d5ff6cfcce93ef64ce228",
+    "counterpoint/baselines.py": "51a2beb9c5725baa9e0ee41b26de52c4ce6fae7188be789c6dc0e0f9b0ebc622",
+    "counterpoint/benchmark.py": "2685990e6aca59bccee677ecdd38c4677860faf09e8ccb48734608ccf92634f2",
+    "counterpoint/campaign.py": "9cd535f28907492713ea7b0990f0a5878e9452c23092af5cbc23607f4c4ce1dc",
+    "counterpoint/events.py": "a02bac01d890b1bcc29d3aa7752035ab1615ceb76476eb90ebbeea92905c2bb5",
+    "counterpoint/experiment.py": "6d7fb240093bc0e331f83491827f4afd076533507d035ec53b3e68aa2593aa28",
+    "counterpoint/export.py": "18393f0d1c03e499eda06f0f3cbe4a1f4e5c74252eacb221fa61ce0c0c9cc144",
+    "counterpoint/io.py": "fb381477ef635b2cdc2bf8450488b9bd6c50cfe6a7a8e1ddb8a30e8b01f165aa",
+    "counterpoint/metrics.py": "e036ac959605ea1bcdd80b54b007f2be8562040286e82c496b5e70908ed825db",
+    "counterpoint/oracle.py": "33bee7ef54a7ec093c2d46a65e9056c812cdac2929c6c92dd826603556490761",
+    "counterpoint/recurrent.py": "296ee117e8045e6d32a7303d5daf844c644bacee4e52054ae0e31c377d171ec5",
+    "counterpoint/refine.py": "8e50572ff54aa63884fc7de58772d767f31039358a448981856cee13015ce28b",
+    "counterpoint/synthesis.py": "9d25a966457d4b4ebfcdf241bd6d00d491c388920831a63b4ecec1f7c450800e",
+    "counterpoint/witness.py": "00422b7da616a4be5a97e03ac681a79dfb5e407598755a00d68f05e7a735eaa1",
+    "counterpoint/world.py": "2855662be0304e641ec2de25a701c9083ca03e9f2daee1294977d826def33efa"
+  },
+  "started": "2026-12-19T16:02:46.099396+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.4.3",
+  "host": "Windows-11-10.0.28120-SP0",
+  "cpu": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+  "argv": [
+    "develop",
+    "--out",
+    "runs/v2-dev"
+  ]
+}
