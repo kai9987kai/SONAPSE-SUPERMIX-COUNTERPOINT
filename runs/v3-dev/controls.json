@@ -1,0 +1,24 @@
+{
+  "id": {
+    "groups": 128,
+    "successes": 128,
+    "complete": 128,
+    "correct": 256,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 15360,
+    "ticks": 15360
+  },
+  "unknown": {
+    "groups": 128,
+    "successes": 128,
+    "complete": 128,
+    "correct": 256,
+    "unknown_correct": 128,
+    "unknown_total": 128,
+    "false_abstain": 0,
+    "tick_correct": 15360,
+    "ticks": 15360
+  }
+}
