@@ -1,5 +1,17 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V2 · Does targeted replay help when edits can be interrupted?
+
+**Targeted solved 23.80% of the hard pairs. Predictive solved 13.54%.** With the same predictor and 185 labels per model, the average gain was 10.26 percentage points. Targeted led on five training seeds, tied on three and lost on two. Just two seeds drove 93.5% of the net gain. The registered 90% accuracy requirement was missed.
+
+[Run the continuous lab](demo/live.html) · [Compare the eight methods](demo/challenge.html) · [Read the decision](VERDICT-v2.md) · [Reproduce both studies](REPRODUCE.md)
+
+* **Watch or debug.** Open `demo/live.html` locally. Run fresh paired histories continuously, change the speed, pause at an error, test a custom sequence or search for a distinguishing continuation. Export a pair as JSON and reload it exactly. The [lab guide](docs/live.md) explains the controls and the rolling 100-pair window.
+* **Inspect a win or a loss.** Open `demo/challenge.html`, choose a replay budget and click a seed. Filter by outcome and open the selected pair at the first error. The final-answer view jumps to the last tick. A separate search finds the shortest history on which each controller alone is correct. Export the selected scores as CSV.
+* **Audit.** The [protocol](PROTOCOL-v2.md), [task](docs/v2-task.md), [18-state certificate](docs/v2-proof.md), [breakdowns](docs/v2-diagnostics.md), [native checks](docs/v2-native.md) and [sealed run](runs/v2/receipt.json) are local. The lab never trains on a live or archived example. V1 and v2 use different event vocabularies with the same binary header. Keep each table with its task.
+
+## V1 · Original memory benchmark
+
 **A nine-state controller fits in 242 bytes. The proposed advantage of targeted replay failed its preregistered test.** Both targeted replay and the strongest matched learner solved 576 of 576 unseen pairs on each of five seeds. They produced identical tables. A two-register rule and exact search solved the task too.
 
 [Open the live offline demo](demo/index.html) · [Explore the results](demo/results.html) · [Read the verdict](VERDICT.md) · [Reproduce](REPRODUCE.md)

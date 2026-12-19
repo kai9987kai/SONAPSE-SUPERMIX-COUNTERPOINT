@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Counterpoint · Live lab</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="live.css">
+  <script defer src="live-data.js"></script>
+  <script defer src="live-engine.js"></script>
+  <script defer src="live.js"></script>
+</head>
+<body>
+<header class="wrap masthead">
+  <div class="brand">
+    <svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true">
+      <path d="M4 7H14C23 7 21 25 31 25H40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M4 25H14C23 25 21 7 31 7H40" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+      <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
+      <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
+    </svg>
+    <strong>Counterpoint</strong><span class="byline">Live lab</span>
+  </div>
+  <nav><a href="index.html">Replay</a><a href="results.html">V1 results</a><a href="challenge.html">V2 results</a></nav>
+</header>
+<main class="wrap">
+  <noscript>Enable JavaScript to run this local controller.</noscript>
+  <div id="failure" role="alert" hidden></div>
+  <div id="lab" hidden>
+    <div class="intro">
+      <div>
+        <h1>Live memory lab</h1>
+        <p>Two histories, one final query. Watch how each controller handles a pending edit.</p>
+      </div>
+      <div class="badge" id="badge"><i></i><span id="status">Ready</span></div>
+    </div>
+
+    <section class="console" aria-label="Live comparison">
+      <div class="top">
+        <div class="row">
+          <div><span class="kicker" id="case"></span> <strong id="kind"></strong></div>
+          <code id="cursor"></code>
+        </div>
+        <div class="ribbon" id="ribbon" aria-label="Two event streams"></div>
+        <div class="row key">
+          <span><i class="light"></i>Write <i class="amber"></i>Control <i class="blue"></i>Query</span>
+          <span>Click any tick to inspect</span>
+        </div>
+      </div>
+      <div class="matrix">
+        <div class="head">Input</div>
+        <div class="head">Targeted</div>
+        <div class="head" id="other"></div>
+        <div class="head">Reference</div>
+        <div id="a" class="evt"></div>
+        <div id="ta" class="target"></div>
+        <div id="pa" class="opponent"></div>
+        <div id="ra" class="oracle"></div>
+        <div id="b" class="evt"></div>
+        <div id="tb" class="target"></div>
+        <div id="pb" class="opponent"></div>
+        <div id="rb" class="oracle"></div>
+      </div>
+      <div class="notice" id="notice"></div>
+      <div class="controls">
+        <button type="button" id="play">Start</button>
+        <button type="button" id="step" title="Advance one event">Step</button>
+        <button type="button" id="finish">Finish pair</button>
+        <button type="button" id="return" hidden>Back to stream</button>
+        <select id="speed" aria-label="Ticks per second">
+          <option value="1">1 tick/s</option>
+          <option value="4" selected>4 ticks/s</option>
+          <option value="12">12 ticks/s</option>
+          <option value="50">50 ticks/s</option>
+          <option value="250">250 ticks/s</option>
+        </select>
+        <label><input type="checkbox" id="stop"> Pause on first error</label>
+        <label title="Your browser may slow or suspend background tabs"><input type="checkbox" id="background"> Run in background</label>
+      </div>
+    </section>
+
+    <div class="sectionTitle"><h2>Stream performance</h2><span id="sample"></span></div>
+    <div class="scores">
+      <article id="left" class="console"></article>
+      <article id="right" class="console"></article>
+    </div>
+    <div id="paired">
+      <strong id="lead"></strong>
+      <button id="won" class="button" disabled></button>
+      <button id="lost" class="button" disabled></button>
+      <span id="draws"></span>
+    </div>
+    <p class="hint">Both correct counts final answers. A clean trace requires both histories to pass at every tick, including UNKNOWN. Replays and custom pairs stay out of these scores.</p>
+
+    <div class="sectionTitle"><h2>Stream setup</h2><button id="restart" class="button">Restart stream</button></div>
+    <form class="settings console" id="settings">
+      <label>Scenario<select name="scenario" id="scenario"></select></label>
+      <label>Stream seed<input name="stream" id="stream" type="number" min="0" max="4294967295" required value="2027"></label>
+      <label>Training seed<select name="seed" id="seed"></select></label>
+      <label>Replay budget<select name="budget" id="budget"></select></label>
+      <label>Compare against<select name="peer" id="peer"></select></label>
+      <button class="button primary" type="submit">Apply &amp; run</button>
+    </form>
+    <p class="hint" id="active"></p>
+    <button class="button" id="adopt" hidden>Start a fresh stream with the inspected models</button>
+
+    <div class="sectionTitle"><h2>Inspect &amp; share</h2></div>
+    <div class="tools">
+      <button class="button primary" id="probe">Find a probe</button>
+      <button class="button" id="save">Save pair JSON</button>
+      <button class="button" id="load">Open pair JSON</button>
+      <input id="file" type="file" accept=".json,application/json" hidden>
+      <button class="button" id="csv">Export scores CSV</button>
+      <button class="button" id="trace">Export ticks CSV</button>
+    </div>
+    <div id="diagnostic" hidden>
+      <p id="explanation"></p>
+      <button class="button" id="append">Test this suffix</button>
+    </div>
+    <p id="feedback" role="status"></p>
+    <details id="editor">
+      <summary><span>Build a pair</span></summary>
+      <p class="hint">Enter equal-length sequences using names or IDs, with the same query at the end. Limit 256 ticks. Each history starts empty.</p>
+      <label>History A<textarea id="wordA" maxlength="4096" spellcheck="false">SET_A0 ARM IDLE FLIP_A QUERY_A</textarea></label>
+      <label>History B<textarea id="wordB" maxlength="4096" spellcheck="false">SET_A0 CANCEL IDLE FLIP_A QUERY_A</textarea></label>
+      <div class="tools">
+        <button class="button primary" id="custom">Inspect pair</button>
+        <button class="button" id="copy">Use current inputs</button>
+      </div>
+      <p role="alert" id="invalid"></p>
+      <p id="dictionary"></p>
+      <p class="hint">ARM enables the next swap or flip. CANCEL clears the flag. SWAP exchanges A and B, and FLIP_A inverts a known bit in A. These two edits consume the flag and do nothing when disarmed. Reads, writes and IDLE preserve the flag. RESET clears everything.</p>
+    </details>
+    <details id="log" open>
+      <summary><span>Recent failures</span> <small id="count"></small></summary>
+      <div id="failures"></div>
+    </details>
+    <details id="inspect">
+      <summary><span>Tick log for this pair</span></summary>
+      <div class="scroller"><table>
+        <thead><tr><th>Tick</th><th>Side</th><th>Input</th><th>Targeted</th><th id="logPeer"></th><th>Reference</th></tr></thead>
+        <tbody id="ticks"></tbody>
+      </table></div>
+    </details>
+    <footer>Exploratory stream · Fresh browser-generated examples. The tables are frozen. This page cannot update training or alter the registered results. <a href="challenge.html">See the controlled comparison →</a></footer>
+  </div>
+</main>
+</body>
+</html>

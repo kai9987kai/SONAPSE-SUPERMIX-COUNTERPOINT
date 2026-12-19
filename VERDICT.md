@@ -1,5 +1,7 @@
 # Verdict • COUNTERPOINT v1
 
+The [v2 pending-edit study](VERDICT-v2.md) follows up on this tie with a separate task, registration and evaluation.
+
 **Fail for the proposed advantage.** Targeted replay tied the predictive baseline at 100% on every training seed. Both methods produced the same 242 bytes. The deterministic two-slot rule, full-screen extraction and bounded synthesis also scored 100%.
 
 | Claim | Verdict | What the evidence says |

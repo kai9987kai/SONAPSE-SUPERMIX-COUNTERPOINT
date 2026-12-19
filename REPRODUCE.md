@@ -1,6 +1,45 @@
 # Reproduction and resumption
 
-## From an empty folder
+## V2 · Pending edits
+
+Unpack the archive and enter **SONAPSE-SUPERMIX-COUNTERPOINT**. Keep LF line endings. The browser pages are ready to use without installing dependencies. Open [the live lab](demo/live.html) or [the results explorer](demo/challenge.html) directly in a browser. To serve just these pages locally, use `python -m http.server 8794 --bind 127.0.0.1 --directory demo` and visit [the lab](http://127.0.0.1:8794/live.html).
+
+The following checks use Python 3.11 or later and only the standard library. They leave the archived run untouched.
+
+~~~sh
+python -I -S tools/verify_v2.py runs/v2/certificate.json
+python -I -S tools/audit_v2.py --run runs/v2
+python -I -S tools/trace_dominance.py --run runs/v2 --out build/dominance.json
+~~~
+
+Expect 18 required states. The audit checks 365 sealed files and scores 320 programs on 1,920 paired layouts. It verifies input and training-label records and reproduces the observed comparisons. The third command searches for [shortest counterexamples](docs/v2-dominance.md) in 280 comparisons. It is separate from the registered evaluation.
+
+For full numerical replay, including the bootstrap intervals and controller reconstruction, the recorded v2 environment used CPython 3.12.10 and NumPy 2.4.3. The v1 CPU environment below also works. The first two commands verify the stored campaigns. The last two write disposable copies of the reports and data bundles into build.
+
+~~~sh
+python -m challenge verify --run runs/v2
+python -m challenge verify --run runs/v2-dev
+python -m tools.v2_diagnostics --run runs/v2 --out build/v2-report
+python -m tools.publish_local_v2 --run runs/v2 --demo build/v2-assets
+~~~
+
+For a fresh local reproduction use separate output folders. These commands repeat the existing experiment with the same seed panel and layouts. They add no new independent evidence. A repeated invocation resumes at a checkpoint or verifies an existing seal and exits. The archived run took 24.52 seconds. The local freeze is recorded in [the ledger](LEDGER.md).
+
+~~~sh
+python -m challenge develop --out build/v2-development
+python -m challenge run --out build/v2-reproduction
+python -m challenge verify --run build/v2-reproduction
+~~~
+
+The [C99 instructions](docs/v2-native.md) cover canonical and R1 replay. V2 interprets codes 4 through 8 differently from v1. Use the matching task, reference and table. For the three optional browser integration checks, install Playwright with Chromium or use an existing installation. They operate on local files, including the linked case and JSON round trips.
+
+~~~sh
+python tools/check_challenge.py
+python tools/check_live.py
+python tools/check_demo.py
+~~~
+
+## V1 · From an empty folder
 
 Unpack the supplied local zip into an empty directory, then enter **SONAPSE-SUPERMIX-COUNTERPOINT**. Keep the file layout and LF line endings intact. The following checks need only Python 3.11 or later, with no installation, model, account or network. They read the archived trials.
 

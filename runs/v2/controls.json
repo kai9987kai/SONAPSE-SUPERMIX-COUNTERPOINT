@@ -1,0 +1,60 @@
+{
+  "reference": {
+    "id": {
+      "groups": 384,
+      "successes": 384,
+      "complete": 384,
+      "correct": 768,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "false_abstain": 0,
+      "tick_correct": 46080,
+      "ticks": 46080
+    },
+    "unknown": {
+      "groups": 384,
+      "successes": 384,
+      "complete": 384,
+      "correct": 768,
+      "unknown_correct": 384,
+      "unknown_total": 384,
+      "false_abstain": 0,
+      "tick_correct": 46080,
+      "ticks": 46080
+    },
+    "chain": {
+      "groups": 384,
+      "successes": 384,
+      "complete": 384,
+      "correct": 768,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "false_abstain": 0,
+      "tick_correct": 49152,
+      "ticks": 49152
+    },
+    "interrupt": {
+      "groups": 384,
+      "successes": 384,
+      "complete": 384,
+      "correct": 768,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "false_abstain": 0,
+      "tick_correct": 51840,
+      "ticks": 51840
+    },
+    "transfer": {
+      "groups": 384,
+      "successes": 384,
+      "complete": 384,
+      "correct": 768,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "false_abstain": 0,
+      "tick_correct": 49920,
+      "ticks": 49920
+    }
+  },
+  "last8_possible_both_correct": 0
+}

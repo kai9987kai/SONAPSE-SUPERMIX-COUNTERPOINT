@@ -27,6 +27,15 @@ code, pre, kbd { font-family: var(--mono); }
 .masthead { padding: 23px 0; border-bottom: 1px solid var(--line); }
 .page-link { color: var(--teal); font-weight: 650; text-decoration: none; font-size: .9rem; }
 .page-link:hover { text-decoration: underline; }
+.edition { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }
+.edition a { color: var(--teal); text-decoration: none; font-size: .9rem; font-weight: 650; }
+.edition a:hover { text-decoration: underline; }
+.edition a:last-child { color: white; background: var(--teal); border-radius: 8px; padding: 8px 12px; }
+@media (max-width: 730px) {
+  .masthead:has(.edition) { flex-direction: column; gap: 14px; align-items: flex-start; }
+  .edition { gap: 12px; }
+  .edition a { font-size: .8rem; }
+}
 .brand { gap: 12px; }
 .brand strong { font-size: 1.25rem; letter-spacing: -.04em; }
 .byline, .kicker, .offline {

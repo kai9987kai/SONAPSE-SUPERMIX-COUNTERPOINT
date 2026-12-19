@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Counterpoint · Pending edits</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="challenge.css">
+<script defer src="live-data.js"></script>
+<script defer src="live-engine.js"></script>
+<script defer src="challenge-data.js"></script>
+<script defer src="challenge.js"></script>
+</head>
+<body>
+<header class="wrap masthead">
+  <div class="brand">
+    <svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true">
+      <path d="M4 7H14C23 7 21 25 31 25H40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M4 25H14C23 25 21 7 31 7H40" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+      <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
+      <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
+    </svg>
+    <strong>Counterpoint</strong><span class="byline">V2 · Pending edits</span>
+  </div>
+  <nav class="edition"><a href="index.html">V1 replay</a><a href="results.html">V1 results</a><a href="live.html">Live lab ↗</a></nav>
+</header>
+<main class="wrap">
+  <div class="intro"><div>
+    <h1>Does targeted replay help?</h1>
+    <p>Hold the predictor fixed. Change which mistakes get a second look.</p>
+  </div></div>
+  <p id="problem" role="alert">Loading local evidence…</p>
+  <div id="app" hidden>
+    <section id="headline" class="console">
+      <div class="flex"><span class="kicker">Registered test · 16 replays · 185 labels</span><span id="verdict"></span></div>
+      <div id="hero"></div>
+      <p id="summary"></p>
+      <div id="intervals"></div>
+    </section>
+    <section class="explain">
+      <h2>How the test works</h2>
+      <p>ARM enables the next swap or flip. A write can intervene before the edit takes effect. In each pair only one input changes. Later queries check whether the controller remembered it. A clean pair requires every action in both histories to be correct.</p>
+      <p>Each seed gives the methods the same 153 initial answers. One replay buys two missing answers about a transition. Targeted prioritizes observed disagreements, then uncertainty. Predictive buys the same number in shuffled order. Both learn the same kind of 476-byte table.</p>
+    </section>
+
+    <div class="flex section"><h2>Explore the evidence</h2><button class="btn" id="reset">Reset filters</button></div>
+    <div class="filters">
+      <label>Compare with<select id="peer"></select></label>
+      <label>Measure<select id="metric"><option value="complete">Every action correct</option><option value="successes">Both final answers correct</option></select></label>
+      <label>Task<select id="cell"><option value="all">All three shifts</option><option value="chain">Chained edits</option><option value="interrupt">Interrupted edits</option><option value="transfer">Transfer after overwrite</option><option value="id">Familiar edits</option><option value="unknown">Missing information</option></select></label>
+    </div>
+    <p class="caption" id="description"></p>
+    <div id="budgets" role="group" aria-label="Choose replay budget"></div>
+    <div class="cols">
+      <section class="console chart">
+        <h3>Paired differences by seed</h3>
+        <p class="caption" id="comparison"></p>
+        <div class="legend"><span>← Comparator</span><span>Targeted →</span></div>
+        <div id="seeds"></div>
+        <p class="caption" id="sensitivity"></p>
+      </section>
+      <section class="console chart">
+        <h3>All eight methods</h3>
+        <p class="caption" id="denominator"></p>
+        <div id="ranks"></div>
+        <p class="caption" id="winner"></p>
+      </section>
+    </div>
+    <details>
+      <summary><span>How each method spends its labels</span></summary>
+      <p>Adaptive uses the same uncertainty score without prioritizing observed disagreements. Coverage distributes replays across events. Shortest replays short disagreements first. These three use the same conditional predictor as Targeted and Predictive.</p>
+      <p>Original is the simpler copy-or-constant predictor from v1 adapted to this task. Uniform and Plain preserve missing coordinates and use shuffled or fixed replay order. The exact reference solves every pair by construction. An eight-token window cannot distinguish either twin at the final query.</p>
+    </details>
+
+    <div class="flex section"><h2>Inspect a real pair</h2><button id="download" class="btn">Export scores CSV</button></div>
+    <section class="console chart">
+      <div class="filters">
+        <label>Training seed<select id="pick"></select></label>
+        <label>Outcome<select id="filter"><option value="any">Every pair</option><option value="win">Targeted alone passes</option><option value="loss">Comparator alone passes</option><option value="both">Both pass</option><option value="none">Both miss</option></select></label>
+        <label>Pair<select id="pair"></select></label>
+      </div>
+      <p class="caption" id="distribution"></p>
+      <div id="case">
+        <div id="diagnosis"></div>
+        <div class="flex"><a class="btn open" id="open">Open pair in live lab →</a><button class="btn" id="save">Save pair JSON</button></div>
+      </div>
+      <p class="caption">The browser recomputes the selected seed from saved controller bytes and checks the counts. Linked examples open paused. They stay out of live stream scores.</p>
+    </section>
+    <div class="flex section"><h2>Find the shortest counterexample</h2></div>
+    <section class="console chart">
+      <h3 id="claim"></h3>
+      <p class="caption" id="scope"></p>
+      <div id="witnesses"></div>
+      <p class="caption">This separate check follows every possible input from empty memory while both controllers are still correct. It stops once it finds a win for each side or runs out of new states. Each replay puts the example in history A and a reset control in B.</p>
+    </section>
+    <footer>Sealed comparison · Scores above the filters stay fixed · Receipt SHA-256 <code id="hash"></code></footer>
+  </div>
+</main>
+</body></html>

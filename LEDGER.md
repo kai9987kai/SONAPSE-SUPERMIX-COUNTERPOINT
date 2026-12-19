@@ -14,6 +14,20 @@ All paths start in this isolated checkout. Host timestamps are UTC. No older wor
 * 15:18–15:21. After first-seed fit, compiled its targeted table with Zig Clang for ARM64 and MSYS2 GCC for emulated x64. Four focused portable tests passed before and after. Both native fixtures passed with restart, as did separate post-seal native checks of all 2,016 archived episodes. A full replay verified 162 run files. Repeating the original invocation detected the sealed directory and acquired no labels.
 * 15:21–15:24. Independent stdlib replay checked 100 tables and five seed contrasts. Offline learned-byte demo and result pages passed desktop and 390 px browser checks. The first UI test read hidden text before opening the disclosure. It was corrected to open the disclosure first, then verified the embedded digest and all bytes. The results page and summary use only archived data.
 
-## Resume here
+## V1 archive
 
 The v1 experiment is complete. Start with the two read-only commands in [REPRODUCE.md](REPRODUCE.md). All primary archives, weights, decision logs, proof fixtures and native outputs are included. Build folders and machine-local pilot scratch are disposable. The scored source remains frozen. Any follow-up requiring a methodological change needs a new protocol and untouched cases, retaining v1 as a negative comparison.
+
+## V2 · 2026-12-19 UTC
+
+* Baseline 1584620. All 30 original tests passed and the v1 replay verified 162 files. The follow-up request called for a harder comparison, continuous mode and practical utilities. Left the original training and scoring code, controls, sealed artifacts, merge demo and C99 interpreter intact. Added links between editions.
+* 16:02:48. Development on three seeds finished on familiar layouts. Its non-ceiling results and variation justified keeping the fixed settings. The development archive is in runs/v2-dev. No shifted results were used for tuning.
+* 16:03:18. Committed f68a9ad with [the protocol](PROTOCOL-v2.md), [configuration](configs/challenge-v2.json) and [source digests](configs/freeze-v2.json) before the locked campaign. Single-thread CPU execution used the existing interpreter and NumPy. No external service, installation or model download.
+* 16:03:25–16:03:30. Stored the ten seed checkpoints and label transcripts. At 16:03:30.742299 validation selected Adaptive. At 16:03:30.766106 the [acquisition record](runs/v2/acquisition.json) bound that selection before locked generation.
+* 16:03:49. Completed the single 24.52 s campaign in runs/v2. SHA-256 of receipt.json is `601ce845f6dea8f98b954f9e0f964a09f00d8ed4d2f6d2f326ddf99e602e76a3`. The primary gap was +10.26 points. The absolute requirement failed and the crossed sensitivity interval included zero. Retained all seeds and budgets. The seal is local with no third-party timestamp.
+* Post-run. Checked ARM64 and x64 C99 restart, malformed cases and state/output identity across 9,876,480 ticks per build. The independent standard-library audit verified the 365 files and rescored all 320 programs. The numerical verifier replayed all ten seeds and the registered uncertainty calculation. Repeating the original command detected the seal and skipped acquisition.
+* Added read-only diagnostics, the results explorer and the continuous lab. The all-history comparison is a separate post-run diagnostic. JavaScript and Python agreed on 280 shortest-example searches. Verified all 55 unit tests and offline browser checks for both editions. Rebuilt the two data bundles, CSV and diagnostic report in disposable output with matching hashes.
+
+## Resume here
+
+Both registered studies are closed. Start with [REPRODUCE.md](REPRODUCE.md) for verification and [VERDICT-v2.md](VERDICT-v2.md) for interpretation. The lab uses generated pairs or individual imported histories and leaves both campaigns untouched. Any future empirical comparison with altered training, scoring or layouts needs its own registration and unseen data.

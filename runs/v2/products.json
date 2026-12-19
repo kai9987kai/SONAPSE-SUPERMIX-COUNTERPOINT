@@ -1,0 +1,2611 @@
+{
+  "113": {
+    "4": {
+      "targeted": {
+        "visited": 29,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 32,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 28,
+        "witness": [
+          1,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 29,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 32,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 32,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 29,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 29,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 26,
+        "witness": [
+          1,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 32,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 26,
+        "witness": [
+          1,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 29,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 32,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 32,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 29,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 26,
+        "witness": [
+          1,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 29,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 23,
+        "witness": [
+          4,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 29,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 29,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 31,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 29,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 23,
+        "witness": [
+          4,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          4,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 23,
+        "witness": [
+          4,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 28,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 29,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 30,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 26,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    }
+  },
+  "127": {
+    "4": {
+      "targeted": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 31,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 24,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 24,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 18,
+        "witness": []
+      },
+      "predictive": {
+        "visited": 18,
+        "witness": []
+      },
+      "shortest": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 18,
+        "witness": []
+      },
+      "coverage": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 25,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 26,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    }
+  },
+  "139": {
+    "4": {
+      "targeted": {
+        "visited": 25,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 31,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 25,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 31,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 31,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 21,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 26,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 25,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 31,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 25,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 31,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 21,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 24,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 25,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 29,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 24,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 21,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 21,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 21,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 28,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 24,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    }
+  },
+  "151": {
+    "4": {
+      "targeted": {
+        "visited": 24,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 24,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 24,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 26,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 24,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 28,
+        "witness": [
+          2,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 28,
+        "witness": [
+          2,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 24,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    }
+  },
+  "163": {
+    "4": {
+      "targeted": {
+        "visited": 22,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "predictive": {
+        "visited": 22,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "shortest": {
+        "visited": 22,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "adaptive": {
+        "visited": 37,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 22,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "original": {
+        "visited": 37,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 24,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 46,
+        "witness": [
+          2,
+          1,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 29,
+        "witness": [
+          1,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 22,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "shortest": {
+        "visited": 22,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "adaptive": {
+        "visited": 21,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 22,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "original": {
+        "visited": 31,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 24,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 46,
+        "witness": [
+          2,
+          1,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 23,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 23,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 23,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 22,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "original": {
+        "visited": 30,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 24,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 46,
+        "witness": [
+          2,
+          1,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 23,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 23,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 23,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 23,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 30,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 41,
+        "witness": [
+          2,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 40,
+        "witness": [
+          2,
+          1,
+          9
+        ]
+      }
+    }
+  },
+  "179": {
+    "4": {
+      "targeted": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 28,
+        "witness": [
+          1,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 28,
+        "witness": [
+          1,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 32,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 28,
+        "witness": [
+          1,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 32,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 28,
+        "witness": [
+          1,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 31,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 30,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    }
+  },
+  "193": {
+    "4": {
+      "targeted": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          10
+        ]
+      },
+      "predictive": {
+        "visited": 20,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "shortest": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 20,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "coverage": {
+        "visited": 20,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "uniform": {
+        "visited": 39,
+        "witness": [
+          1,
+          0,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 46,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 20,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "shortest": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 20,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "coverage": {
+        "visited": 20,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "uniform": {
+        "visited": 38,
+        "witness": [
+          1,
+          0,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 46,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 20,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "shortest": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 22,
+        "witness": [
+          0,
+          6,
+          10
+        ]
+      },
+      "coverage": {
+        "visited": 24,
+        "witness": [
+          0,
+          6,
+          10
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "uniform": {
+        "visited": 41,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 44,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 22,
+        "witness": [
+          0,
+          6,
+          10
+        ]
+      },
+      "coverage": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 30,
+        "witness": [
+          1,
+          4,
+          6,
+          10
+        ]
+      },
+      "uniform": {
+        "visited": 38,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 36,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      }
+    }
+  },
+  "211": {
+    "4": {
+      "targeted": {
+        "visited": 21,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 24,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 21,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 22,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 24,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 46,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 20,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 23,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 21,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 22,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 23,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 21,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 46,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 22,
+        "witness": [
+          0,
+          4,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 19,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 20,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 22,
+        "witness": [
+          0,
+          4,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 19,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 43,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 22,
+        "witness": [
+          0,
+          4,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 22,
+        "witness": [
+          0,
+          4,
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 22,
+        "witness": [
+          0,
+          4,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 22,
+        "witness": [
+          0,
+          4,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 22,
+        "witness": [
+          0,
+          4,
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          10
+        ]
+      },
+      "uniform": {
+        "visited": 34,
+        "witness": [
+          1,
+          0,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 37,
+        "witness": [
+          2,
+          0,
+          9
+        ]
+      }
+    }
+  },
+  "223": {
+    "4": {
+      "targeted": {
+        "visited": 24,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 24,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 24,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 29,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 24,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 24,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 24,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 29,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 24,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 24,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 28,
+        "witness": [
+          1,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          7,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 28,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 27,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 28,
+        "witness": [
+          1,
+          7,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 24,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 28,
+        "witness": [
+          1,
+          7,
+          9
+        ]
+      },
+      "coverage": {
+        "visited": 22,
+        "witness": [
+          0,
+          7,
+          9
+        ]
+      },
+      "original": {
+        "visited": 30,
+        "witness": [
+          0,
+          4,
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 26,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    }
+  },
+  "239": {
+    "4": {
+      "targeted": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 26,
+        "witness": [
+          2,
+          6,
+          10
+        ]
+      },
+      "coverage": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 26,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 26,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "8": {
+      "targeted": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "predictive": {
+        "visited": 28,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 26,
+        "witness": [
+          2,
+          6,
+          10
+        ]
+      },
+      "coverage": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 26,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "16": {
+      "targeted": {
+        "visited": 23,
+        "witness": [
+          0,
+          6,
+          10
+        ]
+      },
+      "predictive": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 26,
+        "witness": [
+          2,
+          6,
+          10
+        ]
+      },
+      "coverage": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 26,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    },
+    "32": {
+      "targeted": {
+        "visited": 23,
+        "witness": [
+          0,
+          6,
+          10
+        ]
+      },
+      "predictive": {
+        "visited": 26,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "shortest": {
+        "visited": 27,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "adaptive": {
+        "visited": 23,
+        "witness": [
+          0,
+          6,
+          10
+        ]
+      },
+      "coverage": {
+        "visited": 25,
+        "witness": [
+          0,
+          6,
+          9
+        ]
+      },
+      "original": {
+        "visited": 19,
+        "witness": [
+          6,
+          9
+        ]
+      },
+      "uniform": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      },
+      "plain": {
+        "visited": 25,
+        "witness": [
+          0,
+          1,
+          9
+        ]
+      }
+    }
+  }
+}

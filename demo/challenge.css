@@ -1,0 +1,66 @@
+h2 {font-size:1.4rem; letter-spacing:-.035em}
+h3 {font-size:1rem; margin:0}
+p {line-height:1.55}
+.flex {display:flex; justify-content:space-between; gap:12px; align-items:center; flex-wrap:wrap}
+.section {margin:30px 0 14px}
+#headline {background:var(--ink); color:#fff; padding:26px; border:0}
+#headline .kicker {color:#aececc}
+#verdict {color:#ffceaa; font-size:.87rem; font-weight:650}
+#hero {display:grid;grid-template-columns:1fr 1fr 1.2fr; gap:15px; margin:22px 0}
+#hero div {font-weight:600; font-size:.92rem; color:#d2e0e2}
+#hero strong {display:block;font:600 clamp(1.6rem,4vw,2.7rem) var(--mono); letter-spacing:-.06em; margin-top:3px;color:#fff}
+#hero div:first-child strong {color:#97e1cb}
+#hero div:nth-child(2) strong {color:#cabdff}
+#intervals {display:flex;flex-wrap:wrap;gap:10px 32px;border-top:1px solid #ffffff42; margin:18px 0 0;padding:13px 0 0;color:#d9e6e3;font-size:.89rem}
+.explain {display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;margin:29px 0;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.explain h2 {grid-column:1/-1}
+.explain p, details p {font-size:.94rem;color:var(--muted)}
+.btn, select {background:#fff; color:var(--teal);font-weight:650;border:1px solid #c2cfca;padding:9px 12px;font-size:.88rem;border-radius:9px}
+.open {background:var(--teal);color:#fff;text-decoration:none;border-color:transparent}
+.filters {display:grid;grid-template-columns:1fr 1.4fr 1.4fr;gap:16px}
+label {color:var(--muted);font-size:.82rem;font-weight:600}
+select {display:block;width:100%;color:var(--ink);margin-top:6px}
+.caption {font-size:.87rem; color:var(--muted);margin:9px 0}
+#budgets {display:grid;grid-template-columns:repeat(4,1fr);gap:10px; margin:16px 0}
+#budgets button {background:#fff; border:1px solid var(--line);padding:14px;text-align:left;font-weight:650;line-height:1.4}
+#budgets button[aria-pressed=true] {background:#ebf8f2;box-shadow:inset 0 0 0 2px var(--teal)}
+#budgets code {display:block;font-size:1.25rem;color:var(--teal);margin-top:4px}
+#budgets small {display:block;color:var(--muted);font-size:.78rem;font-weight:400}
+.cols {display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px}
+.chart {padding:22px}
+.legend,.difference,.bar {display:grid;align-items:center;gap:8px; font-size:.85rem}
+.legend {grid-template-columns:1fr 1fr;margin:18px 72px 6px 40px;color:var(--muted);font-size:.75rem}
+.legend span:last-child {text-align:right}
+.difference {grid-template-columns:32px 1fr 68px;width:100%;padding:5px 0; border-radius:4px; text-align:left}
+.difference[aria-pressed=true] {background:#edf4ee; font-weight:700}
+.difference div,.bar div {position:relative;height:10px;background:#eef2f1;border-radius:3px;overflow:hidden}
+.difference div:after {content:"";position:absolute;left:50%;width:1px;top:0;bottom:0;background:#7c9296}
+.difference i,.bar i {display:block;height:100%;position:absolute}
+.difference code:last-child,.bar code {text-align:right}
+.bar {grid-template-columns:85px 1fr 64px;border-bottom:1px solid #ecf0ef;padding:10px 0}
+#diagnosis,#witnesses {display:grid; grid-template-columns:1fr 1fr; gap:12px;margin:20px 0}
+#witnesses div {padding:16px; background:#f3f6f5; border-radius:10px; border-top:3px solid var(--teal)}
+#witnesses div:nth-child(2) {border-color:var(--indigo)}
+#witnesses code {display:block; margin:12px 0; font-size:.91rem; line-height:1.6}
+#witnesses a {color:var(--teal);font-weight:650;font-size:.91rem}
+#diagnosis div {background:#eff7f3;padding:15px;border-radius:10px;border-left:3px solid var(--teal)}
+#diagnosis .miss {background:#fff3ec;border-color:var(--rust)}
+#diagnosis p {font-size:.89rem;margin-top:6px}
+#case {margin:12px 0 20px}
+details p {padding-bottom:12px}
+footer code {overflow-wrap:anywhere}
+@media(max-width:760px){
+  .filters,.cols,.explain {grid-template-columns:1fr;gap:9px}
+  #hero,#budgets {grid-template-columns:1fr 1fr}
+  #hero div:last-child {grid-column:1/-1}
+  #headline,.chart {padding:16px}
+  #diagnosis,#witnesses {grid-template-columns:1fr}
+  .section {margin-top:19px}
+  .legend {font-size:.69rem;margin-right:55px}
+  .difference {grid-template-columns:30px 1fr 60px;font-size:.8rem}
+  .bar {grid-template-columns:72px 1fr 55px}
+  #budgets button {padding:11px}
+  .chart {margin:0}
+  #budgets code {font-size:1rem}
+  .btn {font-size:.83rem}
+}
