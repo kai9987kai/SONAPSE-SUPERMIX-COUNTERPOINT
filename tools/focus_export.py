@@ -72,7 +72,7 @@ def write_files(out, payload, log):
         for method in ("targeted",peer):
             labels = log["common"] + log["arms"][method]["labels"][:2*budget]
             for i,(word,y) in enumerate(labels,1):
-                writer.writerow([method,i,"common" if i<=153 else "replay",len(word),
+                writer.writerow([method,i,"common" if i<=len(log["common"]) else "replay",len(word),
                                  " ".join(domain.EVENTS[x] for x in word),domain.ACTIONS[y]])
 
 

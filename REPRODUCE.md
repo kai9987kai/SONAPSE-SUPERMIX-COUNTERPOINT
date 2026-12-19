@@ -1,5 +1,41 @@
 # Reproduction and resumption
 
+## V5 · Whole-program fitting and two adaptive questions
+
+Open [the explorer](demo/pinpoint.html) directly or start `python -m http.server 8794 --bind 127.0.0.1 --directory demo` and visit [the local page](http://127.0.0.1:8794/pinpoint.html). See the [viewer guide](docs/v5-viewer.md) for the live comparison and exports. From the repository root, use CPython 3.12.10, NumPy 2.4.3 and LF files as in V4. Preserve the V2–V4 archives. The offline browser check uses Python Playwright and Chromium.
+
+~~~sh
+python -m pinpoint run --out runs/v5
+python tools/audit_pinpoint.py --run runs/v5
+python -m pinpoint verify --run runs/v5
+python -m pinpoint verify --run runs/v5-dev
+python -m unittest discover -s tests
+python tools/check_pinpoint.py
+~~~
+
+The first command checks an existing seal and exits. The [independent audit](docs/v5-audit.md) checks the evidence and decisions with the stored interval endpoints. Full verification reconstructs the training paths from recorded answers, regenerates the histories and case records and recomputes the intervals. To repeat training in fresh directories, use `python -m pinpoint develop --out build/v5-dev` and `python -m pinpoint run --out build/v5-repeat`. Repeat a command to resume interrupted work. The [source freeze](configs/freeze-v5.json) already binds the development receipt. Repeating this design reuses the same examples.
+
+### Extract results and individual trials
+
+~~~sh
+python -m tools.publish_local_v5 --run runs/v5 --demo build/v5-assets
+python -m tools.pinpoint_report --run runs/v5 --out build/v5-report
+python -m tools.pinpoint_export --seed 30002 --panel lean --budget 1 --peer matched --cell primary --find loss --out build/v5-example
+~~~
+
+The first two commands regenerate the demo data and report tables. The third exports the paired histories, both CPT1 controllers and the full paid question log. Use an empty destination. In [Live lab](demo/live.html#v5=30002,1,matched,lean), choose **Open pair JSON** and select the exported `pair.json`. Try `--find win` for the other outcome, or replace `--cell primary --find loss` with `--cell braid --pair 20` for a one-based family index. Three [example bundles](examples/v5) are included.
+
+Every seed directory stores the checkpoint, costs, answers and 64 consecutive 476-byte tables in `models.bin`. Standard precedes lean. Within each panel the order is budget first, then method, following the [configuration](configs/pinpoint-v5.json). The shared `ids.json` maps panel, seed, budget and arm to a zero-based index in `tables.bin`, `scores.json.gz` and `products.json`. The decompressed `cases.gz` holds signed int8 values with shape 1,809 × 43,008 × 2 × 2 in table, pair, member, field order. Fields are final action and zero-based first error (−1 if clean). The two panels share the same histories. Do not count them as independent test sets.
+
+### Native replay
+
+~~~sh
+python -m tools.native_pinpoint --run runs/v5 --native runs/v2-arm64 --out build/v5-arm64.json
+python -m tools.native_pinpoint --run runs/v5 --native runs/v2-x64 --out build/v5-x64.json
+~~~
+
+The [C99 builds](docs/v2-native.md) ran on the same Windows ARM64 host with x64 under emulation. All 4,096 Targeted and Matched selections at one and two replays reduce to 84 distinct tables. Each table ran on both wire representations across 86,016 histories. Each build checked 1,295,528,976 ticks including boundary resets. Both [ARM64](runs/v5-arm64.json) and [x64](runs/v5-x64.json) matched the archived actions, transitions, final outputs and first errors. The only differing receipt fields are the binary, build receipt and target. The all-history equivalence test is separate from this native replay.
+
 ## V4 · Replay with one to 32 units
 
 Open [the results explorer](demo/focus.html) directly or use the [local page](http://127.0.0.1:8794/focus.html) with the server command below. Use the same CPython 3.12.10 and NumPy 2.4.3 setup as V3. Keep the project directory intact, including V2 and V3 splits, and preserve LF line endings. Run from the project root.

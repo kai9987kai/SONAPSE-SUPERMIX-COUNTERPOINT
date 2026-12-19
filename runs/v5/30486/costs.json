@@ -1,0 +1,342 @@
+{
+  "standard": {
+    "1": {
+      "targeted": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 630
+      },
+      "matched": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 630
+      },
+      "previous": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 631
+      },
+      "refit": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 630
+      },
+      "entropy": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 630
+      },
+      "random": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 633
+      },
+      "steer": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 630
+      },
+      "weighted": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 631
+      },
+      "predictive": {
+        "labels": 155,
+        "unique": 154,
+        "ticks": 633
+      }
+    },
+    "2": {
+      "targeted": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 639
+      },
+      "matched": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 639
+      },
+      "previous": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 641
+      },
+      "refit": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 639
+      },
+      "entropy": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 639
+      },
+      "random": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 643
+      },
+      "steer": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 639
+      },
+      "weighted": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 638
+      },
+      "predictive": {
+        "labels": 157,
+        "unique": 156,
+        "ticks": 641
+      }
+    },
+    "4": {
+      "targeted": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 657
+      },
+      "matched": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 657
+      },
+      "previous": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 657
+      },
+      "refit": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 657
+      },
+      "entropy": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 657
+      },
+      "random": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 661
+      },
+      "steer": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 657
+      },
+      "weighted": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 652
+      },
+      "predictive": {
+        "labels": 161,
+        "unique": 160,
+        "ticks": 661
+      }
+    },
+    "8": {
+      "targeted": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 695
+      },
+      "matched": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 695
+      },
+      "previous": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 695
+      },
+      "refit": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 695
+      },
+      "entropy": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 695
+      },
+      "random": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 699
+      },
+      "steer": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 695
+      },
+      "weighted": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 684
+      },
+      "predictive": {
+        "labels": 169,
+        "unique": 168,
+        "ticks": 703
+      }
+    }
+  },
+  "lean": {
+    "1": {
+      "targeted": {
+        "labels": 101,
+        "unique": 101,
+        "ticks": 384
+      },
+      "matched": {
+        "labels": 101,
+        "unique": 101,
+        "ticks": 384
+      },
+      "previous": {
+        "labels": 101,
+        "unique": 101,
+        "ticks": 389
+      },
+      "refit": {
+        "labels": 101,
+        "unique": 101,
+        "ticks": 384
+      },
+      "entropy": {
+        "labels": 101,
+        "unique": 101,
+        "ticks": 384
+      },
+      "random": {
+        "labels": 101,
+        "unique": 101,
+        "ticks": 384
+      },
+      "steer": {
+        "labels": 101,
+        "unique": 101,
+        "ticks": 384
+      }
+    },
+    "2": {
+      "targeted": {
+        "labels": 103,
+        "unique": 103,
+        "ticks": 392
+      },
+      "matched": {
+        "labels": 103,
+        "unique": 103,
+        "ticks": 392
+      },
+      "previous": {
+        "labels": 103,
+        "unique": 103,
+        "ticks": 397
+      },
+      "refit": {
+        "labels": 103,
+        "unique": 103,
+        "ticks": 392
+      },
+      "entropy": {
+        "labels": 103,
+        "unique": 103,
+        "ticks": 392
+      },
+      "random": {
+        "labels": 103,
+        "unique": 103,
+        "ticks": 395
+      },
+      "steer": {
+        "labels": 103,
+        "unique": 103,
+        "ticks": 392
+      }
+    },
+    "4": {
+      "targeted": {
+        "labels": 107,
+        "unique": 107,
+        "ticks": 409
+      },
+      "matched": {
+        "labels": 107,
+        "unique": 107,
+        "ticks": 409
+      },
+      "previous": {
+        "labels": 107,
+        "unique": 107,
+        "ticks": 417
+      },
+      "refit": {
+        "labels": 107,
+        "unique": 107,
+        "ticks": 409
+      },
+      "entropy": {
+        "labels": 107,
+        "unique": 107,
+        "ticks": 409
+      },
+      "random": {
+        "labels": 107,
+        "unique": 107,
+        "ticks": 411
+      },
+      "steer": {
+        "labels": 107,
+        "unique": 107,
+        "ticks": 409
+      }
+    },
+    "8": {
+      "targeted": {
+        "labels": 115,
+        "unique": 115,
+        "ticks": 447
+      },
+      "matched": {
+        "labels": 115,
+        "unique": 115,
+        "ticks": 447
+      },
+      "previous": {
+        "labels": 115,
+        "unique": 115,
+        "ticks": 447
+      },
+      "refit": {
+        "labels": 115,
+        "unique": 115,
+        "ticks": 447
+      },
+      "entropy": {
+        "labels": 115,
+        "unique": 115,
+        "ticks": 447
+      },
+      "random": {
+        "labels": 115,
+        "unique": 115,
+        "ticks": 451
+      },
+      "steer": {
+        "labels": 115,
+        "unique": 115,
+        "ticks": 447
+      }
+    }
+  }
+}

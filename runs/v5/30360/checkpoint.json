@@ -1,0 +1,10 @@
+{
+  "seed": 30360,
+  "time": "2026-12-19T18:58:12.428748+00:00",
+  "seconds": 0.15050019999944197,
+  "sha256": {
+    "costs.json": "61c546eff5dc5047500785bbb600081e75263ecb666a197ea33123b74cb4a345",
+    "labels.json.gz": "29cc951636d925d460391e721b7774e8ed263cf001ec04677d1bc39e0e3f6033",
+    "models.bin": "a8bedb6abf62acdee728a14594e7544bf2b3b99b5b575ba79fe0abe28838d999"
+  }
+}

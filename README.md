@@ -1,5 +1,14 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V5 · The first two replays
+
+**Targeted beat V4 Matched on average and never lost a seed total** across 512 new seeds at one and two replays. With the original 153 starting labels, Targeted reached 100% at both budgets. Matched reached 52.60% and 78.26%. Perfect Matched controllers forced enough ties that the historical 80% strict-win test failed. With 99 labels to start, Targeted won all 512 seeds at both budgets. Matched still solved some individual pairs that Targeted missed.
+
+[Open the results](demo/pinpoint.html) · [Try the lean panel](demo/pinpoint.html#lean) · [Replay a loss](demo/live.html?archive=braid-30002-1-loss#v5=30002,1,matched,lean) · [Read the verdict](VERDICT-v5.md) · [Reproduce](REPRODUCE.md)
+
+* **What changed?** The learner fits whole programs using a task-specific set of possible operations, then plans two questions together. A new weighted control with this same predictor tied in three comparisons and trailed by 2.86 points at one lean replay. The broader promotion test failed. The [verdict](VERDICT-v5.md) separates the effects of fitting and question choice.
+* **Explore the evidence.** The [viewer guide](docs/v5-viewer.md) covers individual seeds, controller comparisons, paid questions and CSV exports. The [benchmark](docs/v5-cohort.md) contains 43,008 unseen pairs, including 12,288 long pairs across four new families. See [all seed totals](docs/v5/matched.csv), [the registration](PROTOCOL-v5.md), [the audit](docs/v5-audit.md) and [the receipt](runs/v5/receipt.json). The results apply to this finite synthetic task.
+
 ## V4 · Can Targeted beat Weighted early?
 
 **Yes against the original Weighted.** On four new six-edit tasks, Targeted scored 100% at both four and eight replays. Weighted scored 5.53% and 10.15%. Targeted won 255 and 250 of the 256 seed comparisons respectively, with the rest tied. Both reached 100% at 32.

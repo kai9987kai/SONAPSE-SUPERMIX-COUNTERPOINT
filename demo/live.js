@@ -1,5 +1,6 @@
 "use strict";
 
+const editions = {3: "frontier", 4: "focus", 5: "pinpoint"};
 function startLab(data, preset) {
   const E = LiveEngine;
   const $ = id => document.getElementById(id);
@@ -40,7 +41,7 @@ function startLab(data, preset) {
       $("swapEdition").href = "live.html?v=2";
       $("swapEdition").textContent = "Switch to V2";
     }
-    $("report").href = data.version === 4 ? "focus.html" : "frontier.html";
+    $("report").href = editions[data.version] + ".html" + (data.version === 5 ? "#" + data.panel : "");
     document.title = "Counterpoint · " + edition + " Live lab";
   }
   $("dictionary").textContent = codes.map((label, i) => i + " " + label).join("  ·  ");
@@ -209,6 +210,15 @@ function startLab(data, preset) {
 
   function mount() {
     const {run, cfg} = view;
+    if (data.version === 5) {
+      const panel = data.panel === "standard" ? "lean" : "standard";
+      const alternate = globalThis.CP_MODELS_V5[panel];
+      const peer = alternate.arms.includes(cfg.peer) ? cfg.peer : "matched";
+      $("version").textContent = "V5 · " + name(data.panel);
+      $("swapEdition").textContent = "Switch to " + name(panel) +
+        (peer !== cfg.peer ? " with Matched" : "");
+      $("swapEdition").href = "live.html#v5=" + [cfg.seed,cfg.budget,peer,panel].join(",");
+    }
     const ribbon = $("ribbon");
     ribbon.replaceChildren();
     $("other").textContent = $("logPeer").textContent = name(cfg.peer);
@@ -329,6 +339,7 @@ function startLab(data, preset) {
   }
   function csv(file, rows) {
     // All values are numbers, booleans or controlled vocabulary.
+    if (data.version === 5) rows.forEach((r,i) => r.push(i ? data.panel : "panel"));
     download(file + ".csv", rows.map(row => row.join(",")).join("\r\n") + "\r\n", "text/csv");
   }
 
@@ -367,6 +378,7 @@ function startLab(data, preset) {
     const payload = {format: "counterpoint.live.v2", seed: cfg.seed, budget: cfg.budget, peer: cfg.peer,
       stream: cfg.stream, number: run.pair.number, words: run.pair.words, tick, tables};
     if (data.version >= 3) Object.assign(payload,{format:"counterpoint.live.v" + data.version,receipt:data.receipt});
+    if (data.version === 5) payload.panel = data.panel;
     download("pair-" + run.pair.number + ".json", JSON.stringify(payload), "application/json");
   };
   $("load").onclick = () => { pause(); draw(); $("file").click(); };
@@ -461,16 +473,16 @@ function startLab(data, preset) {
     }
   };
   const example = preset && new URLSearchParams(location.search).get("example");
-  const archive = data.version === 4 && new URLSearchParams(location.search).get("archive");
+  const archive = data.version >= 4 && new URLSearchParams(location.search).get("archive");
   reset(settings(), (!location.hash || preset) && !example && !archive && !matchMedia("(prefers-reduced-motion: reduce)").matches && !document.hidden);
   if (archive) {
     const saved = data.archived?.[archive];
     if (!saved || [saved.seed,saved.budget,saved.peer].join(",") !== preset.join(",")) {
-      feedback("The archive link does not match these models. Open the case again from V4 results.", true);
+      feedback("The archive link does not match these models. Open the case again from V" + data.version + " results.", true);
     } else {
       const cfg = E.readReplay(JSON.stringify(saved), data);
       inspect({words:cfg.words,number:cfg.number,kind:"linked"},cfg,cfg.tick);
-      feedback("Archived V4 " + archive + " pair " + cfg.number + ". Stream scores are unchanged.");
+      feedback("Archived V" + data.version + " " + archive + " pair " + cfg.number + ". Stream scores are unchanged.");
     }
   } else if (example === "peer" || example === "target") {
     $("compare").open = true;
@@ -480,7 +492,7 @@ function startLab(data, preset) {
     else $("compare").scrollIntoView({block:"center"});
   }
   window.addEventListener("hashchange", () => {
-    if (preset || /^#v[34]=/.test(location.hash)) location.reload();
+    if (preset || /^#v[345]=/.test(location.hash)) location.reload();
     else linked();
   });
   linked();
@@ -492,16 +504,21 @@ function labFailure(error) {
 }
 
 // Load only the requested edition's controller library.
-const editionHash = /^#v([34])=/.exec(location.hash);
+const editionHash = /^#v([345])=/.exec(location.hash);
 if (editionHash) {
   const version = Number(editionHash[1]);
   const script = document.createElement("script");
-  const filename = version === 4 ? "focus-models.js" : "frontier-models.js";
+  const filename = editions[version] + "-models.js";
   script.src = filename;
   script.onerror = () => labFailure(Error("Missing " + filename));
   script.onload = () => {
     try {
-      const data = version === 4 ? globalThis.CP_MODELS_V4 : globalThis.CP_MODELS_V3;
+      const library = globalThis["CP_MODELS_V" + version];
+      const preset = location.hash.slice(4).split(",");
+      const panel = version === 5 ? preset.pop() : null;
+      if (version === 5 && !["standard","lean"].includes(panel)) throw Error("Invalid V5 panel.");
+      const data = panel ? library[panel] : library;
+      if (panel && data?.panel !== panel) throw Error("Mismatched V5 panel.");
       if (data?.version !== version || !data.receipt) throw Error("Mismatched controller library.");
       const bytes = data.tables.map(x => Array.from(atob(x), c => c.charCodeAt(0)));
       data.reference = bytes[data.reference];
@@ -509,7 +526,7 @@ if (editionHash) {
         const row = data.models[seed][b];
         for (const arm of data.arms) row[arm] = bytes[row[arm]];
       }
-      startLab(data,location.hash.slice(4).split(","));
+      startLab(data,preset);
     } catch (error) { labFailure(error); }
   };
   document.head.append(script);
