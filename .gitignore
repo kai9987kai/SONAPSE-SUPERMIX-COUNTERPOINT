@@ -7,3 +7,5 @@ dist/
 *.exe
 *.o
 *.su
+# Expanded from the verified copy in publication/ by restore_v9.py
+/runs/v9/selection.json

@@ -1,0 +1,40 @@
+/* Four new schedules, four V8 connector checks and seven fallback controls. */
+@media(min-width:731px) {
+  .brand { flex:none; }
+  .masthead { gap:20px; }
+  nav.edition { justify-content:flex-end; gap:10px; }
+  nav.edition a { font-size:.815rem; }
+}
+@media(min-width:931px) {
+  #panels button:nth-child(n+5):nth-child(-n+8) { grid-column:span 7; padding:8px 13px; }
+  #panels button:nth-child(n+5):nth-child(-n+8) span:first-child { flex-direction:row; }
+}
+#partialStudy { margin-top:13px; }
+#partialStudy .line .caption { margin-top:0; }
+#partialRows { margin:13px 0; }
+#partialRows > div {
+  display:grid;
+  grid-template-columns:.9fr repeat(3,1.2fr) minmax(8em,1fr);
+  align-items:center;
+  gap:5px;
+  font-size:.88rem;
+  margin-bottom:5px;
+  text-align:center;
+}
+#partialRows > div:first-child { font-size:.81rem; color:var(--muted); }
+#partialRows > div > :first-child { text-align:left; }
+#partialRows > div > :last-child { text-align:right; }
+#partialRows button { padding:8px; font:600 .94rem var(--mono); background:#eff3f1; }
+#partialRows button.pos { background:#e2f5ed; }
+#partialRows button.neg { background:#efebff; }
+#partialRows button:disabled { opacity:.8; color:var(--muted); background:#eff3f1; }
+#partialRows button:enabled:hover { text-decoration:underline; }
+@media(max-width:560px) {
+  #partialRows > div, #partialRows > div:first-child {
+    grid-template-columns:.9fr repeat(3,1fr) minmax(7em,1.3fr);
+    font-size:.72rem;
+    gap:3px;
+  }
+  #partialRows button { font-size:.78rem; padding:7px 0; }
+  #partialRows code { overflow-wrap:anywhere; }
+}

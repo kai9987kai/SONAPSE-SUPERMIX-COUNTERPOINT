@@ -1,0 +1,10 @@
+{
+  "panel": "pulse",
+  "seed": "70160",
+  "public_port_order": [
+    "ARM",
+    "CANCEL",
+    "IDLE",
+    "SWAP"
+  ]
+}

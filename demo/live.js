@@ -1,6 +1,6 @@
 "use strict";
 
-const editions = {3: "frontier", 4: "focus", 5: "pinpoint", 6: "horizon", 7: "prism", 8: "apex"};
+const editions = {3: "frontier", 4: "focus", 5: "pinpoint", 6: "horizon", 7: "prism", 8: "apex", 9: "delta"};
 function startLab(data, preset) {
   const E = LiveEngine;
   const $ = id => document.getElementById(id);
@@ -493,7 +493,7 @@ function startLab(data, preset) {
     else $("compare").scrollIntoView({block:"center"});
   }
   window.addEventListener("hashchange", () => {
-    if (preset || /^#v[345678]=/.test(location.hash)) location.reload();
+    if (preset || /^#v[3456789]=/.test(location.hash)) location.reload();
     else linked();
   });
   linked();
@@ -505,7 +505,7 @@ function labFailure(error) {
 }
 
 // Load only the requested edition's controller library.
-const editionHash = /^#v([345678])=/.exec(location.hash);
+const editionHash = /^#v([3456789])=/.exec(location.hash);
 if (editionHash) {
   const version = Number(editionHash[1]);
   const script = document.createElement("script");

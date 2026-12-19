@@ -1,0 +1,10 @@
+{
+  "panel": "stress",
+  "seed": "70013",
+  "public_port_order": [
+    "ARM",
+    "CANCEL",
+    "IDLE",
+    "SWAP"
+  ]
+}

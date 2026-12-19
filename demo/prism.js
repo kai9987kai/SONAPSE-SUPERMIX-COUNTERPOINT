@@ -25,6 +25,11 @@ function showPrism(library, options = {}) {
   }
   const groupName = index => index ? "Question " + index : "Same questions";
   const filterOptions = [];
+  for (const [key,label] of Object.entries(options.primaryFilters || {})) {
+    const option = new Option(label,key);
+    filterOptions.push(option);
+    $("filter").add(option);
+  }
   for (let i=0; i<=4; ++i) {
     const option = new Option(i ? "First difference at Q" + i : groupName(i),"diff" + i);
     filterOptions.push(option);
@@ -43,13 +48,16 @@ function showPrism(library, options = {}) {
   function controls(data,budget,peer) {
     for (const option of filterOptions) {
       const later = option.value.startsWith("diff") && Number(option.value.slice(4)) > 2*budget;
-      option.disabled = peer !== fixed || budget > 2 || later;
+      const outOfScope = options.primaryFilters?.[option.value] &&
+        ($("metric").value !== "complete" || $("task").value !== "primary");
+      option.disabled = peer !== fixed || budget > 2 || later || !!outOfScope;
       if (option.disabled && option.selected) $("filter").value = "all";
     }
   }
   function filter(value,data,budget) {
     if (value.startsWith("audit-")) return seed => tableGroup(data,seed,budget) === value.slice(6);
     if (value.startsWith("diff")) return seed => firstChange(data,seed,budget) === Number(value.slice(4));
+    if (options.primaryFilters?.[value]) return options.filter(value,data,budget);
   }
   function onPanel(data,{add,reset,pp,tone}) {
     options.onPanel?.(data,{add,reset,pp,tone});
@@ -76,7 +84,7 @@ function showPrism(library, options = {}) {
         };
       }
     }
-    $("auditNote").textContent = (options.version === 8 && !changes
+    $("auditNote").textContent = (options.version >= 8 && !changes
       ? "Both methods deployed identical tables throughout the first two replays."
       : exceptions
       ? "Targeted deployed a different, inexact table at " + exceptions + " seed and budget combinations."
@@ -188,7 +196,7 @@ function showPrism(library, options = {}) {
     }
     $("windowNote").textContent = (scheduled
       ? "Scheduled flag readings on this seed — " + slots.join(", ") + ". "
-      : "All remaining questions stay available. ") +
+      : options.windowNote?.[data.panel] || "All remaining questions stay available. ") +
       "Each method must skip the questions it already bought.";
   }
   const replicated = panels.scan?.decision.consistent && panels.fixture?.decision.consistent;

@@ -1,5 +1,15 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V9 · Can Targeted beat Local with the same predictor?
+
+**Higher average accuracy on all seven reliable layouts at both budgets. No layout passed the consistency test at both.** On Pulse, Targeted gained 0.49 percentage points at one replay and 12.14 at two. On Blackout it gained 0.79 and 8.83 points. At one replay both lost accuracy on two of four new families. Blackout also had 204 losing seeds at two.
+
+[Explore the results](demo/delta.html) · [Watch a win](demo/live.html?archive=curtain-70023-1-win#v9=70023,1,local,pulse) · [Watch a loss](demo/live.html?archive=curtain-70160-1-loss#v9=70160,1,local,pulse) · [Read the verdict](VERDICT-v9.md) · [Reproduce](REPRODUCE.md)
+
+* The [selector](docs/v9-planning.md) keeps Local's exact successes on a valid diagram. It plans four paid answers and can change an imperfect controller to preserve more of the guarded edits. The predictor and 476-byte deployment are unchanged. Some changes hurt individual cases. The [optional conservative mode](docs/v9-exact.md) only permits exact repairs.
+* The [registered experiment](PROTOCOL-v9.md) used 3,072 new seeds, 15 conditions and 215,040 held-out pairs in [30 families](docs/v9-cohort.md). The [viewer](docs/v9-viewer.md) separates partial improvements from exact recoveries and links to the Live lab.
+* Existing application calls retain their previous policies. V8 Targeted still leads V9 on Ring at two replays. See the [direct comparison](docs/v9/legacy.csv), [behavior breakdown](runs/v9-behavior.json) and [independent checks](docs/v9-audit.md).
+
 ## V8 · Can Targeted beat Myopic with the same predictor?
 
 **Yes on three reliable connector layouts.** At one replay Targeted gained **13.86, 14.25 and 18.00 percentage points** over Myopic on Ring, Tile and Paired. At two it gained **29.48, 30.61 and 30.68 points**. All six comparisons passed the registered consistency test with zero losing seeds. Most seeds tied, and the stricter test and promotion criteria failed.

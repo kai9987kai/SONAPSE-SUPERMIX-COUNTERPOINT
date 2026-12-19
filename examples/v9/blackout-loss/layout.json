@@ -1,0 +1,10 @@
+{
+  "panel": "blackout",
+  "seed": "70010",
+  "public_port_order": [
+    "SWAP",
+    "ARM",
+    "CANCEL",
+    "IDLE"
+  ]
+}

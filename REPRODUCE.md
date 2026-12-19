@@ -1,5 +1,34 @@
 # Reproduction and resumption
 
+## V9 · Targeted and Local on the same devices
+
+Use CPython 3.12.10 and NumPy 2.4.3 from the project root with LF endings. The [registration](configs/freeze-v9.json) binds the [protocol](PROTOCOL-v9.md), all scored sources, prior campaign receipts and the development receipt. Keep all earlier campaigns in place. The run command on the sealed directory checks its integrity. Verification reconstructs the training paths from recorded answers, recompiles every controller and regenerates every split, action score, interval and decision. The [separate audit](docs/v9-audit.md) also enumerates all four possible mounts for every diagram.
+
+~~~sh
+python -B -m delta run --out runs/v9
+python -B -m delta verify --run runs/v9
+python -B -m delta verify --run runs/v9-dev
+python -B tools/audit_delta.py --run runs/v9
+python -B -m tools.delta_bounds
+python -B -m unittest discover -s tests
+python -B -m tools.check_delta
+~~~
+
+For separate copies use `python -B -m delta develop --out build/v9-dev` and `python -B -m delta run --out build/v9-repeat`. Resume partial output by repeating the same command. Those copies use the same cases. A new hypothesis needs a fresh registration and held-out histories.
+
+Open [V9](demo/delta.html) directly or run `python -m http.server 8794 --bind 127.0.0.1 --directory demo` and visit [the local dashboard](http://127.0.0.1:8794/delta.html). See the [viewer guide](docs/v9-viewer.md). Browser checks use Playwright and Chromium. The commands below use new destinations. The first legacy command reconstructs V8 predictions independently of test scores. The second compares the saved programs and Local's full transcripts with the sealed run. [Native verification](docs/v2-native.md) reuses the two verified build directories.
+
+~~~sh
+python -B -m tools.delta_report --run runs/v9 --out build/v9-report
+python -B -m tools.delta_behavior --run runs/v9 --out build/v9-behavior.json
+python -B -m tools.delta_legacy --cache build/v9-replay.jsonl
+python -B -m tools.delta_legacy --cache build/v9-replay.jsonl --out build/v9-replay.csv
+python -B -m tools.publish_local_v9 --run runs/v9 --demo build/v9-assets
+python -B -m tools.delta_export --run runs/v9 --panel pulse --seed 70001 --budget 1 --peer local --cell curtain --pair 1 --out build/v9-pair
+python -B -m tools.native_delta --run runs/v9 --native runs/v2-arm64 --out build/v9-arm64.json
+python -B -m tools.native_delta --run runs/v9 --native runs/v2-x64 --out build/v9-x64.json
+~~~
+
 ## V8 · Protected replay with a public connector diagram
 
 Use CPython 3.12.10 and NumPy 2.4.3 at the project root, preserving LF endings. The original [registration](configs/freeze-v8.json) binds the [source and protocol](PROTOCOL-v8.md) and the original development receipt. Reissuing the run command on the sealed archive checks its integrity and exits. The verify command rebuilds every policy from the archived answers, recompiles every controller, regenerates the cohorts, scores every tick and recomputes intervals and decisions. The [independent audit](docs/v8-audit.md) reconstructs the predictor and orders separately. The [counterfactual enumeration](docs/v8-planning.md) uses only the public configuration.

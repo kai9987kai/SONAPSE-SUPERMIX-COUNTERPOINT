@@ -1,0 +1,10 @@
+{
+  "panel": "paired",
+  "seed": "70001",
+  "public_port_order": [
+    "CANCEL",
+    "ARM",
+    "SWAP",
+    "IDLE"
+  ]
+}
