@@ -1,5 +1,33 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V8 · Can Targeted beat Myopic with the same predictor?
+
+**Yes on three reliable connector layouts.** At one replay Targeted gained **13.86, 14.25 and 18.00 percentage points** over Myopic on Ring, Tile and Paired. At two it gained **29.48, 30.61 and 30.68 points**. All six comparisons passed the registered consistency test with zero losing seeds. Most seeds tied, and the stricter test and promotion criteria failed.
+
+[Explore the results](demo/apex.html) · [Watch a win](demo/live.html?archive=crossing-60001-1-win#v8=60001,1,myopic,ring) · [Watch a loss](demo/live.html?archive=crossing-60013-2-loss#v8=60013,2,myopic,stress) · [Full verdict](VERDICT-v8.md) · [Reproduce](REPRODUCE.md)
+
+* The [planner](docs/v8-planning.md) uses a public drawing that limits the device to four possible wirings. Myopic ignores it. Both use the unchanged V5 predictor and 476-byte deployment, buying two answers per replay. On a supported device Targeted keeps Myopic's deployment or recovers the device exactly at both checkpoints.
+* The [registered study](PROTOCOL-v8.md) used 2,560 fresh seeds and 159,744 unseen pairs. The [four new families](docs/v8-cohort.md) have identical correct actions until the final tick. The [viewer](docs/v8-viewer.md) exposes the drawing, all 24 leaders, the paid ledger and live playback.
+* Local also exploits the drawing and led at one replay. Targeted led at two, reaching 100% on Ring and Tile. Without a drawing Targeted uses Myopic and tied on every V7 repeat. With an unreliable drawing it lost 4.76 points at two replays. The [independent checker](docs/v8-audit.md) and [all-mount analysis](docs/v8/bounds.json) cover the limits of this synthetic result.
+
+### Using the planner without changing previous behavior
+
+The [compatibility entry point](targeted_replay.py) keeps V7 on the original schedules. The [supplementary comparison](docs/v8/legacy.csv) found that using Myopic as a blanket fallback can lose 1.58 points on Open at two replays. Use the diagram-aware path only when the caller can certify that the registered geometry and public order describe its device.
+
+~~~python
+from targeted_replay import fit
+from apex.replay import layout
+
+# anchor(word) and device((state, port, probe)) are the existing terminal-answer callbacks.
+models, ledger = fit(anchor, device, seed, [1, 2], "open", ["targeted"])
+
+# Only for a known Ring installation matching layout(seed, "ring").
+order = layout(seed, "ring")
+models, ledger = fit(anchor, device, seed, [1, 2], "ring", ["targeted"], trusted_layout=True)
+~~~
+
+An untrusted connector defaults to V7 Cold on the supplied device. The benchmark reports the registered V8 policies separately, including the deliberately unreliable Stress case.
+
 ## V7 · Can Targeted beat Peak with the same predictor?
 
 **Yes when flag readings are scheduled. The unrestricted comparisons tied.** On Scan, Targeted scored **60.33% vs 44.02%** at one replay and **94.54% vs 80.53%** at two. The fixed-sensor replication gained 23.93 and 23.78 percentage points. Most seeds tied. No seed lost to Peak. Both scheduled panels passed the registered consistency test. The stricter all-seed and promotion tests failed. The simpler Myopic planner beat Targeted by 1.48 points at one Scan replay and tied at two.

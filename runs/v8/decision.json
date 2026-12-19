@@ -1,0 +1,1003 @@
+{
+  "ring": {
+    "strict": false,
+    "consistent": true,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 364,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9918037402916913
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1355,
+          "win_share": 0.203690036900369,
+          "loss_upper95": 0.4377932952055472,
+          "win_lower95": 0.18581283365065926
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 364,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9918037402916913
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1705,
+          "win_share": 0.5888563049853373,
+          "loss_upper95": 0.28870731241128134,
+          "win_lower95": 0.568859998654959
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1707,
+          "win_share": 0.7170474516695958,
+          "loss_upper95": 0.2018480493990782,
+          "win_lower95": 0.6985537099086412
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 812,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9963174717395368
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 49,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.940693985810303
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 812,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9963174717395368
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1819,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9983544437745738
+        },
+        "random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 2324,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9987117890312315
+        }
+      }
+    },
+    "promotion": false
+  },
+  "tile": {
+    "strict": false,
+    "consistent": true,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 375,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9920432048235392
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1342,
+          "win_share": 0.27347242921013415,
+          "loss_upper95": 0.396936412198718,
+          "win_lower95": 0.2534671224187264
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 375,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9920432048235392
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1659,
+          "win_share": 0.6136226642555757,
+          "loss_upper95": 0.2648778041258144,
+          "win_lower95": 0.5935197287271443
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1720,
+          "win_share": 0.711046511627907,
+          "loss_upper95": 0.2074514317832572,
+          "win_lower95": 0.6925199238953208
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 841,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9964442294372959
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 15,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.8189637274779153
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 841,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9964442294372959
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1860,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9983906875849932
+        },
+        "random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 2333,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9987167553649754
+        }
+      }
+    },
+    "promotion": false
+  },
+  "paired": {
+    "strict": false,
+    "consistent": true,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 516,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9942111377080634
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1026,
+          "win_share": 0.310916179337232,
+          "loss_upper95": 0.2910874280098734,
+          "win_lower95": 0.2870838370315618
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 516,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9942111377080634
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1683,
+          "win_share": 0.5965537730243613,
+          "loss_upper95": 0.27997588979496535,
+          "win_lower95": 0.5764728670681918
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1860,
+          "win_share": 0.6897849462365592,
+          "loss_upper95": 0.23939900054077712,
+          "win_lower95": 0.671659826849119
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 851,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9964859393737404
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 100,
+          "win_share": 0.78,
+          "loss_upper95": 0.012248827699959497,
+          "win_lower95": 0.700988204107122
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 851,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9964859393737404
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1840,
+          "win_share": 0.9994565217391305,
+          "loss_upper95": 0.001851717619187454,
+          "win_lower95": 0.9974244342066838
+        },
+        "random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 2319,
+          "win_share": 0.9969814575247952,
+          "loss_upper95": 0.005129815825000605,
+          "win_lower95": 0.9943377799118671
+        }
+      }
+    },
+    "promotion": false
+  },
+  "stress": {
+    "strict": false,
+    "consistent": false,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 411,
+          "win_share": 0.6423357664233577,
+          "loss_upper95": 0.06556432534392997,
+          "win_lower95": 0.6015529108980029
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 962,
+          "win_share": 0.3794178794178794,
+          "loss_upper95": 0.2473682349666575,
+          "win_lower95": 0.3534640810661934
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 411,
+          "win_share": 0.6423357664233577,
+          "loss_upper95": 0.06556432534392997,
+          "win_lower95": 0.6015529108980029
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1616,
+          "win_share": 0.510519801980198,
+          "loss_upper95": 0.32435832579671264,
+          "win_lower95": 0.48975425465325484
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1568,
+          "win_share": 0.6543367346938775,
+          "loss_upper95": 0.22543634905200882,
+          "win_lower95": 0.6340595944757117
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 677,
+          "win_share": 0.397341211225997,
+          "loss_upper95": 0.17175726685655746,
+          "win_lower95": 0.3660444419729535
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 614,
+          "win_share": 0.4576547231270358,
+          "loss_upper95": 0.14152339989873264,
+          "win_lower95": 0.42397334412742405
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 677,
+          "win_share": 0.397341211225997,
+          "loss_upper95": 0.17175726685655746,
+          "win_lower95": 0.3660444419729535
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1575,
+          "win_share": 0.8641269841269841,
+          "loss_upper95": 0.09314457804130738,
+          "win_lower95": 0.8491036347987391
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 2116,
+          "win_share": 0.9201323251417769,
+          "loss_upper95": 0.07465837524252317,
+          "win_lower95": 0.9097642049094474
+        }
+      }
+    },
+    "promotion": false
+  },
+  "scan": {
+    "strict": false,
+    "consistent": false,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 673,
+          "win_share": 0.8514115898959881,
+          "loss_upper95": 0.045960671982482326,
+          "win_lower95": 0.8269731840694685
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 950,
+          "win_share": 0.9063157894736842,
+          "loss_upper95": 0.04132583240060983,
+          "win_lower95": 0.8892873155651217
+        },
+        "random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 991,
+          "win_share": 0.893037336024218,
+          "loss_upper95": 0.04847993797360162,
+          "win_lower95": 0.8755066378835374
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 321,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9907109133226107
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 635,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9952934221938665
+        },
+        "random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1202,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9975108134304939
+        }
+      }
+    },
+    "promotion": false
+  },
+  "fixture": {
+    "strict": false,
+    "consistent": false,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 754,
+          "win_share": 0.916445623342175,
+          "loss_upper95": 0.030264975959434004,
+          "win_lower95": 0.897965354105527
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1042,
+          "win_share": 0.9097888675623801,
+          "loss_upper95": 0.04343532952937279,
+          "win_lower95": 0.893835922600533
+        },
+        "random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 980,
+          "win_share": 0.8979591836734694,
+          "loss_upper95": 0.045960671982482326,
+          "win_lower95": 0.8806439948311244
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 566,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9947211690522809
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1168,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9974384471146632
+        },
+        "random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1203,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.997512880004514
+        }
+      }
+    },
+    "promotion": false
+  },
+  "open": {
+    "strict": false,
+    "consistent": false,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 810,
+          "win_share": 0.725925925925926,
+          "loss_upper95": 0.09641756248549416,
+          "win_lower95": 0.6989434049652914
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 879,
+          "win_share": 0.8111490329920364,
+          "loss_upper95": 0.07342074157097511,
+          "win_lower95": 0.7881018231675376
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 985,
+          "win_share": 0.8730964467005076,
+          "loss_upper95": 0.056422664954075774,
+          "win_lower95": 0.854311434396988
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 399,
+          "win_share": 0.8270676691729323,
+          "loss_upper95": 0.032833320467520855,
+          "win_lower95": 0.7928863232926284
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 632,
+          "win_share": 0.8955696202531646,
+          "loss_upper95": 0.0315505273894372,
+          "win_lower95": 0.8733724509567711
+        },
+        "random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1251,
+          "win_share": 0.9800159872102319,
+          "loss_upper95": 0.013612652287523508,
+          "win_lower95": 0.9722003074052994
+        }
+      }
+    },
+    "promotion": false
+  },
+  "burst": {
+    "strict": false,
+    "consistent": false,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 394,
+          "win_share": 0.7690355329949239,
+          "loss_upper95": 0.04217020723860854,
+          "win_lower95": 0.7313913534630574
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 530,
+          "win_share": 0.7660377358490567,
+          "loss_upper95": 0.05600582386573327,
+          "win_lower95": 0.7337796221909991
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1053,
+          "win_share": 0.8537511870845205,
+          "loss_upper95": 0.06846258733918376,
+          "win_lower95": 0.8346319347750195
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 406,
+          "win_share": 0.874384236453202,
+          "loss_upper95": 0.025090964083037015,
+          "win_lower95": 0.8440456851195042
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 755,
+          "win_share": 0.904635761589404,
+          "loss_upper95": 0.03411352669846757,
+          "win_lower95": 0.8851938364772349
+        },
+        "random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1295,
+          "win_share": 0.9621621621621622,
+          "loss_upper95": 0.02422291647331254,
+          "win_lower95": 0.9522369969074211
+        }
+      }
+    },
+    "promotion": false
+  },
+  "static": {
+    "strict": false,
+    "consistent": false,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 634,
+          "win_share": 0.7965299684542587,
+          "loss_upper95": 0.05808881504400154,
+          "win_lower95": 0.7684367224760282
+        },
+        "random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1692,
+          "win_share": 0.9680851063829787,
+          "loss_upper95": 0.026389729311105503,
+          "win_lower95": 0.9601278514328933
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1874,
+          "win_share": 1.0,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": 0.9984027005894272
+        }
+      }
+    },
+    "promotion": false
+  },
+  "shuffled": {
+    "strict": false,
+    "consistent": false,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 635,
+          "win_share": 0.7889763779527559,
+          "loss_upper95": 0.060168868901384176,
+          "win_lower95": 0.7605786101632297
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1598,
+          "win_share": 0.8879849812265331,
+          "loss_upper95": 0.07877868713329161,
+          "win_lower95": 0.8741622458855878
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 463,
+          "win_share": 0.978401727861771,
+          "loss_upper95": 0.0066168571833753465,
+          "win_lower95": 0.9636399557654856
+        },
+        "random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1816,
+          "win_share": 0.9972466960352423,
+          "loss_upper95": 0.00410223363633655,
+          "win_lower95": 0.9942196676243968
+        }
+      }
+    },
+    "promotion": false
+  },
+  "cold": {
+    "strict": false,
+    "consistent": false,
+    "gates": {
+      "1": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1634,
+          "win_share": 0.4669522643818849,
+          "loss_upper95": 0.35596225134142245,
+          "win_lower95": 0.44640101288145073
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 1623,
+          "win_share": 0.6032039433148491,
+          "loss_upper95": 0.2660705411761617,
+          "win_lower95": 0.5827940935952514
+        }
+      },
+      "2": {
+        "myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.0011695234930695353,
+          "win_lower95": null
+        },
+        "entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 1456,
+          "win_share": 0.9478021978021978,
+          "loss_upper95": 0.03581670844597329,
+          "win_lower95": 0.9371772089760302
+        },
+        "random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 2167,
+          "win_share": 0.9266266728195662,
+          "loss_upper95": 0.07053000932479447,
+          "win_lower95": 0.9167470358408221
+        }
+      }
+    },
+    "promotion": false
+  }
+}

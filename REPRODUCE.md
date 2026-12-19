@@ -1,5 +1,36 @@
 # Reproduction and resumption
 
+## V8 · Protected replay with a public connector diagram
+
+Use CPython 3.12.10 and NumPy 2.4.3 at the project root, preserving LF endings. The original [registration](configs/freeze-v8.json) binds the [source and protocol](PROTOCOL-v8.md) and the original development receipt. Reissuing the run command on the sealed archive checks its integrity and exits. The verify command rebuilds every policy from the archived answers, recompiles every controller, regenerates the cohorts, scores every tick and recomputes intervals and decisions. The [independent audit](docs/v8-audit.md) reconstructs the predictor and orders separately. The [counterfactual enumeration](docs/v8-planning.md) uses only the public configuration.
+
+~~~sh
+python -B -m apex run --out runs/v8
+python -B -m apex verify --run runs/v8
+python -B -m apex verify --run runs/v8-dev
+python -B tools/audit_apex.py --run runs/v8
+python -B -m tools.apex_bounds
+python -B -m unittest discover -s tests
+python -B -m tools.check_apex
+~~~
+
+Use `python -B -m apex develop --out build/v8-dev` and `python -B -m apex run --out build/v8-repeat` for separate copies. Keep the prior campaign folders. Repeat the command with the same destination to resume a partial run. Repetitions use the same registered cases. A new policy needs a new development and test split.
+
+Open [the dashboard](demo/apex.html) directly or run `python -m http.server 8794 --bind 127.0.0.1 --directory demo` and visit [the local site](http://127.0.0.1:8794/apex.html). [The viewer guide](docs/v8-viewer.md) describes the diagram and the Live lab. Browser checking uses Playwright with Chromium. The commands below reconstruct reports, regenerate the two browser data files, export a single history pair, and check every Targeted and Myopic deployment at one and two replays against the [existing Windows builds](docs/v2-native.md).
+
+~~~sh
+python -B -m tools.apex_report --run runs/v8 --out build/v8-report
+python -B -m tools.apex_legacy --out build/v8-legacy.csv
+python -B -m tools.publish_local_v8 --run runs/v8 --demo build/v8-assets
+python -B -m tools.apex_export --run runs/v8 --panel ring --seed 60001 --budget 1 --peer myopic --cell crossing --pair 1 --out build/v8-pair
+python -B -m tools.native_apex --run runs/v8 --native runs/v2-arm64 --out build/v8-arm64.json
+python -B -m tools.native_apex --run runs/v8 --native runs/v2-x64 --out build/v8-x64.json
+~~~
+
+Use an empty pair output folder and a fresh filename for the legacy CSV. The supplementary legacy check fits the unchanged V7 Targeted policy with the new seeds and resolves its controller bytes against the sealed V8 scores. For seeds with a disagreement replace `--cell crossing --pair 1` with `--cell primary --find win` or `--cell primary --find loss`. The export includes the public order, answers with the bracketed device position marked, complete controller bytes and histories.
+
+The [configuration](configs/apex-v8.json) specifies the storage order. Each seed has a checkpoint, costs, compressed labels, drawing, hidden key for auditing, and 264 consecutive 476-byte CPT1 tables ordered by panel, budget and arm. The zero-based entries in `ids.json` index `tables.bin`, `scores.json.gz` and `products.json`. Unpack `cases.gz` as signed int8 with shape (24, 159744, 2, 2). The last axis gives terminal action and first error tick, with −1 for a clean history. The four final families are primary.
+
 ## V7 · Scheduled replay with Peak
 
 From the project root use CPython 3.12 and the pinned NumPy version used for V6. Keep LF endings. [The registered schedule](PROTOCOL-v7.md) fixes the seven panels, all training seeds, data generation and assessment. The first command checks the existing seal and exits. Full verification regenerates each decision from recorded terminal replies, verifies canonical model bytes, regenerates the histories, rescores all cases and recomputes the paired intervals. The [independent audit](docs/v7-audit.md) implements the predictor separately and checks each input tick. The [identification solver](docs/v7-planning.md) needs only the configuration.

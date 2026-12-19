@@ -1,0 +1,10 @@
+{
+  "panel": "tile",
+  "seed": "60007",
+  "public_port_order": [
+    "IDLE",
+    "CANCEL",
+    "ARM",
+    "SWAP"
+  ]
+}

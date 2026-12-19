@@ -1,0 +1,60 @@
+/* Keep the four connector conditions and the seven V7 controls visually distinct. */
+@media(min-width:931px) {
+  #panels { grid-template-columns:repeat(28,minmax(0,1fr)); gap:7px; }
+  #panels button { grid-column:span 4; }
+  #panels button:nth-child(-n+4) { grid-column:span 7; padding:10px 13px; }
+  #panels button:nth-child(-n+4) span:first-child { flex-direction:row; justify-content:space-between; }
+  #panels button:nth-child(-n+4) code { font-size:.85rem; }
+}
+#panels button[value="stress"] { border-color:#c79172; }
+#panels button[value="stress"] strong { color:var(--rust); }
+#controlStudy { margin-top:13px; }
+#controlStudy .line .caption { margin-top:0; }
+#controlRows { margin-top:12px; }
+#controlRows > div {
+  display:grid;
+  grid-template-columns:1.1fr repeat(3,1fr) repeat(2,1.3fr);
+  gap:7px;
+  padding:4px 0;
+  align-items:center;
+  font-size:.87rem;
+  text-align:right;
+}
+#controlRows > div > :first-child { text-align:left; }
+#controlRows > div > :nth-last-child(-n+2) { text-align:center; }
+#controlRows > div:first-child, #layoutRows > div:first-child { color:var(--muted); font-size:.8rem; }
+#controlRows button { font:600 .88rem var(--mono); padding:7px 2px; background:#eff3f1; }
+#controlRows button:hover { text-decoration:underline; }
+#caseLinks { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:13px; font-size:.84rem; font-weight:650; }
+#caseLinks a { text-underline-offset:3px; }
+#connector { border-top:1px solid var(--line); margin-top:12px; padding-top:12px; }
+#fitStatus { font-size:.81rem; }
+#layoutRows { margin-top:9px; }
+#layoutRows > div {
+  display:grid;
+  grid-template-columns:.69fr repeat(4,1fr) 1.12fr;
+  gap:2px;
+  align-items:center;
+  padding:5px 2px;
+  font-size:.75rem;
+}
+#layoutRows > div:first-child { font-size:.71rem; }
+#layoutRows .removed { color:var(--muted); }
+#layoutRows .alive { color:var(--teal); background:#e4f4ee; }
+#layoutRows strong, #layoutRows code { font-family:var(--mono); }
+@media(max-width:740px) {
+  #controlRows > div { grid-template-columns:repeat(12,1fr); text-align:center; gap:6px 2px; }
+  #controlRows > div > * { grid-column:span 3; }
+  #controlRows > div > :nth-last-child(-n+2) { grid-column:span 6; }
+  #controlRows > div:first-child span:nth-last-child(-n+2) { display:none; }
+  #controlRows button::before { content:"vs " attr(data-title) " "; font:500 .74rem "Segoe UI",sans-serif; }
+}
+@media(max-width:490px), (min-width:861px) and (max-width:950px) {
+  #layoutRows > div, #layoutRows > div:first-child { font-size:.66rem; }
+  #controlRows > div, #controlRows > div:first-child { font-size:.76rem; }
+  #controlRows button { font-size:.73rem; }
+  #controlRows button::before { display:block; }
+}
+@media(max-width:375px) {
+  #layoutRows > div, #layoutRows > div:first-child { font-size:.59rem; }
+}

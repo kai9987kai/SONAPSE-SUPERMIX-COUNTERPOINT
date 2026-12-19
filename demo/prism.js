@@ -1,6 +1,7 @@
 "use strict";
 
-function showPrism(library) {
+function showPrism(library, options = {}) {
+  const fixed = options.fixed || "peak";
   const {panels, menus, vocabulary} = library;
   const $ = id => document.getElementById(id);
   const descriptions = {
@@ -8,16 +9,17 @@ function showPrism(library) {
     peak:"Greedily maximizes Gini disagreement among the most probable programs. Weighted disagreement over all programs breaks ties.",
     entropy:"Maximizes weighted Gini disagreement over all compatible programs.",
     myopic:"Plans only within the current replay, looking ahead at most two answers.",
-    random:"Buys the first eligible question in the seeded shuffle."
+    random:"Buys the first eligible question in the seeded shuffle.",
+    ...options.descriptions
   };
-  const role = {scan:"Primary comparison",fixture:"Fixed sensor replication",
+  const role = options.role || {scan:"Primary comparison",fixture:"Fixed sensor replication",
     open:"Schedule transfer",burst:"Screen transfer",static:"Unrestricted comparison",
     shuffled:"V6 Shuffled comparison",cold:"V6 Cold comparison"};
 
   function firstChange(data,seed,budget) {
-    const {targeted,peak} = data.probes[seed];
+    const {targeted,[fixed]:peer} = data.probes[seed];
     for (let i=0; i<2*budget; ++i) {
-      if (vocabulary[targeted[i]][0] !== vocabulary[peak[i]][0]) return i+1;
+      if (vocabulary[targeted[i]][0] !== vocabulary[peer[i]][0]) return i+1;
     }
     return 0;
   }
@@ -35,13 +37,13 @@ function showPrism(library) {
     filterOptions.push(option);
   }
   function tableGroup(data,seed,budget) {
-    const {targeted,peak} = data.models[seed][budget];
-    return targeted === peak ? "same" : data.exact[targeted] ? "exact" : "inexact";
+    const {targeted,[fixed]:peer} = data.models[seed][budget];
+    return targeted === peer ? "same" : data.exact[targeted] ? "exact" : "inexact";
   }
   function controls(data,budget,peer) {
     for (const option of filterOptions) {
       const later = option.value.startsWith("diff") && Number(option.value.slice(4)) > 2*budget;
-      option.disabled = peer !== "peak" || budget > 2 || later;
+      option.disabled = peer !== fixed || budget > 2 || later;
       if (option.disabled && option.selected) $("filter").value = "all";
     }
   }
@@ -50,17 +52,19 @@ function showPrism(library) {
     if (value.startsWith("diff")) return seed => firstChange(data,seed,budget) === Number(value.slice(4));
   }
   function onPanel(data,{add,reset,pp,tone}) {
+    options.onPanel?.(data,{add,reset,pp,tone});
     const block = $("auditRows");
     block.replaceChildren();
     const header = add(block,"div");
     for (const text of ["Budget",...Object.values(audit)]) add(header,"span",text);
-    let exceptions = 0;
+    let exceptions = 0, changes = 0;
     for (const b of [1,2]) {
       const row = add(block,"div");
       add(row,"strong",b === 1 ? "1 replay" : "2 replays");
       const counts = {same:0,exact:0,inexact:0};
       for (const s of data.seeds) counts[tableGroup(data,s,b)]++;
       exceptions += counts.inexact;
+      changes += counts.exact + counts.inexact;
       for (const [key,count] of Object.entries(counts)) {
         const button = add(row,"button",count,key === "exact" ? "pos" : key === "inexact" ? "miss" : "");
         button.value = "audit-"+key;
@@ -72,15 +76,17 @@ function showPrism(library) {
         };
       }
     }
-    $("auditNote").textContent = (exceptions
+    $("auditNote").textContent = (options.version === 8 && !changes
+      ? "Both methods deployed identical tables throughout the first two replays."
+      : exceptions
       ? "Targeted deployed a different, inexact table at " + exceptions + " seed and budget combinations."
       : "Every change at one or two replays produced an exact controller on these seeds.") +
-      " This check covers the sampled devices. Devices outside the leading program family may behave differently.";
+      (options.auditNote || " This check covers the sampled devices. Devices outside the leading program family may behave differently.");
     const draw = () => {
       const budget = Number($("traceBudget").value);
       const rows = $("firstChange");
       rows.replaceChildren();
-      const gains = data.contrast[budget].peak.per_seed;
+      const gains = data.contrast[budget][fixed].per_seed;
       const groups = Array.from({length:2*budget+1},() => []);
       data.seeds.forEach((s,i) => groups[firstChange(data,s,budget)].push(gains[i]));
       const header = add(rows,"div");
@@ -136,6 +142,7 @@ function showPrism(library) {
       $("leaderNote").textContent = name + " · " + count(mask) + " remaining. First in tie order is #" +
         (fit+1) + " (" + library.leaders[fit].join(", ") + "). True assignment is #" +
         (actual+1) + ". Order follows the ARM, CANCEL, SWAP and IDLE buttons.";
+      options.onStage?.(data,seed,{name,mask,fit,actual,add});
       for (const button of board.querySelectorAll("button")) {
         button.setAttribute("aria-pressed",String(button.dataset.stage === name));
       }
@@ -184,9 +191,9 @@ function showPrism(library) {
       : "All remaining questions stay available. ") +
       "Each method must skip the questions it already bought.";
   }
-  const replicated = panels.scan.decision.consistent && panels.fixture.decision.consistent;
-  showHorizon(library,{version:7,fixed:"peak",descriptions,role,onPanel,controls,filter,menusFor,inspect,
-    rule:"Scan is primary. Fixture repeats the comparison with a fixed sensor. " +
+  const replicated = panels.scan?.decision.consistent && panels.fixture?.decision.consistent;
+  showHorizon(library,{version:options.version || 7,fixed,descriptions,role,onPanel,controls,filter,menusFor,inspect,
+    rule:options.rule || "Scan is primary. Fixture repeats the comparison with a fixed sensor. " +
          (replicated ? "Both passed consistency." : "Consistency was missed in at least one.") +
          " Comparisons across panels reuse the same test pairs and seeds."});
 }

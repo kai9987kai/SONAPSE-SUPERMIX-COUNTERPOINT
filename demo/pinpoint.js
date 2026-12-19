@@ -1,6 +1,6 @@
 "use strict";
 
-// V5 through V7 use the same per-seed explorer. The fixed decision, labels
+// V5 through V8 use the same per-seed explorer. The fixed decision, labels
 // and data schema are selected before rendering any interactive filters.
 function showPinpoint(library, experiment = {}) {
   const {fixed = "matched", version = 5} = experiment;
@@ -561,7 +561,8 @@ function showPinpoint(library, experiment = {}) {
 
 const edition = document.body.dataset.edition;
 try {
-  if (edition === "7") showPrism(globalThis.CP_PRISM);
+  if (edition === "8") showApex(globalThis.CP_APEX);
+  else if (edition === "7") showPrism(globalThis.CP_PRISM);
   else if (edition === "6") showHorizon(globalThis.CP_HORIZON);
   else showPinpoint(globalThis.CP_PINPOINT);
 }
@@ -570,7 +571,8 @@ catch (error) {
   const issue = document.getElementById("issue");
   issue.hidden = false;
   issue.textContent = "Cannot display this report. Check that " +
-    (edition === "7" ? "prism-data.js matches the current V7" :
+    (edition === "8" ? "apex-data.js matches the current V8" :
+     edition === "7" ? "prism-data.js matches the current V7" :
      edition === "6" ? "horizon-data.js matches the current V6" : "pinpoint-data.js matches the current V5") + " campaign.";
   console.error(error);
 }

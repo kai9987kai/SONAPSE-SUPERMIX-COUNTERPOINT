@@ -1,0 +1,10 @@
+{
+  "panel": "ring",
+  "seed": "60002",
+  "public_port_order": [
+    "IDLE",
+    "CANCEL",
+    "ARM",
+    "SWAP"
+  ]
+}
