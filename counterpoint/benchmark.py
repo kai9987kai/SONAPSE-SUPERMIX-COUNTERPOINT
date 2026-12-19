@@ -20,7 +20,7 @@ class Group:
     words: tuple[bytes, ...]
     delay: int
     density: int
-    changed: bool
+    changed: bool | None
     noise: bytes
 
     @property
@@ -74,7 +74,8 @@ def _draw(key, cell, i):
                 head = stale + head
         words.append(bytes(head + tail + [q]))
     noise = bytes(rng.choices(SPEC["decoder_test"], k=len(words[0])))
-    return Group(cell, i, tuple(words), delay, density, changed, noise)
+    return Group(cell, i, tuple(words), delay, 0 if clean else density,
+                 None if clean else changed, noise)
 
 
 def generate(split):
@@ -131,7 +132,7 @@ def audit(splits):
     seen, report = set(), {}
     for split, groups in splits.items():
         digest = sha256()
-        counts = {}
+        counts, balance = {}, {}
         for g in groups:
             a, b = g.words[0], g.words[-1]
             if g.cell == "unknown":
@@ -148,11 +149,35 @@ def audit(splits):
                 if word in seen:
                     raise ValueError("duplicate episode")
                 seen.add(word)
+                head, tail = word[:-1-g.delay], word[-1-g.delay:-1]
+                if (any(x not in range(4, 9) for x in tail) or
+                        sum(x != 8 for x in tail) != round(g.delay * SPEC["draft_rates"][g.density])):
+                    raise ValueError("incorrect delay composition")
+                if g.cell == "reset" and (head[2] != 12 or head.count(12) != 1 or
+                                          trace(word)[-1] != trace(word[3:])[-1]):
+                    raise ValueError("invalid stale prefix")
+                if g.cell == "interleave" and 12 in head:
+                    raise ValueError("unexpected reset")
+                if g.changed is not None:
+                    recent = list(head[head.rfind(b"\x0c")+1:])
+                    writes = [i for i, x in enumerate(recent) if x < 4]
+                    same = [i for i in writes if recent[i] // 2 == recent[-1] // 2]
+                    if (len(writes) != 3 or len(same) != 2 or same[-1] != len(recent)-1 or
+                            (recent[same[0]] != recent[-1]) != g.changed or
+                            not any(4 <= x < 8 for x in recent[same[0]+1:-1]) or
+                            same[0] != writes[int(g.cell != "reset")]):
+                        raise ValueError("missing ordered interleaving")
                 if word[-1] == 11:
                     mixed = any(4 <= e <= 7 for e in word)
-                    if mixed != (g.cell in ("interleave", "reset") and split == "locked"):
+                    if mixed != (g.cell in ("interleave", "reset") and split == "locked") or (
+                            not mixed and any(sum(x // 2 == z for x in word) > 1 for z in (0, 1))):
                         raise ValueError("composition contamination")
                 digest.update(bytes([len(word)]) + word + g.noise)
             counts[g.cell] = counts.get(g.cell, 0) + 1
-        report[split] = {"groups": counts, "sha256": digest.hexdigest()}
+            bucket = balance.setdefault(g.cell, {})
+            for axis, value in (("query", a[-1]), ("delay", g.delay), ("density", g.density),
+                                ("change", g.changed)):
+                bins = bucket.setdefault(axis, {})
+                bins[str(value)] = bins.get(str(value), 0) + 1
+        report[split] = {"groups": counts, "sha256": digest.hexdigest(), "balance": balance}
     return report

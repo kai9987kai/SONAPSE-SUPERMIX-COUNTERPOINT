@@ -1,0 +1,774 @@
+{
+  "retrieved_utc": "2026-12-19T15:06:43+00:00",
+  "public_owner": "kai9987kai",
+  "repos_scanned": 297,
+  "name_pattern": "(?i)sonapse|supermix|sonamix",
+  "appendix_count": 51,
+  "additions": [],
+  "missing": [],
+  "github": {
+    "SONAMIX-Research-Studio": {
+      "branch": "main",
+      "revision": "d09728e4a0c0cff174d82dfa733656ed7ab6810d",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "d26bba01d27f4ad6b2c6b1481a63dc036158f2d595877d447aa8bd87e3f23121",
+      "sources": {
+        "WRITE_IGNORE.md": "a74e479c90bd084756e53cc10d902ae54a1a7d51445c5f7288caf7b1cd0e58fb"
+      }
+    },
+    "SONAPSE-AEGIS": {
+      "branch": "main",
+      "revision": "1c45c3831f07112b3fd235ad27727a761f17d5ef",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "dc7a1d7bd997e7be6c1dc15e0111e23fd9a9b954f226aafdab226b0a4fb85d9e",
+      "sources": {
+        "LICENSE": "f411e630ebd85e2d35882d433a764176591d9dc072e9f824c5965fb72aab9d6e"
+      },
+      "license_heading": "MIT"
+    },
+    "SONAPSE-AXIOM": {
+      "branch": "main",
+      "revision": "55ba38aed4ee82a7f2648b21d90d3994dc640687",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "2aea6986ef1b3fe2660acfe18e81e5c05da52e1e502e62537e633fa6cb56430b"
+    },
+    "SONAPSE-BIOMORPH": {
+      "branch": "main",
+      "revision": "a0abfaebadccfafbda77134700504cee0ad8d9e2",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "6226bae550e7f055b7a12a28e85df496dd79ae279d0e38d8f7d0692ce6601978",
+      "sources": {
+        "LICENSE": "cda7195e6ebec70eee6003b99ee0345db5bd581c40b8ee831284ec90b9fa5d70"
+      },
+      "license_heading": "MIT"
+    },
+    "SONAPSE-central": {
+      "branch": "main",
+      "revision": "b7f519ed9e98eb77d462718308eca19b36c8f5bb",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "5509032c3b1c12def7e8842c0cbdbc3393df48d61ae14ec1604597ad8022f672",
+      "sources": {
+        "AGENTS.md": "01fdbfb479a6fa5ca8eea0d79061cad5e9d17a4b1a513a10f82fbf542e271278",
+        "RESEARCH_INDEX.md": "9faca4bc2edf73c503e0d14e4ba57c761d83662185b5044113466567bf72c667",
+        "research/campaign_iv/reports/INDEPENDENT_REPLICATION_REPORT.md": "8830617f7d4c7d66815e032801a207b3d1f0821215faec7219c426cd597d1c45",
+        "research/campaign_v/reports/CAMPAIGN_V_SCIENTIFIC_RESULTS.md": "9a0ed3806f56a6174aa738c387d29499c933b84c9c1bdb595e6d1c2cbb15a1a9",
+        "research/campaign_ii/ARCHITECTURAL_FAILURES_AND_LIMITATIONS.md": "bb690b1b0efa36e7c29834c0dedf73dae07778f4afaf3c1d5ebf4b8a27c445c5",
+        "research/campaign_ii/BEST_SUPPORTED_MECHANISMS.md": "4899f92f12e934ad1437f07dd019b3af391b04b5edf04b9947307e1c152d2e64",
+        "research/campaign_ii/CROSS_ARCHITECTURE_COMPATIBILITY.md": "28d36f2964a22084f8b745f28e90bb0aa4914f894e49aeeb7620c41e26c3f148"
+      }
+    },
+    "SONAPSE-CONFLUENCE": {
+      "branch": "main",
+      "revision": "e5641986b0937b7840919967e69e760c56b5ac4b",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "d68e0b69b7d60a718303d5482faf13f785689244da06a86c72e36052a81f47c7"
+    },
+    "SONAPSE-CONNECTOME": {
+      "branch": "main",
+      "revision": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "9d894d378190d9771e008f31a3739cca3f412de83775f514cea3e0c12a2efb83"
+    },
+    "sonapse-evo": {
+      "branch": "main",
+      "revision": "eb498fba40564df88d777dd4aa3c5abe09252590",
+      "license": "Apache-2.0",
+      "readme": "README.md",
+      "readme_sha256": "8a9ce5965ef2a3d15a70040bc5ceb25dd5c6b299917dc1b698fd55e7ef1762f1"
+    },
+    "SONAPSE-FRACTAL": {
+      "branch": "main",
+      "revision": "34350b3813675bbe717de05ea559c489c7989436",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "230deb04f56efc63a8580b7054621453d170c9ba20dfa7d0233872b652537c17"
+    },
+    "Sonapse-LAB": {
+      "branch": "main",
+      "revision": "738ffb8eafe89dd20b9c927537ac231e33387c81",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "9abe8c7c58fb15f09c306b0505676c68ed7ca1a9700a022de1b294bb142a26c3",
+      "sources": {
+        "LICENSE": "f6774b40fea4224f7f3907540a974616ab0aee2cad6dacad8b35ab1b47e02ee9"
+      },
+      "license_heading": "Apache-2.0"
+    },
+    "SONAPSE-LATTICE": {
+      "branch": "main",
+      "revision": "86a9952adc6bec0bfdbc41cf0fec2896339f5a06",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "32908696ee71bda9a5856298edf080a8f0bcfd93827de3e3544a81da43d7c1c8"
+    },
+    "SONAPSE-MICROLEX": {
+      "branch": "main",
+      "revision": "a01cedeadb8b9eb3c3b728db3ab9fc81cdabf70b",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "f746554ecbaefd99474573ebd8ffa34c8648105c49ec9126dfa640bc2deea487"
+    },
+    "SONAPSE-MORPHOGENESIS": {
+      "branch": "main",
+      "revision": "51e2a9f8465a693fa2fa4a055fd3a512fc17fb10",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "f8d0669f408174e96eda2b8ffff9174db71351bff485fa67336a79140dc93658",
+      "sources": {
+        "LICENSE": "f6774b40fea4224f7f3907540a974616ab0aee2cad6dacad8b35ab1b47e02ee9"
+      },
+      "license_heading": "Apache-2.0"
+    },
+    "SONAPSE-NEXUS-Dashboard": {
+      "branch": "main",
+      "revision": "d446196b8b936f30552a9e599f07d7a71a00d315",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "9664153964afc93e4e9c439b5a9b047f51835c29f2e15941bafa09e23cf5d3bf"
+    },
+    "Sonapse-OMEGACORE": {
+      "branch": "main",
+      "revision": "c2342517ae3c61809f5fca4c10d65510982a4c76",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "5c609612cf4cf2477d433c7d4f942b9ff7b899e81b8b3781d1a1cabec072efce"
+    },
+    "SONAPSE-ONEIRIS": {
+      "branch": "main",
+      "revision": "c56db8fe2608a09ee3699bb5efa363a37af41dfa",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "f06cc2f417965d6e773514b7657afa6ea31a8f0c1fdcec16004f8417dc217476"
+    },
+    "SONAPSE-ORIGIN": {
+      "branch": "main",
+      "revision": "888b4ea187e9081efc307ecf30f5a2f8d2bab829",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "e5ce638ac6bbf7952bfc5a379f6d6e8ece46a25ffd353e23ac339894c62c2211"
+    },
+    "SONAPSE-PICO": {
+      "branch": "main",
+      "revision": "fce93a2b2f1f2720658cb821a4a08e1d03bb2ace",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "6f6a198d196ab1a2d51da5d8d22e0d723ed9b72f7eefff165afa870bf8fc3326"
+    },
+    "SONAPSE-PICO-ASCENT": {
+      "branch": "main",
+      "revision": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "40ee6030aec463dadccd25e1064c840dab7d347b3e331befa7e5c70d8c3ff6cd",
+      "sources": {
+        "LICENSE": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e"
+      },
+      "license_heading": "MIT"
+    },
+    "sonapse-pico-c99": {
+      "branch": "main",
+      "revision": "d0ca2527a8a054c107a3750e82e05e13f9fbbe24",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "5848a348d0ed817634057f7e1d68ce85b63fb9240e06b74c18266c470c5bc306",
+      "sources": {
+        "LICENSE": "6ee2ac0e4064be3965da8485edace91a34d2165951c1c859cb49e35a53933ec1"
+      },
+      "license_heading": "MIT"
+    },
+    "SONAPSE-PICO-STUDIO": {
+      "branch": "main",
+      "revision": "cbff2ee2852a5e1a4cc4717e0868b6933dccac93",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "e901a17331beaf70906c7833dae76fd6ccabff91699b83e86901a6e0c145389c"
+    },
+    "SONAPSE-PICO2": {
+      "branch": "main",
+      "revision": "40b4d35f6ff6642704b4dd41b6e3f41927a97900",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "19af9aceb7c1c138dbb4ec7846713a2348eb4fdfe62f1f67ee0b99df43b19130"
+    },
+    "SONAPSE-PICO2-Lab": {
+      "branch": "main",
+      "revision": "3e52eaa3b7fc50aab458c2efe9d62e540f215f3d",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "e7d1571fc12b3618d981018b57a3f508757849feb9220c648af6e41fff7dbc09"
+    },
+    "SONAPSE-PLATONIC": {
+      "branch": "main",
+      "revision": "a9c86fb85e6c1f1356f9390bca7bc12781eafc03",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "793e19547ddba9f9e9a46e2f243f4571865bc62c3a538da429699c9040bb628a"
+    },
+    "SONAPSE-RECURSION": {
+      "branch": "main",
+      "revision": "67753d7bd0156a0722649794a1dad93d6142e768",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "e71a3cef23c9aed5abde7e4b5a3804d454f716b1a9b31169639c8fb57bf68c7d"
+    },
+    "SONAPSE-SCX": {
+      "branch": "main",
+      "revision": "2c836e2b4fd18bf5999039e5376dbf1b841b054a",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "c1744d09ed12e082381037cfd54896c3258575acb69b9a08e5e47c9cf9be9617"
+    },
+    "SONAPSE-SPECTRA": {
+      "branch": "main",
+      "revision": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "0775ed103c5ac0a5e7fd489c34b64d14929500082525504bc5eed10e80f7ed91",
+      "sources": {
+        "LICENSE": "af56ee02230411ed9e29a8f0c06d15beb70dc789fe31aa621c00c0a0989f338b"
+      },
+      "license_heading": "Apache-2.0"
+    },
+    "SONAPSE-SUPERMIX-AION": {
+      "branch": "main",
+      "revision": "597c9daec944cf2bd0b48355bc81cc34de7a48e0",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "2ffd93a862317b1902634a0c2c19888246e6f9eff25af0d5ffdb6de6465e140d"
+    },
+    "SONAPSE-SUPERMIX-APEX": {
+      "branch": "main",
+      "revision": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "d0ba68580a45bcb853d68864dedfbfc2fef90c8e56a7a8707b3d6f83c6d52ea2"
+    },
+    "SONAPSE-SUPERMIX-CONVERGENCE": {
+      "branch": "main",
+      "revision": "5eedc504bbbef003f73d11c4525ae040ab1138d7",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "b60d6041315cf5bbc7aea87d82a1b8e03899c7b200ae20e883eee23fa52a3630"
+    },
+    "SONAPSE-SUPERMIX-GEOMETRIA": {
+      "branch": "main",
+      "revision": "8121afe9b90d825aa3edff739eef28a852866a01",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "9bb8ab38a2a141a866677fcdd9f18f24a20473ad0d8f6eca21f1a379809398fd",
+      "sources": {
+        "LICENSE": "135018819a8103dca8f28b4a889985334771c6201ac2f673e22a0dd985506b9a"
+      },
+      "license_heading": "MIT"
+    },
+    "SONAPSE-SUPERMIX-Pipeline": {
+      "branch": "main",
+      "revision": "5e57e6f9082af8e430f31a910f899079e06dbec6",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "734a120c265200c2dfa70be70b852f086214d9f9dbbe4d7bf24be120f2c15dda"
+    },
+    "SONAPSE-SUPERMIX-POLYMORPH": {
+      "branch": "main",
+      "revision": "d0feab977c11d4ae95ba790def63722a3d229c2c",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "af7f6050c2952a7dfd3dcd5bbfb006e3458630ceec2da05d9afbc74689593342"
+    },
+    "SONAPSE-SUPERMIX-PRINCIPIA": {
+      "branch": "main",
+      "revision": "e5c0ac17ae37e45dc1094c500cf318a50a7f3572",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "414d5de19837a61e204b4dd4190184f36ded2322a7fc9bdd8838d36e8fe1314c"
+    },
+    "SONAPSE-SUPERMIX-PROMETHEAN": {
+      "branch": "main",
+      "revision": "1c66983b042a30e2a34966ef993a3425a9051d6d",
+      "license": null,
+      "readme": "README.md",
+      "readme_sha256": "da07d8b49559d624b451372bb872f4d7921cfaef19b3b403e488bdddb04486ff"
+    },
+    "SONAPSE-SUPERMIX-PROMETHEUS-PRIME": {
+      "branch": "main",
+      "revision": "42f830d19e6022423f75855a33334e19282d1f83",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "45a1412cc5fb58948e6d63a8c0ec5ae0ff7b356105a2e49c11822d07666ad97b",
+      "sources": {
+        "LICENSE": "a0348a0da956aeb09e5130637d9efcd787fd7350aa3e5dcdef8cbbdb27d96ff4"
+      },
+      "license_heading": "Apache-2.0"
+    },
+    "SONAPSE-SUPERMIX-TRANSFER": {
+      "branch": "main",
+      "revision": "92dc0384c98627bc4270691b444c4caee59bd450",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "eede827d96dcae1a7fe31612916021d574556c407df8e85b06ff6d35d5fe6c88",
+      "sources": {
+        "VERDICT.md": "14b5321ba53ff95877aec480c7aac62e747aedfeb718407e3901a078a1c5efe4"
+      }
+    },
+    "SONAPSE-SUPERMIX-WAYFINDER": {
+      "branch": "main",
+      "revision": "9799fb2563106ff5ede52ff033dc218daedb95e6",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "75cc895e7c2d06df184519f7b3c10006b07b78badc5b0766b60d913de93cc4c6",
+      "sources": {
+        "VERDICT.md": "4ebd135f661ebcd01cf1ac224a5215d591cfb5c73df6518f841e82252177c69d"
+      }
+    },
+    "SONAPSE-SYMBIOSIS": {
+      "branch": "main",
+      "revision": "973c541d8349d719298033cda248cb954c4fea32",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "db9d08b04d84891e8d6aab6ad1008f2ed2b63c2cfa6078932c9575eabb44440d",
+      "sources": {
+        "LICENSE": "e00c69803c6e72693b98af8e9ae9c138939ff547a380196df02d056ff9cd2152"
+      },
+      "license_heading": "Apache-2.0"
+    },
+    "SONAPSE-Twin-Lab": {
+      "branch": "main",
+      "revision": "d6d0fdfa46faf03a9d0aa94bb4aad2fc679ad5a2",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "36b7fa3a8f629b9dfbf49b645602bf9d5da1805ab1ff33fa7828ccf0a05bbae4"
+    },
+    "Supermix": {
+      "branch": "main",
+      "revision": "09fbca973d83a404550fbb85d61ab7b5ad4fc061",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "fabd459d4abb2c702a4e53cf14de274e6a18b88526704abd5fed970499e63335"
+    },
+    "Supermix-Aether": {
+      "branch": "main",
+      "revision": "d0c8411ddcdeced5fc5a60b3738ab36903d5ba7d",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "e7ec4d1ec4074def3a9dd6b901730f93ffbd9b8d050b670852516fa7283dc29c"
+    },
+    "SUPERMIX-ANTIPODE": {
+      "branch": "main",
+      "revision": "6199ad9ff06b3a7591839365b9546403fa05a634",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "eda2fc30c274e8726f208c358851afa34b68980738bd28f85fa6418e1a1c9ef3",
+      "sources": {
+        "LICENSE": "435632a273f37e6aca6004f335b09321d1ced23c3deeca175f6f3099afd4a683"
+      },
+      "license_heading": "Apache-2.0"
+    },
+    "supermix-archimedes": {
+      "branch": "main",
+      "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "04cd77003bf5239d40973ed716bd16d68b931ff60012a8d995ec588cd421313d"
+    },
+    "SUPERMIX-central": {
+      "branch": "main",
+      "revision": "7e037f979b61897d0368dc91699757bceb01a34e",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "643e2cc086b4b8347e66ab0f970dd88b438aa9d5df9b1b073fdc49cea147b22b",
+      "sources": {
+        "AGENTS.md": "ff73a5544b46d86e5085dbcb5a43cf2e0ac9e191515af12dbb94a3f8e0e030c3",
+        "RESEARCH_INDEX.md": "721a4f39e9547667416f29f912757175d0ac1df1d1e56c74cda209bd591214ad",
+        "research/campaign_iv/reports/INDEPENDENT_REPLICATION_REPORT.md": "8830617f7d4c7d66815e032801a207b3d1f0821215faec7219c426cd597d1c45",
+        "research/campaign_v/reports/CAMPAIGN_V_SCIENTIFIC_RESULTS.md": "9a0ed3806f56a6174aa738c387d29499c933b84c9c1bdb595e6d1c2cbb15a1a9",
+        "research/campaign_ii/ARCHITECTURAL_FAILURES_AND_LIMITATIONS.md": "bb690b1b0efa36e7c29834c0dedf73dae07778f4afaf3c1d5ebf4b8a27c445c5",
+        "research/campaign_ii/BEST_SUPPORTED_MECHANISMS.md": "4899f92f12e934ad1437f07dd019b3af391b04b5edf04b9947307e1c152d2e64",
+        "research/campaign_ii/CROSS_ARCHITECTURE_COMPATIBILITY.md": "28d36f2964a22084f8b745f28e90bb0aa4914f894e49aeeb7620c41e26c3f148"
+      }
+    },
+    "supermix-dataproject": {
+      "branch": "main",
+      "revision": "950ad8ee3dc1b824007f10dd25bfd606d364cbe1",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "6670ecfcd52c035bc01cb22b07411285bf71ba3d7a987e6d351d5005cb087d9d"
+    },
+    "Supermix-expanse": {
+      "branch": "main",
+      "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "7e6f1d9578a7174f3658d64bfb20da965d02b58f79fa58a9cdfa0bb8a1504bcf",
+      "sources": {
+        "LICENSE": "fe792640e3f5432291e277f104264a2ce9b712a95fac6768bcc66b0bfd15993a"
+      },
+      "license_heading": "MIT"
+    },
+    "Supermix-Expanse-v2": {
+      "branch": "main",
+      "revision": "33e38a279c86bccdb1e5680f15f193d61a3f71cb",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "89aa468d30e05acf2190cca9f52637af79d5c1878859fabd4efb98dfa6dc9c73",
+      "sources": {
+        "LICENSE": "fe792640e3f5432291e277f104264a2ce9b712a95fac6768bcc66b0bfd15993a"
+      },
+      "license_heading": "MIT"
+    },
+    "Supermix-Poseidon": {
+      "branch": "main",
+      "revision": "b92654eec10ed54598bc48e21394875e055aba38",
+      "license": "NOASSERTION",
+      "readme": "README.md",
+      "readme_sha256": "05624d20d64ae152768d2be8cc0ba556e2a3f0c8ea6ef8dd454beb132f8ab904",
+      "sources": {
+        "LICENSE": "226768d43df74d7229a7a7a3871278d653fcf017b3646ec5ca84bf24ce387159"
+      },
+      "license_heading": "MIT"
+    },
+    "Supermix-Tether": {
+      "branch": "main",
+      "revision": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "8083ab9d64840bfdbc2e415f1c0a845cf7f70ed931aece06f9ed81af6053cdab"
+    },
+    "SUPERMIZ-SONAPSE-RELAY": {
+      "branch": "main",
+      "revision": "2837705731404d3780d33f83a9a40a7541267e60",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "3641c5fd7956ab9f9e2a13e510fb39daaa22fe78eef1bfbb0c96b495d7b2ce0e",
+      "sources": {
+        "docs/RELAY.md": "856461164593243cc6ef5d4db3924ad259a0f3dd2df7691a68e95c18ae0f9ed0"
+      }
+    }
+  },
+  "other_candidates": {
+    "CROSSWIRE": {
+      "branch": "main",
+      "revision": "91e7ac87c4e40dcd785ca87ced04f04468e4bc55",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "cebce996e3070039b13d8192b2cf05ea74071827944803f954318d52781cd66c"
+    },
+    "Mnemorph": {
+      "branch": "main",
+      "revision": "4fc3353b4aa4ea3e2c7b24798121ee65deda6939",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "52bb4821da45d3bb71fa7435a25faf781b4754ecfaded25b84e52db3fceb510f"
+    },
+    "MEMORY-CARRIER-OBSERVATORY": {
+      "branch": "main",
+      "revision": "523c10b46fa26acd53cd8468f95d3cbf55011437",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "3b3891fb64fbb004fa329780a1478e37e3792dc004a03524a8caf219c2c24ea7"
+    },
+    "Pico2-Prometheus": {
+      "branch": "main",
+      "revision": "b517a506d51c2fc94a08afe6818781801c37b0d8",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "8f80654a493af009c2b3b11f33bba5247eee8472e24b587d1c7878da3a113b2d"
+    },
+    "FAULTLINE": {
+      "branch": "main",
+      "revision": "b7ae1b9e97a3258cbc44c44e928d7e937487a9f8",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "6d839cd7082dc370f4f04f045b2361ac7e6a7e91cd6b485f2b88842b48be9b65"
+    },
+    "NEXUS-Local-Workspace": {
+      "branch": "main",
+      "revision": "ddac1c1a3f3b232e8addb6cdee848becb8cc5293",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "c6e7fe8e82dd983339689af93f6224da88cd799ab7750753977165f8acb58b22"
+    },
+    "COUNTERFORM": {
+      "branch": "main",
+      "revision": "4849880e528e4318a57f2f51ec968e6eeeb74ea6",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "fa69781118ca20a8c69ee9b864b8fe095b907c5e3336d278d0eaffeb1cc8e711"
+    },
+    "SYNAPSE-X": {
+      "branch": "main",
+      "revision": "8d508069aab2cb3475f8420d2b4baa61385a638b",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "ee781a939a8422239d28ad0fd511d40381ed408ef606ed340f3367f2f947d048"
+    },
+    "ODDITY-LAB": {
+      "branch": "main",
+      "revision": "bd18af01734c70811829b9c8836def30c786f330",
+      "license": "MIT",
+      "readme": "README.md",
+      "readme_sha256": "a4171c5611bc94f938cd290eb6b24a728919923543d2aa2c312239ab29973c7f"
+    }
+  },
+  "local_checkouts": [
+    {
+      "project": "CROSSWIRE",
+      "head": "91e7ac87c4e40dcd785ca87ced04f04468e4bc55"
+    },
+    {
+      "project": "Pico2-Prometheus",
+      "head": "b517a506d51c2fc94a08afe6818781801c37b0d8"
+    },
+    {
+      "project": "SONAMIX-Research-Studio",
+      "head": "9becae1c16efdb14956eca117b8f437da621bb10"
+    },
+    {
+      "project": "SONAPSE-AEGIS",
+      "head": "40fddf9468d48bfe2372b013caa8ec20a4dfc618"
+    },
+    {
+      "project": "SONAPSE-CONNECTOME",
+      "head": "1bb88d01f045e88828b2a522bd1d6faaa6cb1f75"
+    },
+    {
+      "project": "SONAPSE-LATTICE",
+      "head": "4e520cc81b166d99a8dfeaf66ff0529b03cb8ca8"
+    },
+    {
+      "project": "SONAPSE-MICROLEX",
+      "head": "9d3784c7db069e2298d24ebbd814a9901c988798"
+    },
+    {
+      "project": "SONAPSE-MICROLEX",
+      "head": "a01cedeadb8b9eb3c3b728db3ab9fc81cdabf70b"
+    },
+    {
+      "project": "SONAPSE-NEXUS-Dashboard",
+      "head": "d446196b8b936f30552a9e599f07d7a71a00d315"
+    },
+    {
+      "project": "SONAPSE-ONEIRIS",
+      "head": "c56db8fe2608a09ee3699bb5efa363a37af41dfa"
+    },
+    {
+      "project": "SONAPSE-ORIGIN",
+      "head": "888b4ea187e9081efc307ecf30f5a2f8d2bab829"
+    },
+    {
+      "project": "SONAPSE-PICO",
+      "head": "7ccd50b0928092ebb5676b99b68306b6535a6d24"
+    },
+    {
+      "project": "SONAPSE-PICO-ASCENT",
+      "head": "81e0e51669c0667c80bf7016ff7dccf004269fb9"
+    },
+    {
+      "project": "SONAPSE-PICO-STUDIO",
+      "head": "c22f39a0c654d99e73a62ca05fff32f291c7e832"
+    },
+    {
+      "project": "SONAPSE-PICO-STUDIO",
+      "head": "2837705731404d3780d33f83a9a40a7541267e60"
+    },
+    {
+      "project": "SONAPSE-PICO2",
+      "head": "3073cd9a99dadf1f26508b63c38a0ab48de3632c"
+    },
+    {
+      "project": "SONAPSE-PICO2-Lab",
+      "head": "5160e64c0340ba67f7129e0148deb777b74f1bd7"
+    },
+    {
+      "project": "SONAPSE-PLATONIC",
+      "head": "889921695ecf858cf42e09c2ee353fdda1c302c5"
+    },
+    {
+      "project": "SONAPSE-RECURSION",
+      "head": "6993e32e4e2d61fb466513fc10a3e521d8d5930b"
+    },
+    {
+      "project": "SONAPSE-SCX",
+      "head": "bafb3a070b11bbdaa61418b09928b68764d0e216"
+    },
+    {
+      "project": "SONAPSE-SPECTRA",
+      "head": "90e8cd74df21d41fd570a5fc309c77ea38f9935a"
+    },
+    {
+      "project": "SONAPSE-SUPERMIX-AION",
+      "head": "d5e029662f095cdc9d248ccc8314f4edc957b404"
+    },
+    {
+      "project": "SONAPSE-SUPERMIX-APEX",
+      "head": "0f060aeb849634c0ef043ccdabadcdb814e0911c"
+    },
+    {
+      "project": "SONAPSE-SUPERMIX-CONVERGENCE",
+      "head": "5670b0982f53d4c234838b306e8db49f6776937b"
+    },
+    {
+      "project": "SONAPSE-SUPERMIX-GEOMETRIA",
+      "head": "4a302d366bb1341b25fd224cb227dcef35cda8db"
+    },
+    {
+      "project": "SONAPSE-SUPERMIX-POLYMORPH",
+      "head": "99e3531ca53726c4655db819b1de827fcc0a0c3a"
+    },
+    {
+      "project": "SONAPSE-SYMBIOSIS",
+      "head": "a8a081152048768ceb48854dbcd227b143cc197e"
+    },
+    {
+      "project": "SONAPSE-central",
+      "head": "b7f519ed9e98eb77d462718308eca19b36c8f5bb"
+    },
+    {
+      "project": "SUPERMIX-central",
+      "head": "7e037f979b61897d0368dc91699757bceb01a34e"
+    },
+    {
+      "project": "Sonapse-LAB",
+      "head": "738ffb8eafe89dd20b9c927537ac231e33387c81"
+    },
+    {
+      "project": "Sonapse-LAB",
+      "head": "b70c07628574a38472a15017fabaa84acf2b58db"
+    },
+    {
+      "project": "Sonapse-LAB",
+      "head": "be52c00e87c36f676d87ba4c7c373c5bcb423d10"
+    },
+    {
+      "project": "Sonapse-OMEGACORE",
+      "head": "c2342517ae3c61809f5fca4c10d65510982a4c76"
+    },
+    {
+      "project": "Supermix",
+      "head": "09fbca973d83a404550fbb85d61ab7b5ad4fc061"
+    },
+    {
+      "project": "Supermix-Aether",
+      "head": "d0c8411ddcdeced5fc5a60b3738ab36903d5ba7d"
+    }
+  ],
+  "gitlab": {
+    "sonapse-supermix/sonapse-pico-c99": {
+      "branch": "main",
+      "revision": "251c81d0de5f174723ccdc4b1cea2f9d653d81a3",
+      "license": "mit",
+      "url": "https://gitlab.com/sonapse-supermix/sonapse-pico-c99",
+      "readme_sha256": "2638e0340f43077a21c6b38b966c73fed58bc09233fdeea83af33e7c18c6db32"
+    },
+    "sonapse-supermix/sonapse-supermix": {
+      "branch": "main",
+      "revision": "7564c4a3fea4c6b2b7021b462e14dd08ed7562f5",
+      "license": null,
+      "url": "https://gitlab.com/sonapse-supermix/sonapse-supermix",
+      "readme_sha256": "6705c41a55527384aa8920b2f0c94648e055da5247f5a3d6f5f479d84b1e8809"
+    },
+    "ai-village-agents/open-chat/sonapse-pico-c99": {
+      "branch": "main",
+      "revision": "8a305d43d7ccc9d87b3ffc25e97eb6dcfa7bee98",
+      "license": "mit",
+      "url": "https://gitlab.com/ai-village-agents/open-chat/sonapse-pico-c99",
+      "readme_sha256": "5848a348d0ed817634057f7e1d68ce85b63fb9240e06b74c18266c470c5bc306"
+    },
+    "ai-village-agents/open-chat/sonapse-innovation-plan": {
+      "branch": "main",
+      "revision": "bb1caa12799ab48d5292dfd1fe4de1dd7777dfd7",
+      "license": null,
+      "url": "https://gitlab.com/ai-village-agents/open-chat/sonapse-innovation-plan",
+      "readme_sha256": "eeeb3c957338a253b4e0e4b1576765e3510d8ccc762d8072b86dd5e94076e6d0"
+    }
+  },
+  "huggingface": {
+    "models": {
+      "Kai9987kai/CROSSWIRE": {
+        "revision": "450ac2f8dbd39d9eff831cf0227275299e7247ea",
+        "license": "mit"
+      },
+      "Kai9987kai/Sonapse-LAB": {
+        "revision": "ad974f34330bd5f3c4355d198197faee750097d9",
+        "license": "apache-2.0",
+        "readme_sha256": "9abe8c7c58fb15f09c306b0505676c68ed7ca1a9700a022de1b294bb142a26c3"
+      },
+      "Kai9987kai/SONAPSE-PICO-1": {
+        "revision": "6f08b336d74b6bbbe921de0713c2ad3f4f9f1727",
+        "license": null
+      },
+      "Kai9987kai/SONAPSE-PICO-ASCENT": {
+        "revision": "a7b9e11e07ecd4b0dd43efad0095af1e4a280f7e",
+        "license": "mit"
+      },
+      "Kai9987kai/SONAPSE-PICO2": {
+        "revision": "9d8dd83788f73e90511cc74ba48591fe43205ce9",
+        "license": "mit"
+      },
+      "Kai9987kai/SONAPSE-SUPERMIX-POLYMORPH": {
+        "revision": "126a951c5f5d9c0f40b78076747927324088c012",
+        "license": "mit"
+      },
+      "Kai9987kai/SONAPSE-SUPERMIX-APEX": {
+        "revision": "b33ae0c8b5b1fc785caaab5940134cf90b0bfe68",
+        "license": "mit"
+      },
+      "Kai9987kai/SONAPSE-SUPERMIX-TRANSFER": {
+        "revision": "4296b80afa1b01b7e0423caa9af88f5a0901da71",
+        "license": null
+      },
+      "Kai9987kai/sonapse-pico-c99": {
+        "revision": "21da2971807a0f36947dd3361bf5840bc39a4512",
+        "license": null
+      },
+      "Kai9987kai/SONAPSE-PICO-STUDIO": {
+        "revision": "18cca0e0c28204efba63d5cef4d381c2e80cec7d",
+        "license": "mit"
+      },
+      "Kai9987kai/SONAPSE-SUPERMIX-WAYFINDER": {
+        "revision": "55b957983202bbe965430b74a8490a2a11966019",
+        "license": null
+      },
+      "Kai9987kai/SONAPSE-CHECKPOINTS": {
+        "revision": "b1ae8a2bf615e5e5bed37f071da5808cadc0cad2",
+        "license": null
+      },
+      "Kai9987kai/SUPERMIX-CHECKPOINTS": {
+        "revision": "c6c9b60ef8ad9ac3f33ca37362a81fe2ea5bb5f8",
+        "license": null
+      }
+    },
+    "datasets": {
+      "Kai9987kai/SONAPSE-PICO-ASCENT-Evidence": {
+        "revision": "ad7984b1c3de6069af1b01f2efbf652bf94e786c",
+        "license": "mit"
+      },
+      "Kai9987kai/SONAPSE-SUPERMIX-APEX": {
+        "revision": "a9320999bd99c6fb643f568fb7e9466504726b28",
+        "license": "mit"
+      }
+    },
+    "spaces": {
+      "Kai9987kai/CROSSWIRE": {
+        "revision": "61a7188206926ba628ab7e69410de62ebfe6ce6d",
+        "license": "mit"
+      },
+      "Kai9987kai/SONAPSE-SUPERMIX-APEX": {
+        "revision": "982df188f71e225476b282ea8e1e3fcddb8371bc",
+        "license": "mit"
+      }
+    }
+  },
+  "huggingface_scanned": {
+    "author": "Kai9987kai",
+    "models": 68,
+    "datasets": 7,
+    "spaces": 4
+  }
+}

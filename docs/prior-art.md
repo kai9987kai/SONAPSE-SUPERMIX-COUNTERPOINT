@@ -1,0 +1,23 @@
+# Where COUNTERPOINT fits
+
+**The question is which examples to replay.** Each matched learner sees the same labelled screen and receives the same update allowance. The two elementary query answers already separate all nine canonical states. Choosing those probes supplies substantial task knowledge. This tests generalization from a restricted set of updates, without claiming discovery of a minimal representation, lower labelling cost or a new automata-learning algorithm.
+
+| Primary source and version | Problem | Evidence in source | Overlap | Difference in this benchmark | Relevant control |
+|---|---|---|---|---|---|
+| [Angluin, 1987](https://www.sciencedirect.com/science/article/pii/0890540187900526) | Identify regular languages | Polynomial learning with a suitable teacher | Counterexamples | Fixed probe set, no equivalence-query loop | Full screen |
+| [Littman et al., NeurIPS 2001](https://proceedings.neurips.cc/paper_files/paper/2001/file/1e4d36177d71bbb3558e43af9577d70e-Paper.pdf) | Represent state by future tests | Linear predictive representations for finite systems | Probe signatures | Deterministic query outputs | Matched probes |
+| [Weiss et al., ICML 2018](https://proceedings.mlr.press/v80/weiss18a.html) | Extract RNN behavior | L* and abstraction expose misclassifications | Frozen teacher | Table fit with fixed access words | Plain extraction |
+| [Vaandrager et al., v4, 2022](https://arxiv.org/abs/2107.05419v4) | Learn Mealy machines | L# uses apartness and adaptive distinguishing sequences | Witnessed incompatibility | Fixed one-event tests | Uniform replay |
+| [Kruger et al., ICGI 2023](https://proceedings.mlr.press/v217/kruger23a.html) | Bound learning queries | Bounded lookahead suffices under a separation bound | Short suffixes | Full task has separation depth one | All transitions |
+| [Kruger et al., v1, 2024](https://arxiv.org/abs/2401.12703v1) | Select conformance tests | Adaptive suites help on large machines | Which errors to seek | Same screen, different updates | Plain versus targeted |
+| [Bork et al., TACAS 2024](https://link.springer.com/chapter/10.1007/978-3-031-57249-4_15) | Compress POMDP strategies | Modified L* can improve strategy quality | Small controller | Exact stream labels | Teacher and oracle scores |
+| [Chakraborty et al., CAV 2026](https://link.springer.com/chapter/10.1007/978-3-032-32526-6_18) | Synthesize safe policies | Cplus combines sampling and model checking | Checked counterexamples | No stochastic safety objective | Product search |
+| [Hudák et al., v2, 2026](https://arxiv.org/abs/2602.08734v2) | Solve uncertain POMDP families | Lexpop extracts and formally scores recurrent policies | Extraction | Supervised event sequences | Frozen GRU |
+| [Andriushchenko et al., UAI 2022](https://proceedings.mlr.press/v180/andriushchenko22a.html) | Search controller families | Compact policies on several models | Bounded memory | Exact deterministic specification | State bound |
+| [Andriushchenko et al., FMSD 68, 2026](https://link.springer.com/article/10.1007/s10703-025-00488-z) | Optimize expected reward | Saynt combines belief exploration and inductive search | Size versus quality | No belief planning | Minimized reference |
+| [Baumgartner et al., v1, Dec 2026](https://arxiv.org/abs/2612.15300v1) | Initialize controller memory | Next-observation and reward prediction aid policy iteration on long navigation tasks | Predictive bias | Copy-or-constant proxy, no policy iteration | Predictive completion |
+| [Kuo et al., NeurIPS 2025](https://proceedings.neurips.cc/paper_files/paper/2025/hash/286888e6329c0af52777830ce2af00a5-Abstract-Conference.html) | Learn beliefs | Auxiliary prediction improves simulated belief alignment | State diagnostics | No meta-RL | Distinguishing probes |
+| [Tao et al., v1, 2025](https://arxiv.org/abs/2508.00046v1) | Isolate memory benefits | POBAX compares information levels | Matched observations | Explicit incompatible histories | Reactive and short window |
+| [Kim et al., v1, 2025](https://arxiv.org/abs/2505.09546v1) | Distil privileged teachers | Selective intervention helps robot learning | Query choice | All oracle outputs follow visible history | Same-input rule |
+
+These are source-reported findings. No external solver was reproduced. The deliverable is an event benchmark with replayable witnesses, a paired evaluation and a portable table. [PRIOT](https://arxiv.org/abs/2503.16860v1) and [weight editing](https://rikiyat.github.io/blog/weight-space-programming/) ([author logs](https://github.com/RikiyaT/lm_understand-logs/tree/4d09ba6d6a7e891dd8063974dfe81b3d78e3494f)) concern separate adaptation questions and have no role in v1.

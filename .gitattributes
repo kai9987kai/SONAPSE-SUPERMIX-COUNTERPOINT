@@ -5,3 +5,7 @@
 *.npz binary
 *.pt binary
 *.zip binary
+*.lut binary
+*.cps binary
+*.exe binary
+*.png binary
