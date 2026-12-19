@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "mode": "locked",
+  "seeds": [
+    11,
+    29,
+    47,
+    71,
+    101
+  ],
+  "fit_edges": 12,
+  "refit_edges": 20,
+  "gru_width": 12,
+  "gru_steps": 360,
+  "bootstrap": 10000,
+  "limits": {
+    "seconds": 1800,
+    "smoke_seconds": 600,
+    "smoke_bytes": 250000000
+  },
+  "budgets": [
+    256,
+    512,
+    1024
+  ],
+  "incremental": 4096,
+  "primary": "targeted",
+  "compare": [
+    "plain",
+    "uniform",
+    "predictive"
+  ],
+  "gate": {
+    "gain": 0.1,
+    "absolute": 0.9,
+    "id_loss": 0.02
+  },
+  "splits": "data/manifest.json"
+}
