@@ -1,5 +1,55 @@
 # Reproduction and resumption
 
+## V6 · Planning with a fixed predictor
+
+Run from the root with CPython 3.12.10 and NumPy 2.4.3. Preserve LF line endings and keep the V2–V5 evidence folders. Open [the dashboard](demo/horizon.html) directly, or use `python -m http.server 8794 --bind 127.0.0.1 --directory demo` and visit [Horizon](http://127.0.0.1:8794/horizon.html). The [viewer guide](docs/v6-viewer.md) covers the five panels, surviving programs, question logs and Live lab handoff.
+
+~~~sh
+python -m horizon run --out runs/v6
+python -B tools/audit_horizon.py --run runs/v6
+python -m horizon verify --run runs/v6
+python -m horizon verify --run runs/v6-dev
+python -m unittest discover -s tests
+python -B tools/check_horizon.py
+~~~
+
+The first command checks an existing seal and exits. The [independent audit](docs/v6-audit.md) recreates the predictor, checks Entropy's weighted choices, recovers the compiled controllers and rechecks decisions from saved outcomes and interval endpoints. Full verification repeats question selection from recorded answers, reconstructs every held-out history, scores each table and recomputes all intervals. The browser check needs Python Playwright and Chromium. The [source freeze](configs/freeze-v6.json) already binds the development receipt. For separate copies, use `python -m horizon develop --out build/v6-dev` and `python -m horizon run --out build/v6-repeat`. Reissue an interrupted command with the same destination to resume completed training checkpoints. Repetition reuses the registered seeds and test cases.
+
+### Rebuild reports and inspect one example
+
+~~~sh
+python -m tools.publish_local_v6 --run runs/v6 --demo build/v6-assets
+python -m tools.horizon_report --run runs/v6 --out build/v6-report
+python -m tools.horizon_export --run runs/v6 --panel shuffled --seed 40001 --budget 1 --peer entropy --cell mirror --pair 1 --out build/v6-sample
+~~~
+
+Choose a fresh export directory. Load its `pair.json` through **Open pair JSON** in [the matching lab](demo/live.html#v6=40001,1,entropy,shuffled). Replace `--cell mirror --pair 1` with `--cell primary --find win` or `--cell primary --find loss` to select a specific outcome if available. Pair numbers are one-based in the interface. The exported CSV brackets the event whose meaning is measured. For device questions, replay the setup prefix and suffix with their canonical meanings and apply the seed's binding to the single device event. The bindings are evaluator metadata. The learner only sees terminal answers.
+
+The [24-assignment walkthrough](demo/decisions.html) is a separate simulation based on the first Cold seed. The [ceiling analysis](docs/v6-ceiling.md) checks exact identification using an independent enumeration, without reading the test results. Compare the JSON output with [the saved analysis](docs/v6/ceiling.json).
+
+~~~sh
+python -m tools.horizon_decisions --run runs/v6 --seed 40001 --demo build/v6-assets
+python -m tools.horizon_ceiling
+python -B tools/check_decisions.py
+~~~
+
+### Archive layout
+
+The [configuration](configs/horizon-v6.json) lists panels and methods in storage order. Each seed folder contains the checkpoint, costs, answer log and `models.bin` with 100 consecutive 476-byte CPT1 tables in panel, budget, method order. Each method stores the number of surviving programs before replay and after each of 16 answers. To score a device, the evaluator rewrites only the order of event columns into the canonical alphabet. The [tests](tests/test_horizon_replay.py) check this identity under every permutation, V5 historical parity, prefix consistency, greedy rollouts over all 24 most probable initial assignments and identical bootstrap results for compressed and dense layouts.
+
+Use `ids.json` indexed by panel, seed, budget and method to look up the zero-based table ID. The ID indexes `tables.bin`, `scores.json.gz` and `products.json`. Decompress `cases.gz` as signed int8 with shape (number of distinct tables, 73728, 2, 2). The last dimension stores terminal output and zero-based first error, with −1 for a clean history. The same test pairs recur across panels. Only the last four families enter the primary clean-pair score. The [permutation breakdown](docs/v6/bindings.csv) is descriptive and leaves the registered decisions unchanged.
+
+### Check the C99 interpreters
+
+~~~sh
+python -m tools.native_horizon --run runs/v6 --native runs/v2-arm64 --out build/v6-arm64.json
+python -m tools.native_horizon --run runs/v6 --native runs/v2-x64 --out build/v6-x64.json
+~~~
+
+These commands use the [Windows builds](docs/v2-native.md) on a compatible host. They select all 20,480 Targeted and Entropy slots at one and two replays. Each distinct table runs on both canonical and R1 inputs. The [checker](tools/native_horizon.py) compares transitions and actions, final answers, first errors and reset boundaries. This checks archived canonical controllers separately from learning and from the all-history equivalence test.
+
+The [ARM64](runs/v6-arm64.json) and [x64](runs/v6-x64.json) reports came from the same Windows ARM64 host, with x64 running under emulation. Both checked all 24 distinct focal tables. Each execution included 147,456 reset boundaries in addition to 14,237,030 history events. Each build agreed with the recorded traces and cases over 690,455,328 ticks. The two reports differ only in the binary, build receipt and target fields.
+
 ## V5 · Whole-program fitting and two adaptive questions
 
 Open [the explorer](demo/pinpoint.html) directly or start `python -m http.server 8794 --bind 127.0.0.1 --directory demo` and visit [the local page](http://127.0.0.1:8794/pinpoint.html). See the [viewer guide](docs/v5-viewer.md) for the live comparison and exports. From the repository root, use CPython 3.12.10, NumPy 2.4.3 and LF files as in V4. Preserve the V2–V4 archives. The offline browser check uses Python Playwright and Chromium.

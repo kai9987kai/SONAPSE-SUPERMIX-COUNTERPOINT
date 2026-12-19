@@ -1,5 +1,15 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V6 · Can Targeted beat Entropy with the same predictor?
+
+**Yes on the familiar and shuffled calibration tasks at both one and two replays.** With one initial reading per command, Targeted scored 40.08% versus 18.56% after one replay and 94.34% versus 67.87% after two. When four command bindings changed at random, the gains were 10.66 and 16.89 percentage points. These results passed the registered consistency test. Most seeds tied, so the historical 80% strict-win test failed.
+
+[Explore five panels](demo/horizon.html) · [Try all 24 assignments](demo/decisions.html) · [Replay a loss](demo/live.html?archive=mirror-40745-1-loss#v6=40745,1,entropy,shuffled) · [Full verdict](VERDICT-v6.md) · [Reproduce](REPRODUCE.md)
+
+* **Same predictor and information budget.** The [planner](docs/v6-planning.md) compares questions across two checkpoints and simulates which likely programs Entropy could recover. All methods receive two terminal replies per replay and deploy 476-byte controllers. The [audit](docs/v6-audit.md) independently reconstructs the selected programs and weighted choices.
+* **Limits.** Without any device readings, Targeted trailed by 0.84 points at one replay and gained 41.72 at two. In a separate [identification analysis](docs/v6-ceiling.md), two answers can identify at most four of 24 equally weighted assignments. The simpler Peak control also reached that ceiling and the four-answer ceiling. All methods with directed questions reached 100% by four replays on the primary tasks.
+* **Evidence.** The [protocol](PROTOCOL-v6.md), [scores](docs/v6/curve.csv), [per-seed results](docs/v6/entropy.csv), [binding breakdown](docs/v6/bindings.csv), [examples](examples/v6) and [sealed receipt](runs/v6/receipt.json) cover 1,024 seeds and 73,728 unseen pairs across 18 synthetic task families. The original V5 screens and every earlier dashboard remain available.
+
 ## V5 · The first two replays
 
 **Targeted beat V4 Matched on average and never lost a seed total** across 512 new seeds at one and two replays. With the original 153 starting labels, Targeted reached 100% at both budgets. Matched reached 52.60% and 78.26%. Perfect Matched controllers forced enough ties that the historical 80% strict-win test failed. With 99 labels to start, Targeted won all 512 seeds at both budgets. Matched still solved some individual pairs that Targeted missed.

@@ -1,10 +1,13 @@
 "use strict";
 
-function showPinpoint(library) {
-  const core = ["braid","burst","latch","partial"];
+// V5 and V6 use the same per-seed explorer. The fixed decision, labels
+// and data schema are selected before rendering any interactive filters.
+function showPinpoint(library, experiment = {}) {
+  const {fixed = "matched", version = 5} = experiment;
+  const core = experiment.families || ["braid","burst","latch","partial"];
   const names = {id:"Single edit", unknown:"Missing value", interrupt:"Interruption"};
-  const shared = {standard:153,lean:99};
-  const descriptions = {
+  const shared = experiment.shared || {standard:153,lean:99};
+  const descriptions = experiment.descriptions || {
     targeted:"Chooses questions by looking ahead up to two answers and comparing entire candidate programs.",
     matched:"V4 Matched. Uses weighted disagreement with the V4 joint predictor.",
     previous:"V4 Targeted. Chooses questions to reduce expected next-state errors.",
@@ -23,7 +26,7 @@ function showPinpoint(library) {
     parent.append(el);
     return el;
   }
-  const title = s => names[s] || s[0].toUpperCase() + s.slice(1);
+  const title = s => names[s] || s[0].toUpperCase() + s.slice(1).replaceAll("_"," ");
   const sum = values => values.reduce((x,y) => x+y,0);
   const fmt = n => n.toLocaleString("en-US");
   const cost = b => b + (b === 1 ? " replay" : " replays");
@@ -44,7 +47,7 @@ function showPinpoint(library) {
   const score = (s,b,a,c) => data.scores[id(s,b,a)][c];
   const exact = (s,b,a) => data.exact[id(s,b,a)];
   const exactTotal = (b,a) => data.seeds.filter(s => exact(s,b,a)).length;
-  const link = (s,b,a) => "#v5=" + [s,b,a,panel].join(",");
+  const link = (s,b,a) => "#v" + version + "=" + [s,b,a,panel].join(",");
   const mixed = (s,b) => {
     const cases = data.examples?.[s]?.[b];
     return !!(cases?.win && cases.loss);
@@ -115,19 +118,19 @@ function showPinpoint(library) {
   function headline() {
     const {decision,contrast,seeds,selection} = data, n = seeds.length;
     for (const key of ["snapshots","flags","tests","checks"]) $(key).replaceChildren();
-    $("context").textContent = "Targeted vs Matched · " + n + " seeds";
+    $("context").textContent = "Targeted vs " + title(fixed) + " · " + fmt(n) + " seeds";
     $("hash").textContent = data.receipt;
-    $("lab").href = "live.html" + link(seeds[0],data.primary,"matched");
-    for (const [key,label] of [["consistent","V5 test"],["strict","Strict test"],["promotion","Promotion"]])
+    $("lab").href = "live.html" + link(seeds[0],data.primary,fixed);
+    for (const [key,label] of [["consistent",version === 5 ? "V5 test" : "Consistency"],["strict","Strict test"],["promotion","Promotion"]])
       add($("flags"),"strong",label + (decision[key] ? " passed" : " missed"),decision[key] ? "pos" : "miss");
     for (const b of [1,2]) {
-      const r = contrast[b].matched;
+      const r = contrast[b][fixed];
       const card = add($("snapshots"),"article");
       const top = add(card,"div","","summaryRow");
       add(top,"h3",cost(b));
       add(top,"span",labels(b) + " paid labels","total");
       const rates = add(card,"div","","rates");
-      for (const [a,rate,cls] of [["targeted",r.targeted,"pos"],["matched",r.baseline,"neg"]]) {
+      for (const [a,rate,cls] of [["targeted",r.targeted,"pos"],[fixed,r.baseline,"neg"]]) {
         const box = add(rates,"div",title(a));
         add(box,"strong",pct(rate),cls);
         add(box,"small",exactTotal(b,a) + "/" + n + " exact");
@@ -143,33 +146,39 @@ function showPinpoint(library) {
       add(card,"p",pct(r.wins/n) + " wins overall · " +
         (untied ? pct(r.wins/untied) + " among " + untied + " non-ties" : "All seeds tied"),"shares");
       add(card,"span","Joint 95% interval " + range(r.crossed95),"range");
+      experiment.trials?.(card,r,add);
     }
-    $("entropy").replaceChildren();
-    for (const b of [1,2]) {
-      const r = contrast[b].entropy, row = add($("entropy"),"div",cost(b));
-      add(row,"strong",pp(r.gain),tone(r.gain));
-      add(row,"small",r.wins + " W · " + r.ties + " T · " + r.losses + " L");
-      row.title = "Targeted minus Entropy · Joint 95% interval " + range(r.crossed95);
+    if (experiment.summary) {
+      experiment.summary(data,{reset,add,pp,tone,title});
+    } else {
+      $("entropy").replaceChildren();
+      for (const b of [1,2]) {
+        const r = contrast[b].entropy, row = add($("entropy"),"div",cost(b));
+        add(row,"strong",pp(r.gain),tone(r.gain));
+        add(row,"small",r.wins + " W · " + r.ties + " T · " + r.losses + " L");
+        row.title = "Targeted minus Entropy · Joint 95% interval " + range(r.crossed95);
+      }
     }
     const best = contrast[1][selection];
-    $("claim").textContent = "V5 checks wins among non-ties and limits losses across all seeds. The strict test requires " +
+    $("claim").textContent = "Consistency checks wins among non-ties and limits losses across all seeds. The strict test requires " +
       Math.ceil(.8*n) + " wins out of " + n + " at each budget. Promotion required a 10 pp lead over " +
       title(selection) + ", the validation winner. The one-replay gain was " + pp(best.gain) + ".";
     const both = seeds.filter(s => mixed(s,1));
     $("mixed").hidden = !both.length;
     $("pairNote").textContent = "A seed win can include individual pair losses. At one replay, each method solved a pair the other missed on " + both.length + " seeds.";
     if (both.length) $("mixedSeeds").textContent = "Inspect " + both.length + " seeds · Start at " + both[0] + " ↓";
-    $("rule").textContent = "Both tests require a positive mean gain on each of the four new families and a positive lower bound when resampling pairs and seeds together. The V5 test needs at least 10% non-ties. Both budgets must pass. The primary panel is Standard. Lean removes 54 initial labels for a separate stress test.";
+    $("rule").textContent = "Both tests require a positive mean gain on each of the four new families and a positive lower bound when resampling pairs and seeds together. Consistency needs at least 10% non-ties. Both budgets must pass. " +
+      (experiment.rule || "The primary panel is Standard. Lean removes 54 initial labels for a separate stress test.");
     for (const b of [1,2]) {
-      const r = contrast[b].matched, g = decision.gates[b].matched;
+      const r = contrast[b][fixed], g = decision.gates[b][fixed];
       const block = add($("tests"),"div");
-      add(block,"h3",cost(b) + " · Matched");
+      add(block,"h3",cost(b) + " · " + title(fixed));
       const test = (key,value,pass) => {
         const row = add(block,"div","","gate");
         add(row,"span",key);
         add(row,"code",value,pass ? "pos" : "miss");
       };
-      test("V5 test",g.consistent ? "Passed" : "Missed",g.consistent);
+      test(version === 5 ? "V5 test" : "Consistency",g.consistent ? "Passed" : "Missed",g.consistent);
       test("Non-tied seeds ≥ 10%",g.informative + "/" + n,10*g.informative >= n);
       test("Wins among non-ties ≥ 80%",pct(g.win_share),g.win_share >= .8);
       test("95% lower bound on that share > 50%",pct(g.win_lower95),g.win_lower95 > .5);
@@ -180,8 +189,8 @@ function showPinpoint(library) {
       test("Wins among all seeds ≥ 80%",r.wins + "/" + n,r.wins >= .8*n);
       test("All-seed test",g.strict ? "Passed" : "Missed",g.strict);
     }
-    $("promotion").textContent = "Promotion requires the V5 test, programs of at most 512 bytes and at least 90% clean pairs at one replay. Against Matched, Random and the validation winner it also requires a 10 pp gain, a positive pairs-only lower bound and no more than 2 pp loss on either familiar family.";
-    for (const a of new Set(["matched","random",selection])) {
+    $("promotion").textContent = "Promotion requires consistency, programs of at most 512 bytes and at least 90% clean pairs at one replay. Against " + title(fixed) + ", Random and the validation winner it also requires a 10 pp gain, a positive pairs-only lower bound and no more than 2 pp loss on either familiar family.";
+    for (const a of new Set([fixed,"random",selection])) {
       const r = contrast[1][a], worst = Math.min(r.by_cell.id,r.by_cell.unknown);
       const row = add($("checks"),"div","","gate");
       add(row,"strong",title(a));
@@ -239,7 +248,7 @@ function showPinpoint(library) {
     metric = $("metric").value;
     const task = $("task").value;
     tasks = task === "primary" ? core : task === "secondary" ? earlier() : [task];
-    const canInspectPairs = peer === "matched" && metric === "complete" && tasks === core && budget <= 2 && !!data.examples;
+    const canInspectPairs = peer === fixed && metric === "complete" && tasks === core && budget <= 2 && !!data.examples;
     $("filter").querySelector('[value="mixed"]').disabled = !canInspectPairs;
     if (!canInspectPairs && $("filter").value === "mixed") $("filter").value = "all";
     $("task").disabled = metric === "exact";
@@ -377,12 +386,12 @@ function showPinpoint(library) {
     $("exactNote").textContent = status("targeted") + " " + status(peer);
     const route = link(seed,budget,peer);
     $("archived").replaceChildren();
-    if (peer === "matched" && metric === "complete" && tasks === core && budget <= 2) {
+    if (peer === fixed && metric === "complete" && tasks === core && budget <= 2) {
       const examples = data.examples?.[seed]?.[budget];
       for (const side of ["win","loss"]) {
         const item = examples?.[side];
         if (!item) continue;
-        const label = side === "win" ? "Targeted" : "Matched";
+        const label = side === "win" ? "Targeted" : title(fixed);
         const anchor = add($("archived"),"a",label + " only · " + title(item.cell) +
           " · Pair " + item.number + " · Tick " + (item.tick+1) + " ↗",side === "win" ? "pos" : "neg");
         anchor.href = "live.html?archive=" + encodeURIComponent(item.key) + route;
@@ -395,6 +404,7 @@ function showPinpoint(library) {
     $("example").href = "live.html?example=" + side + route;
     $("example").textContent = "Find a " + (side === "peer" ? title(peer) : "Targeted") + " win";
     ledger();
+    experiment.trajectory?.(data,seed,budget,peer,{add,title});
   }
 
   function ledger() {
@@ -404,31 +414,40 @@ function showPinpoint(library) {
     $("ledgerHeading").textContent = "Purchased questions · " + title(panel) + " · Seed " + seed + " · " + cost(budget);
     if (!$("ledger").open) return;
     const prefix = shared[panel], csv = ["panel,seed,replays,peer,label,targeted_input,targeted_answer,peer_input,peer_answer"];
+    const candidates = data.remaining?.[seed];
+    if (candidates) csv[0] += ",targeted_before,targeted_after,peer_before,peer_after";
     const container = $("questions");
     container.replaceChildren();
     const head = add(container,"div","","question");
     for (const text of ["Label","Targeted",title(peer)]) add(head,"strong",text);
     let diffs = 0;
     for (let i=0; i<2*budget; i++) {
-      const x = probes.targeted[i], y = probes[peer][i], different = x[0] !== y[0];
+      const unpack = token => experiment.vocabulary ? experiment.vocabulary[token] : token;
+      const x = unpack(probes.targeted[i]), y = unpack(probes[peer][i]), different = x[0] !== y[0];
       if (different) diffs++;
       const row = add(container,"div","","question" + (different ? " diff" : ""));
       add(row,"span",prefix+i+1);
-      for (const [word,answer] of [x,y]) {
+      const line = [panel,seed,budget,peer,prefix+i+1,...x,...y];
+      for (const [a,[word,answer]] of [["targeted",x],[peer,y]]) {
         const col = add(row,"div");
         add(col,"code",word); add(col,"b",answer);
+        if (candidates) {
+          const [before,after] = candidates[a].slice(i,i+2);
+          add(col,"small",before + " → " + after + " possible programs","remaining");
+          line.push(before,after);
+        }
       }
-      csv.push([panel,seed,budget,peer,prefix+i+1,...x,...y].join(","));
+      csv.push(line.join(","));
     }
     $("ledgerNote").textContent = prefix + " shared labels came first. Shading marks " + diffs +
-      " of " + 2*budget + " positions with different questions.";
+      " of " + 2*budget + " positions with different questions." + (experiment.questionNote?.(panel,seed) || "");
     container.scrollTop = 0;
     $("exportProbes").onclick = () => download("questions-" + seed + "-" + budget + "-" + peer,csv);
   }
   function download(key, lines) {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([lines.join("\r\n") + "\r\n"],{type:"text/csv;charset=utf-8"}));
-    a.download = "counterpoint-v5-" + panel + "-" + key + "-" + data.receipt.slice(0,10) + ".csv";
+    a.download = "counterpoint-v" + version + "-" + panel + "-" + key + "-" + data.receipt.slice(0,10) + ".csv";
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href),1000);
   }
@@ -453,17 +472,18 @@ function showPinpoint(library) {
     }
     download("seeds-" + budget + "-" + peer,csv);
   };
-  function reset(b=data.primary,f="all",comparator="matched") {
+  function reset(b=data.primary,f="all",comparator=fixed,task="primary") {
     seed = f === "all" ? data.seeds[0] : null;
     budget = b;
     $("peer").value = comparator;
     $("metric").value = "complete";
-    $("task").value = "primary";
+    $("task").value = task;
     $("filter").value = f;
     render();
   }
   function openPanel() {
-    const next = location.hash === "#lean" ? "lean" : "standard";
+    const requested = location.hash.slice(1);
+    const next = keys.includes(requested) ? requested : keys[0];
     if (panel === next) return;
     panel = next;
     data = library[panel];
@@ -473,12 +493,15 @@ function showPinpoint(library) {
     headline();
     reset();
   }
-  if (library.standard.receipt !== library.lean.receipt) throw Error("Mixed campaign receipts.");
-  for (const key of ["standard","lean"]) {
+  const keys = version === 5 ? ["standard","lean"] : Object.keys(library);
+  for (const key of keys) {
     data = library[key];
+    if (data.receipt !== library[keys[0]].receipt || data.panel !== key || data.version !== version)
+      throw Error("Mixed campaign receipts.");
     verify();
   }
-  for (const k of [...core,...library.standard.cells.filter(c => !core.includes(c))]) $("task").add(new Option(title(k),k));
+  experiment.tabs?.(library,{add,pp,title,tone});
+  for (const k of [...core,...library[keys[0]].cells.filter(c => !core.includes(c))]) $("task").add(new Option(title(k),k));
   for (const x of outcomes) for (const y of outcomes) $("filter").add(new Option(title(x)+" → "+title(y),x+"-"+y));
   for (const btn of $("panels").querySelectorAll("button")) btn.onclick = () => { location.hash = btn.value; };
   window.addEventListener("hashchange",openPanel);
@@ -491,7 +514,7 @@ function showPinpoint(library) {
     choose(visible.findIndex(r => r.s === first),false);
     $("archive").scrollIntoView({block:"center"});
   };
-  $("compareEntropy").onclick = () => {
+  if ($("compareEntropy")) $("compareEntropy").onclick = () => {
     reset(data.primary,"all","entropy");
     $("peer").focus({preventScroll:true});
     $("peer").closest(".controlsV5").scrollIntoView({block:"start"});
@@ -519,11 +542,16 @@ function showPinpoint(library) {
   openPanel();
 }
 
-try { showPinpoint(globalThis.CP_PINPOINT); }
+const horizon = document.body.dataset.edition === "6";
+try {
+  if (horizon) showHorizon(globalThis.CP_HORIZON);
+  else showPinpoint(globalThis.CP_PINPOINT);
+}
 catch (error) {
   document.getElementById("report").hidden = true;
   const issue = document.getElementById("issue");
   issue.hidden = false;
-  issue.textContent = "Cannot display this report. Check that pinpoint-data.js matches the current V5 campaign.";
+  issue.textContent = "Cannot display this report. Check that " +
+    (horizon ? "horizon-data.js matches the current V6" : "pinpoint-data.js matches the current V5") + " campaign.";
   console.error(error);
 }

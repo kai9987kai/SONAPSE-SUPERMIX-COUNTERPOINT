@@ -1,0 +1,200 @@
+{
+  "id": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 491520,
+    "ticks": 491520
+  },
+  "unknown": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 4096,
+    "unknown_total": 4096,
+    "false_abstain": 0,
+    "tick_correct": 491520,
+    "ticks": 491520
+  },
+  "chain": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 524288,
+    "ticks": 524288
+  },
+  "interrupt": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 552960,
+    "ticks": 552960
+  },
+  "transfer": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 532480,
+    "ticks": 532480
+  },
+  "cascade": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 671744,
+    "ticks": 671744
+  },
+  "relay": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 720896,
+    "ticks": 720896
+  },
+  "rearm": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 737280,
+    "ticks": 737280
+  },
+  "recovery": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 753664,
+    "ticks": 753664
+  },
+  "masked": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 745472,
+    "ticks": 745472
+  },
+  "braid": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 984512,
+    "ticks": 984512
+  },
+  "burst": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 988556,
+    "ticks": 988556
+  },
+  "latch": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 987954,
+    "ticks": 987954
+  },
+  "partial": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 4096,
+    "unknown_total": 4096,
+    "false_abstain": 0,
+    "tick_correct": 983328,
+    "ticks": 983328
+  },
+  "mirror": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 1016818,
+    "ticks": 1016818
+  },
+  "vacancy": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 4096,
+    "unknown_total": 4096,
+    "false_abstain": 0,
+    "tick_correct": 1016370,
+    "ticks": 1016370
+  },
+  "echo": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 1018876,
+    "ticks": 1018876
+  },
+  "splice": {
+    "groups": 4096,
+    "successes": 4096,
+    "complete": 4096,
+    "correct": 8192,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 1018792,
+    "ticks": 1018792
+  }
+}

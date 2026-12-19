@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Counterpoint · Four answers</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="decisions.css">
+  <script defer src="decision-data.js"></script>
+  <script defer src="decisions.js"></script>
+</head>
+<body>
+<header class="wrap masthead">
+  <div class="brand">
+    <svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true">
+      <path d="M4 7H14C23 7 21 25 31 25H40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M4 25H14C23 25 21 7 31 7H40" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+      <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
+      <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
+    </svg>
+    <strong>Counterpoint</strong><span class="byline">V6 · Horizon</span>
+  </div>
+  <a class="page-link" href="horizon.html#cold">← Cold panel results</a>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <div>
+      <h1>What could four answers distinguish?</h1>
+      <p>Four commands can take 24 different assignments. Try each one as the device and see what Targeted and Entropy infer with the same predictor. Both start with 72 shared answers and no device readings.</p>
+    </div>
+  </div>
+  <p id="issue" role="alert">Loading the local simulation…</p>
+  <noscript>Enable JavaScript to explore the assignments.</noscript>
+  <div id="simulation" hidden>
+    <section class="console board" aria-label="Assignment recovery">
+      <div class="line">
+        <span class="kicker" id="context"></span>
+        <div class="switch" role="group" aria-label="Replay budget">
+          <button value="1">1 replay · 2 answers</button>
+          <button value="2">2 replays · 4 answers</button>
+        </div>
+      </div>
+      <div id="scores" aria-live="polite"></div>
+      <div id="assignments" role="group" aria-label="Choose an assignment"></div>
+      <div class="line footnote">
+        <span>Left · Targeted &nbsp; Right · Entropy</span>
+        <span>✓ Recovered &nbsp; × Missed &nbsp; ★ Recorded device</span>
+      </div>
+    </section>
+    <p class="note"><strong>Illustrative simulation.</strong> These are the 24 highest-weight programs, each tried once with the same seed. Answers come from the candidate programs. Only the starred assignment was used by this seed in the benchmark.</p>
+    <section class="console detail" aria-labelledby="selection">
+      <div class="line">
+        <h2 id="selection" aria-live="polite"></h2>
+        <div class="actions">
+          <button id="actual">Show recorded device</button>
+          <button id="next">Next disagreement →</button>
+        </div>
+      </div>
+      <p id="status" class="note"></p>
+      <div id="bindings"></div>
+      <p class="note">Read each row from the command on the left to the effect on the device. Shading marks incorrect effects. Select a predicted number to try that assignment.</p>
+    </section>
+    <div class="line subhead">
+      <h2>Follow the questions</h2>
+      <a class="page-link" href="#simulation">Back to assignments ↑</a>
+    </div>
+    <p class="note">Only the command in brackets uses the selected assignment. The setup and readout stay fixed. After each answer, compare how many of the 24 leading programs and how many of all 840 programs remain possible.</p>
+    <div id="paths"></div>
+    <footer>Source campaign · SHA-256<br><code id="receipt"></code></footer>
+  </div>
+</main>
+</body>
+</html>
