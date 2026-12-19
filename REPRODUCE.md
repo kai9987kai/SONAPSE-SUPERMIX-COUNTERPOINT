@@ -1,5 +1,34 @@
 # Reproduction and resumption
 
+## V4 · Replay with one to 32 units
+
+Open [the results explorer](demo/focus.html) directly or use the [local page](http://127.0.0.1:8794/focus.html) with the server command below. Use the same CPython 3.12.10 and NumPy 2.4.3 setup as V3. Keep the project directory intact, including V2 and V3 splits, and preserve LF line endings. Run from the project root.
+
+~~~sh
+python -m focus run --out runs/v4
+python tools/audit_focus.py --run runs/v4
+python -m focus verify --run runs/v4
+python -m focus verify --run runs/v4-dev
+python -m unittest discover -s tests
+python tools/check_focus.py
+~~~
+
+On an existing sealed directory, `run` validates the receipt and stops. The independent audit checks paid answers, program evidence, all-history equivalence, control selection, primary count differences and decisions using the stored intervals. The longer `verify` replays all questions using recorded answers, checks controller bytes, regenerates the histories and all case records, and recomputes all 32 sets of bootstrap intervals. See the [C99 instructions](docs/v4-native.md) for the two native executions.
+
+### View or rebuild the evidence
+
+~~~sh
+python -m tools.publish_local_v4 --run runs/v4 --demo build/v4-assets
+python -m tools.focus_report --run runs/v4 --out build/v4-report
+python -m tools.focus_export --seed 20001 --budget 4 --peer weighted --cell relay --pair 1 --out build/v4-example
+~~~
+
+The export contains the exact two learned tables, their paid questions and one pair. Open the [V4 lab](demo/live.html#v4=20001,4,weighted) and choose **Open pair JSON**. Replace `--pair 1` by `--find win` or `--find loss` to select the first pair with that outcome in a particular family. An empty selection is reported. Each export needs its own empty destination.
+
+Each seed directory contains a training checkpoint, ordered answers, costs, CPT1 programs and first errors. Programs in `models.bin` have 476 bytes each in budget-major, method-minor order using the [registered arrays](configs/focus-v4.json). The decompressed `cases.gz` is signed int8 in the same order with dimensions 8 × 9 × 30,720 × 2 × 2. The final axis stores final answer and zero-based first error (−1 means clean). Development has 256 pairs in place of 30,720. The full-sequence counts and all denominators live in `scores.json.gz`. The JSON product certificates include a shortest distinguishing word for every non-equivalent model.
+
+To reproduce into separate folders, use `python -m focus develop --out build/v4-dev` and `python -m focus run --out build/v4-repeat`. Repeat the same command to resume after interruption. The committed [source freeze](configs/freeze-v4.json) already binds the development receipt. Repetition uses the same seed panel and test cases and supplies no new empirical evidence.
+
 ## V3 · Consistency across 100 training seeds
 
 Unpack the archive into a new directory and enter **SONAPSE-SUPERMIX-COUNTERPOINT**. Keep the LF line endings and the included V2 archives. V3 verifies that its paired histories do not overlap those older cases. Open the [V3 results](demo/frontier.html) or [live models](demo/live.html#v3=10001,16,predictive) from disk. The pages need only the adjacent demo assets. For localhost use the server command in the V2 section and visit [Replay consistency](http://127.0.0.1:8794/frontier.html).

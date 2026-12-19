@@ -1,0 +1,112 @@
+{
+  "id": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 368640,
+    "ticks": 368640
+  },
+  "unknown": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 3072,
+    "unknown_total": 3072,
+    "false_abstain": 0,
+    "tick_correct": 368640,
+    "ticks": 368640
+  },
+  "chain": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 393216,
+    "ticks": 393216
+  },
+  "interrupt": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 414720,
+    "ticks": 414720
+  },
+  "transfer": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 399360,
+    "ticks": 399360
+  },
+  "cascade": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 503808,
+    "ticks": 503808
+  },
+  "relay": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 540672,
+    "ticks": 540672
+  },
+  "rearm": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 552960,
+    "ticks": 552960
+  },
+  "recovery": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 565248,
+    "ticks": 565248
+  },
+  "masked": {
+    "groups": 3072,
+    "successes": 3072,
+    "complete": 3072,
+    "correct": 6144,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 559104,
+    "ticks": 559104
+  }
+}

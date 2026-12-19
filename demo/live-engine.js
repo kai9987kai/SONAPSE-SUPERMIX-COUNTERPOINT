@@ -205,7 +205,7 @@ const LiveEngine = (() => {
     if (value?.format !== "counterpoint.live.v" + version) {
       throw Error("This file needs a matching replay version. Switch live editions and try again.");
     }
-    if (version === 3 && value.receipt !== data.receipt) throw Error("Different V3 campaign receipt.");
+    if (version >= 3 && value.receipt !== data.receipt) throw Error("Different V" + version + " campaign receipt.");
     const cfg = validateCase(value, data);
     const training = data.models[cfg.seed][cfg.budget];
     const expected = {reference: data.reference, targeted: training.targeted, [cfg.peer]: training[cfg.peer]};

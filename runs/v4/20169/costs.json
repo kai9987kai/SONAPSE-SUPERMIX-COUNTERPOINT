@@ -1,0 +1,378 @@
+{
+  "1": {
+    "targeted": {
+      "labels": 155,
+      "unique": 155,
+      "ticks": 620
+    },
+    "weighted": {
+      "labels": 155,
+      "unique": 155,
+      "ticks": 618
+    },
+    "frontier": {
+      "labels": 155,
+      "unique": 155,
+      "ticks": 619
+    },
+    "predictive": {
+      "labels": 155,
+      "unique": 155,
+      "ticks": 622
+    },
+    "random": {
+      "labels": 155,
+      "unique": 155,
+      "ticks": 622
+    },
+    "joint": {
+      "labels": 155,
+      "unique": 155,
+      "ticks": 622
+    },
+    "prior": {
+      "labels": 155,
+      "unique": 155,
+      "ticks": 622
+    },
+    "refit": {
+      "labels": 155,
+      "unique": 155,
+      "ticks": 618
+    },
+    "matched": {
+      "labels": 155,
+      "unique": 155,
+      "ticks": 620
+    }
+  },
+  "2": {
+    "targeted": {
+      "labels": 157,
+      "unique": 157,
+      "ticks": 631
+    },
+    "weighted": {
+      "labels": 157,
+      "unique": 157,
+      "ticks": 625
+    },
+    "frontier": {
+      "labels": 157,
+      "unique": 157,
+      "ticks": 625
+    },
+    "predictive": {
+      "labels": 157,
+      "unique": 157,
+      "ticks": 628
+    },
+    "random": {
+      "labels": 157,
+      "unique": 157,
+      "ticks": 632
+    },
+    "joint": {
+      "labels": 157,
+      "unique": 157,
+      "ticks": 631
+    },
+    "prior": {
+      "labels": 157,
+      "unique": 157,
+      "ticks": 632
+    },
+    "refit": {
+      "labels": 157,
+      "unique": 157,
+      "ticks": 625
+    },
+    "matched": {
+      "labels": 157,
+      "unique": 157,
+      "ticks": 631
+    }
+  },
+  "4": {
+    "targeted": {
+      "labels": 161,
+      "unique": 161,
+      "ticks": 651
+    },
+    "weighted": {
+      "labels": 161,
+      "unique": 161,
+      "ticks": 645
+    },
+    "frontier": {
+      "labels": 161,
+      "unique": 161,
+      "ticks": 640
+    },
+    "predictive": {
+      "labels": 161,
+      "unique": 161,
+      "ticks": 644
+    },
+    "random": {
+      "labels": 161,
+      "unique": 161,
+      "ticks": 648
+    },
+    "joint": {
+      "labels": 161,
+      "unique": 161,
+      "ticks": 651
+    },
+    "prior": {
+      "labels": 161,
+      "unique": 161,
+      "ticks": 648
+    },
+    "refit": {
+      "labels": 161,
+      "unique": 161,
+      "ticks": 645
+    },
+    "matched": {
+      "labels": 161,
+      "unique": 161,
+      "ticks": 651
+    }
+  },
+  "6": {
+    "targeted": {
+      "labels": 165,
+      "unique": 165,
+      "ticks": 668
+    },
+    "weighted": {
+      "labels": 165,
+      "unique": 165,
+      "ticks": 660
+    },
+    "frontier": {
+      "labels": 165,
+      "unique": 164,
+      "ticks": 655
+    },
+    "predictive": {
+      "labels": 165,
+      "unique": 165,
+      "ticks": 658
+    },
+    "random": {
+      "labels": 165,
+      "unique": 165,
+      "ticks": 665
+    },
+    "joint": {
+      "labels": 165,
+      "unique": 165,
+      "ticks": 668
+    },
+    "prior": {
+      "labels": 165,
+      "unique": 165,
+      "ticks": 665
+    },
+    "refit": {
+      "labels": 165,
+      "unique": 165,
+      "ticks": 660
+    },
+    "matched": {
+      "labels": 165,
+      "unique": 165,
+      "ticks": 668
+    }
+  },
+  "8": {
+    "targeted": {
+      "labels": 169,
+      "unique": 169,
+      "ticks": 687
+    },
+    "weighted": {
+      "labels": 169,
+      "unique": 169,
+      "ticks": 674
+    },
+    "frontier": {
+      "labels": 169,
+      "unique": 168,
+      "ticks": 671
+    },
+    "predictive": {
+      "labels": 169,
+      "unique": 169,
+      "ticks": 676
+    },
+    "random": {
+      "labels": 169,
+      "unique": 169,
+      "ticks": 685
+    },
+    "joint": {
+      "labels": 169,
+      "unique": 169,
+      "ticks": 687
+    },
+    "prior": {
+      "labels": 169,
+      "unique": 169,
+      "ticks": 685
+    },
+    "refit": {
+      "labels": 169,
+      "unique": 169,
+      "ticks": 674
+    },
+    "matched": {
+      "labels": 169,
+      "unique": 169,
+      "ticks": 687
+    }
+  },
+  "12": {
+    "targeted": {
+      "labels": 177,
+      "unique": 177,
+      "ticks": 721
+    },
+    "weighted": {
+      "labels": 177,
+      "unique": 177,
+      "ticks": 706
+    },
+    "frontier": {
+      "labels": 177,
+      "unique": 176,
+      "ticks": 704
+    },
+    "predictive": {
+      "labels": 177,
+      "unique": 177,
+      "ticks": 710
+    },
+    "random": {
+      "labels": 177,
+      "unique": 177,
+      "ticks": 720
+    },
+    "joint": {
+      "labels": 177,
+      "unique": 177,
+      "ticks": 721
+    },
+    "prior": {
+      "labels": 177,
+      "unique": 177,
+      "ticks": 720
+    },
+    "refit": {
+      "labels": 177,
+      "unique": 177,
+      "ticks": 706
+    },
+    "matched": {
+      "labels": 177,
+      "unique": 177,
+      "ticks": 721
+    }
+  },
+  "16": {
+    "targeted": {
+      "labels": 185,
+      "unique": 185,
+      "ticks": 766
+    },
+    "weighted": {
+      "labels": 185,
+      "unique": 184,
+      "ticks": 742
+    },
+    "frontier": {
+      "labels": 185,
+      "unique": 184,
+      "ticks": 747
+    },
+    "predictive": {
+      "labels": 185,
+      "unique": 185,
+      "ticks": 750
+    },
+    "random": {
+      "labels": 185,
+      "unique": 185,
+      "ticks": 762
+    },
+    "joint": {
+      "labels": 185,
+      "unique": 185,
+      "ticks": 766
+    },
+    "prior": {
+      "labels": 185,
+      "unique": 185,
+      "ticks": 762
+    },
+    "refit": {
+      "labels": 185,
+      "unique": 184,
+      "ticks": 742
+    },
+    "matched": {
+      "labels": 185,
+      "unique": 185,
+      "ticks": 766
+    }
+  },
+  "32": {
+    "targeted": {
+      "labels": 217,
+      "unique": 217,
+      "ticks": 907
+    },
+    "weighted": {
+      "labels": 217,
+      "unique": 216,
+      "ticks": 898
+    },
+    "frontier": {
+      "labels": 217,
+      "unique": 216,
+      "ticks": 904
+    },
+    "predictive": {
+      "labels": 217,
+      "unique": 217,
+      "ticks": 908
+    },
+    "random": {
+      "labels": 217,
+      "unique": 217,
+      "ticks": 904
+    },
+    "joint": {
+      "labels": 217,
+      "unique": 217,
+      "ticks": 907
+    },
+    "prior": {
+      "labels": 217,
+      "unique": 217,
+      "ticks": 904
+    },
+    "refit": {
+      "labels": 217,
+      "unique": 216,
+      "ticks": 898
+    },
+    "matched": {
+      "labels": 217,
+      "unique": 217,
+      "ticks": 907
+    }
+  }
+}

@@ -26,19 +26,22 @@ function startLab(data, preset) {
   $("budget").value = data.primary;
   if (preset) {
     const [seed,budget,peer] = preset;
+    const edition = "V" + data.version;
     if (preset.length !== 3 || !data.seeds.map(String).includes(seed) ||
         !data.budgets.map(String).includes(budget) || !available.includes(peer)) {
-      throw Error("Invalid V3 model selection. Reopen a seed from V3 results.");
+      throw Error("Invalid " + edition + " model selection. Reopen a seed from " + edition + " results.");
     }
     $("seed").value = seed;
     $("budget").value = budget;
     $("peer").value = peer;
-    $("edition").textContent = "Live lab · V3";
-    $("version").textContent = "V3";
-    $("swapEdition").href = "live.html?v=2";
-    $("swapEdition").textContent = "Switch to V2";
-    $("report").href = "frontier.html";
-    document.title = "Counterpoint · V3 Live lab";
+    $("edition").textContent = "Live lab · " + edition;
+    $("version").textContent = edition;
+    if (data.version === 3) {
+      $("swapEdition").href = "live.html?v=2";
+      $("swapEdition").textContent = "Switch to V2";
+    }
+    $("report").href = data.version === 4 ? "focus.html" : "frontier.html";
+    document.title = "Counterpoint · " + edition + " Live lab";
   }
   $("dictionary").textContent = codes.map((label, i) => i + " " + label).join("  ·  ");
 
@@ -363,7 +366,7 @@ function startLab(data, preset) {
     const {run, tables, cfg, tick} = view;
     const payload = {format: "counterpoint.live.v2", seed: cfg.seed, budget: cfg.budget, peer: cfg.peer,
       stream: cfg.stream, number: run.pair.number, words: run.pair.words, tick, tables};
-    if (data.version === 3) Object.assign(payload,{format:"counterpoint.live.v3",receipt:data.receipt});
+    if (data.version >= 3) Object.assign(payload,{format:"counterpoint.live.v" + data.version,receipt:data.receipt});
     download("pair-" + run.pair.number + ".json", JSON.stringify(payload), "application/json");
   };
   $("load").onclick = () => { pause(); draw(); $("file").click(); };
@@ -458,8 +461,18 @@ function startLab(data, preset) {
     }
   };
   const example = preset && new URLSearchParams(location.search).get("example");
-  reset(settings(), (!location.hash || preset) && !example && !matchMedia("(prefers-reduced-motion: reduce)").matches && !document.hidden);
-  if (example === "peer" || example === "target") {
+  const archive = data.version === 4 && new URLSearchParams(location.search).get("archive");
+  reset(settings(), (!location.hash || preset) && !example && !archive && !matchMedia("(prefers-reduced-motion: reduce)").matches && !document.hidden);
+  if (archive) {
+    const saved = data.archived?.[archive];
+    if (!saved || [saved.seed,saved.budget,saved.peer].join(",") !== preset.join(",")) {
+      feedback("The archive link does not match these models. Open the case again from V4 results.", true);
+    } else {
+      const cfg = E.readReplay(JSON.stringify(saved), data);
+      inspect({words:cfg.words,number:cfg.number,kind:"linked"},cfg,cfg.tick);
+      feedback("Archived V4 " + archive + " pair " + cfg.number + ". Stream scores are unchanged.");
+    }
+  } else if (example === "peer" || example === "target") {
     $("compare").open = true;
     examples();
     const button = $(example === "peer" ? "advantagePeer" : "advantageTarget");
@@ -467,7 +480,7 @@ function startLab(data, preset) {
     else $("compare").scrollIntoView({block:"center"});
   }
   window.addEventListener("hashchange", () => {
-    if (preset || location.hash.startsWith("#v3=")) location.reload();
+    if (preset || /^#v[34]=/.test(location.hash)) location.reload();
     else linked();
   });
   linked();
@@ -478,14 +491,18 @@ function labFailure(error) {
   document.getElementById("failure").textContent = "Could not start the lab. " + error.message;
 }
 
-// Only load the larger model library when a V3 run is requested.
-if (location.hash.startsWith("#v3=")) {
+// Load only the requested edition's controller library.
+const editionHash = /^#v([34])=/.exec(location.hash);
+if (editionHash) {
+  const version = Number(editionHash[1]);
   const script = document.createElement("script");
-  script.src = "frontier-models.js";
-  script.onerror = () => labFailure(Error("Missing frontier-models.js"));
+  const filename = version === 4 ? "focus-models.js" : "frontier-models.js";
+  script.src = filename;
+  script.onerror = () => labFailure(Error("Missing " + filename));
   script.onload = () => {
     try {
-      const data = globalThis.CP_MODELS_V3;
+      const data = version === 4 ? globalThis.CP_MODELS_V4 : globalThis.CP_MODELS_V3;
+      if (data?.version !== version || !data.receipt) throw Error("Mismatched controller library.");
       const bytes = data.tables.map(x => Array.from(atob(x), c => c.charCodeAt(0)));
       data.reference = bytes[data.reference];
       for (const seed of data.seeds) for (const b of data.budgets) {

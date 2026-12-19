@@ -1,0 +1,46 @@
+{
+  "consistent": true,
+  "gates": {
+    "1": {
+      "weighted": true,
+      "frontier": true,
+      "predictive": true,
+      "random": true,
+      "joint": false,
+      "prior": true,
+      "refit": false,
+      "matched": false
+    },
+    "2": {
+      "weighted": true,
+      "frontier": true,
+      "predictive": true,
+      "random": true,
+      "joint": false,
+      "prior": true,
+      "refit": false,
+      "matched": false
+    },
+    "4": {
+      "weighted": true,
+      "frontier": true,
+      "predictive": true,
+      "random": true,
+      "joint": false,
+      "prior": true,
+      "refit": false,
+      "matched": false
+    },
+    "8": {
+      "weighted": true,
+      "frontier": false,
+      "predictive": true,
+      "random": true,
+      "joint": false,
+      "prior": true,
+      "refit": false,
+      "matched": false
+    }
+  },
+  "promotion": false
+}

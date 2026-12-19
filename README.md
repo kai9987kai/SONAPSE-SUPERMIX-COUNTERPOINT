@@ -1,5 +1,17 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V4 · Can Targeted beat Weighted early?
+
+**Yes against the original Weighted.** On four new six-edit tasks, Targeted scored 100% at both four and eight replays. Weighted scored 5.53% and 10.15%. Targeted won 255 and 250 of the 256 seed comparisons respectively, with the rest tied. Both reached 100% at 32.
+
+**The stronger control tied at four and eight.** Matched uses weighted disagreement with the same new predictor and acquisition weights. It scored higher on average at one and two replays. Targeted produced more controllers that were exact on every possible history at those two budgets. The broader promotion test failed.
+
+[Explore all budgets](demo/focus.html) · [Open the V4 live lab](demo/live.html#v4=20003,4,weighted) · [Read the verdict](VERDICT-v4.md) · [Reproduce](REPRODUCE.md)
+
+* **Compare the questions.** The new learner fits whole updates across memory slots and asks which paid reply could reduce the most next-state errors. In the [explorer](docs/v4-viewer.md), choose a seed and expand **Paid questions**. Compare the probes and download their replies. The 153 shared answers, two labels per replay and 476-byte deployed artifact are unchanged.
+* **Inspect a failure.** Replay [a one-replay loss](demo/live.html?archive=recovery#v4=20003,1,matched), [a one-replay win](demo/live.html?archive=masked#v4=20030,1,matched) or [a win against Weighted](demo/live.html?archive=relay#v4=20003,4,weighted). Each link opens the actual archived test at the first mistake. The original live modes and all earlier editions remain available.
+* **Audit.** The [registration](PROTOCOL-v4.md), [case definitions](docs/v4-cohort.md), [per-budget scores](docs/v4/curve.csv), [losing seeds and intervals](docs/v4/comparisons.csv), [shortest failures](docs/v4/witnesses.csv) and [sealed evidence](runs/v4/receipt.json) cover 30,720 unseen pairs, nine methods and eight budgets. All findings concern this finite synthetic task.
+
 ## V3 · Does Targeted consistently beat Predictive?
 
 **Yes on the registered 100-seed test.** At 16 replay units, Targeted solved 99.27% of the hard pairs and the unchanged Predictive baseline solved 15.55%. Targeted won 98 seeds, tied two and lost none. It beat a shuffled control with the same expanded question menu on all 100 seeds. Another active method, Weighted, reached 99.32%. The experiment did not establish superiority over that method.

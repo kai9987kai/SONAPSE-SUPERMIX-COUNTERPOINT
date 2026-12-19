@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Counterpoint · Low-budget replay</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="focus.css">
+  <script defer src="focus-data.js"></script>
+  <script defer src="focus.js"></script>
+</head>
+<body>
+<header class="wrap masthead">
+  <div class="brand">
+    <svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true">
+      <path d="M4 7H14C23 7 21 25 31 25H40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M4 25H14C23 25 21 7 31 7H40" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+      <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
+      <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
+    </svg>
+    <strong>Counterpoint</strong><span class="byline">V4 · Low-budget replay</span>
+  </div>
+  <nav class="edition"><a href="index.html">V1 replay</a><a href="challenge.html">V2 results</a><a href="frontier.html">V3 results</a><a href="live.html#v4=20001,4,weighted">Live lab ↗</a></nav>
+</header>
+<main class="wrap">
+  <div class="intro"><div>
+    <h1>Can Targeted beat Weighted early?</h1>
+    <p>Four new tasks test each method with the same limited budget. A clean pair requires every action in both histories to be correct.</p>
+  </div></div>
+  <noscript>Enable JavaScript to view the local measurements.</noscript>
+  <p id="issue" role="alert">Loading archived scores…</p>
+  <div id="panel" hidden>
+    <section class="console" id="headline" aria-label="Fixed comparisons">
+      <div class="line">
+        <span class="kicker" id="context"></span>
+        <div class="badges"><strong id="consistency"></strong><strong id="promotion"></strong></div>
+      </div>
+      <div id="highlights"></div>
+      <p id="answer"></p>
+    </section>
+
+    <section class="console" id="selection">
+      <div>
+        <h3>Targeted vs Matched</h3>
+        <p class="sub">The question policy alone changes. Matched chooses by disagreement. Targeted prioritizes reducing expected next-state errors. Results at 1 and 2 replays are exploratory.</p>
+      </div>
+      <div id="matched"></div>
+      <div class="compare">
+        <button class="btn" id="compareMatched">Explore Matched ↓</button>
+        <button class="btn" id="seeLosses" hidden></button>
+      </div>
+    </section>
+
+    <details class="console" id="evidence">
+      <summary>Why this verdict? Check all required comparisons</summary>
+      <p class="sub" id="requirements"></p>
+      <div id="tests"></div>
+      <p class="sub" id="promotionRule"></p>
+      <div id="guards"></div>
+      <p class="sub">Intervals resample paired histories and training seeds together unless marked pairs only. All checks use unrounded scores.</p>
+    </details>
+
+    <div class="line section">
+      <h2>Replay budget</h2>
+      <button id="reset" class="btn">Reset view</button>
+    </div>
+    <section class="console block" aria-label="Budget comparison">
+      <div class="choices">
+        <label>Compare Targeted with<select id="peer"></select></label>
+        <label>Score<select id="metric"><option value="complete">Every action correct</option><option value="successes">Both final answers correct</option><option value="exact">Exact on every input</option></select></label>
+        <label>Tasks<select id="task"><option value="primary">Four new tasks</option><option value="secondary">Six earlier tasks</option></select></label>
+      </div>
+      <p id="scope" class="sub"></p>
+      <div class="line chartHead">
+        <div class="tabs" role="group" aria-label="Chart metric"><button id="gap" aria-pressed="true">Gain in pp</button><button id="rates" aria-pressed="false">Pass rates</button></div>
+        <div id="legend"></div>
+      </div>
+      <div id="chart">
+        <div id="scale" aria-hidden="true"></div>
+        <div id="plot">
+          <div id="grid"></div>
+          <svg id="curve" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <div id="budgets" role="group" aria-label="Inspect a replay budget"></div>
+        </div>
+      </div>
+      <div id="lossBar" aria-label="Seed losses at each budget"></div>
+      <p class="sub center">Pick a replay count or inspect losses (L). Budgets are evenly spaced. The signed values show Targeted’s gain in pp.</p>
+      <div id="numbers" aria-live="polite"></div>
+      <p class="sub" id="budgetNote"></p>
+    </section>
+
+    <details class="console" id="uncertainty">
+      <summary>Compare all recorded 95% intervals</summary>
+      <div class="line">
+        <h3>Targeted minus each method</h3>
+        <select id="focal" aria-label="Interval budget"></select>
+      </div>
+      <p class="sub">Fixed to clean pairs on the four new tasks. Each row shows what varies during resampling. Only comparisons marked required count toward consistency. Other intervals are diagnostic and have no adjustment for multiple comparisons.</p>
+      <div id="intervals"></div>
+    </details>
+
+    <div class="line section">
+      <h2>Inspect the seeds</h2>
+      <button class="btn" id="exportLoss">Download losses CSV</button>
+    </div>
+    <div class="columns">
+      <section class="console block">
+        <h3 id="seedHeading"></h3>
+        <p id="seedNote" class="sub"></p>
+        <div id="filters" class="tabs" role="group" aria-label="Seed outcome">
+          <button value="all">All</button><button value="loss">Losses</button><button value="tie">Ties</button><button value="win">Wins</button>
+        </div>
+        <label class="check"><input id="every" type="checkbox"> Include every budget</label>
+        <div class="seedRow" id="seedHead"><span>Seed</span><span>Budget</span><span>Targeted</span><span>Peer</span><span>Δ pp</span></div>
+        <div id="seedList" aria-label="Seeds ordered by gain"></div>
+        <p class="sub" id="shown"></p>
+      </section>
+      <section class="console block" id="inspect">
+        <div class="line">
+          <h3>Seed details</h3>
+          <select id="seed" aria-label="Inspect training seed"></select>
+        </div>
+        <p class="sub" id="picked"></p>
+        <div id="breakdown"></div>
+        <p class="sub" id="equivalence"></p>
+        <div id="launches">
+          <a class="btn start" id="launch">Try these models in Live lab ↗</a>
+          <a id="example">Look for a peer win</a>
+        </div>
+        <p class="sub">The lab generates fresh histories. A shortest example probes the models independently of the archived test pairs.</p>
+      </section>
+    </div>
+
+    <details class="console block" id="ledger" hidden>
+      <summary id="ledgerTitle">Paid questions</summary>
+      <p class="sub" id="purchaseNote"></p>
+      <div class="line">
+        <label class="check"><input id="different" type="checkbox"> Only differing questions</label>
+        <button class="btn" id="exportProbes">Download questions CSV</button>
+      </div>
+      <div id="orders" role="region" tabindex="0" aria-label="Purchased questions and their recorded answers">
+        <div class="purchase"><span>Label</span><strong>Targeted</strong><strong id="probePeer"></strong></div>
+        <div id="probes"></div>
+      </div>
+    </details>
+    <section class="console block" id="archived">
+      <h3>Replay a recorded mistake</h3>
+      <p class="sub">These three saved examples open at the first wrong action. Each uses the original inputs and controller bytes.</p>
+      <div class="line">
+        <a class="btn" href="live.html?archive=recovery#v4=20003,1,matched">Recovery · Targeted missed tick 12 ↗</a>
+        <a class="btn" href="live.html?archive=masked#v4=20030,1,matched">Masked · Matched missed tick 31 ↗</a>
+        <a class="btn" href="live.html?archive=relay#v4=20003,4,weighted">Relay · Weighted missed tick 14 ↗</a>
+      </div>
+    </section>
+    <div class="line section">
+      <h2>All methods</h2>
+      <button class="btn" id="export">Download all scores CSV</button>
+    </div>
+    <section class="console block">
+      <h3 id="rankTitle"></h3>
+      <p class="sub">Averages include every training seed. Select a method to compare it with Targeted. Each row shows the score, Targeted’s gain and the count of controllers that match the reference on every input.</p>
+      <div id="ranking"></div>
+      <p class="sub">The full CSV includes all tasks, models and budgets regardless of the selected filters. The losses CSV uses the current comparison and score across every budget.</p>
+    </section>
+    <footer>V4 campaign receipt · SHA-256<br><code id="hash"></code></footer>
+  </div>
+</main>
+</body>
+</html>
