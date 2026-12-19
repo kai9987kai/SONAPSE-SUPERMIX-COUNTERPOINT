@@ -201,7 +201,11 @@ const LiveEngine = (() => {
     if (raw.length > 262144) throw Error("Use a replay smaller than 256 KiB.");
     let value;
     try { value = JSON.parse(raw); } catch { throw Error("Invalid JSON."); }
-    if (value?.format !== "counterpoint.live.v2") throw Error("Unsupported replay format.");
+    const version = data.version || 2;
+    if (value?.format !== "counterpoint.live.v" + version) {
+      throw Error("This file needs a matching replay version. Switch live editions and try again.");
+    }
+    if (version === 3 && value.receipt !== data.receipt) throw Error("Different V3 campaign receipt.");
     const cfg = validateCase(value, data);
     const training = data.models[cfg.seed][cfg.budget];
     const expected = {reference: data.reference, targeted: training.targeted, [cfg.peer]: training[cfg.peer]};

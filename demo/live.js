@@ -1,10 +1,11 @@
 "use strict";
 
-function startLab(data) {
+function startLab(data, preset) {
   const E = LiveEngine;
   const $ = id => document.getElementById(id);
   const name = arm => arm[0].toUpperCase() + arm.slice(1).replaceAll("_", " ");
-  const title = kind => ({custom: "Custom test", imported: "Imported test", linked: "Linked case"})[kind] || E.scenarios[kind];
+  const title = kind => ({custom: "Custom test", imported: "Imported test", linked: "Linked case",
+                         example: "Shortest example"})[kind] || E.scenarios[kind];
   const make = (parent, tag, text = "", cls = "") => {
     const node = document.createElement(tag);
     if (text !== "") node.textContent = text;
@@ -23,6 +24,22 @@ function startLab(data) {
   options("peer", available.map(m => [m, name(m)]));
   $("peer").value = "predictive";
   $("budget").value = data.primary;
+  if (preset) {
+    const [seed,budget,peer] = preset;
+    if (preset.length !== 3 || !data.seeds.map(String).includes(seed) ||
+        !data.budgets.map(String).includes(budget) || !available.includes(peer)) {
+      throw Error("Invalid V3 model selection. Reopen a seed from V3 results.");
+    }
+    $("seed").value = seed;
+    $("budget").value = budget;
+    $("peer").value = peer;
+    $("edition").textContent = "Live lab · V3";
+    $("version").textContent = "V3";
+    $("swapEdition").href = "live.html?v=2";
+    $("swapEdition").textContent = "Switch to V2";
+    $("report").href = "frontier.html";
+    document.title = "Counterpoint · V3 Live lab";
+  }
   $("dictionary").textContent = codes.map((label, i) => i + " " + label).join("  ·  ");
 
   let config, live, view, timer = null, completed = 0;
@@ -154,6 +171,39 @@ function startLab(data) {
     }
   }
 
+  let lastTables = "";
+  function examples() {
+    const {cfg,tables} = view;
+    const key = [cfg.seed,cfg.budget,cfg.peer].join("/");
+    if (lastTables === key) return;
+    const labels = arms(cfg).map(name);
+    const words = E.distinguish(tables.reference, tables.targeted, tables[cfg.peer]);
+    const lead = words[0] ? 0 : 1;
+    $("language").textContent = "Seed " + cfg.seed + " · " + cfg.budget + " replays · " +
+      (words.every(Boolean) ? "Each method solves a history the other misses." :
+       words.some(Boolean) ? labels[lead] + " solves every history " + labels[1-lead] + " solves, plus others." :
+       "The two methods solve exactly the same set of histories.");
+    $("examples").replaceChildren();
+    words.forEach((word,i) => {
+      const label = labels[i] + " alone passes";
+      if (!word) {
+        make($("examples"),"p",label + " · No such history.","hint");
+        return;
+      }
+      const button = make($("examples"),"button",label+" →","button");
+      button.id = i ? "advantagePeer" : "advantageTarget";
+      make(button,"code",word.map(x=>codes[x]).join(" → "));
+      button.onclick = () => {
+        const control = word.map((x,j) => j === word.length-1 ? x : 12);
+        inspect({words:[word,control], number:0, kind:"example"},view.cfg,word.length-1);
+      };
+    });
+    lastTables = key;
+  }
+  $("compare").ontoggle = () => {
+    if ($("compare").open) { pause(); draw(); examples(); }
+  };
+
   function mount() {
     const {run, cfg} = view;
     const ribbon = $("ribbon");
@@ -163,6 +213,7 @@ function startLab(data) {
     $("case").textContent = (view === live ? "Pair " : "Inspect ") + (run.pair.number || "") +
       " · S" + cfg.seed + " · B" + cfg.budget;
     $("return").hidden = view === live;
+    if ($("compare").open) examples();
     $("adopt").hidden = ["peer", "seed", "budget"].every(k => cfg[k] === config[k]);
     for (let i = 0; i < run.length; i++) {
       const button = make(ribbon, "button");
@@ -312,6 +363,7 @@ function startLab(data) {
     const {run, tables, cfg, tick} = view;
     const payload = {format: "counterpoint.live.v2", seed: cfg.seed, budget: cfg.budget, peer: cfg.peer,
       stream: cfg.stream, number: run.pair.number, words: run.pair.words, tick, tables};
+    if (data.version === 3) Object.assign(payload,{format:"counterpoint.live.v3",receipt:data.receipt});
     download("pair-" + run.pair.number + ".json", JSON.stringify(payload), "application/json");
   };
   $("load").onclick = () => { pause(); draw(); $("file").click(); };
@@ -405,13 +457,45 @@ function startLab(data) {
       $("feedback").scrollIntoView({block: "center"});
     }
   };
-  reset(settings(), !location.hash && !matchMedia("(prefers-reduced-motion: reduce)").matches && !document.hidden);
-  window.addEventListener("hashchange", linked);
+  const example = preset && new URLSearchParams(location.search).get("example");
+  reset(settings(), (!location.hash || preset) && !example && !matchMedia("(prefers-reduced-motion: reduce)").matches && !document.hidden);
+  if (example === "peer" || example === "target") {
+    $("compare").open = true;
+    examples();
+    const button = $(example === "peer" ? "advantagePeer" : "advantageTarget");
+    if (button) button.click();
+    else $("compare").scrollIntoView({block:"center"});
+  }
+  window.addEventListener("hashchange", () => {
+    if (preset || location.hash.startsWith("#v3=")) location.reload();
+    else linked();
+  });
   linked();
 }
 
-try { startLab(globalThis.CP_LIVE); }
-catch (error) {
+function labFailure(error) {
   document.getElementById("failure").hidden = false;
   document.getElementById("failure").textContent = "Could not start the lab. " + error.message;
+}
+
+// Only load the larger model library when a V3 run is requested.
+if (location.hash.startsWith("#v3=")) {
+  const script = document.createElement("script");
+  script.src = "frontier-models.js";
+  script.onerror = () => labFailure(Error("Missing frontier-models.js"));
+  script.onload = () => {
+    try {
+      const data = globalThis.CP_MODELS_V3;
+      const bytes = data.tables.map(x => Array.from(atob(x), c => c.charCodeAt(0)));
+      data.reference = bytes[data.reference];
+      for (const seed of data.seeds) for (const b of data.budgets) {
+        const row = data.models[seed][b];
+        for (const arm of data.arms) row[arm] = bytes[row[arm]];
+      }
+      startLab(data,location.hash.slice(4).split(","));
+    } catch (error) { labFailure(error); }
+  };
+  document.head.append(script);
+} else {
+  try { startLab(globalThis.CP_LIVE); } catch (error) { labFailure(error); }
 }

@@ -1,0 +1,68 @@
+{
+  "id": {
+    "groups": 2048,
+    "successes": 2048,
+    "complete": 2048,
+    "correct": 4096,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 245760,
+    "ticks": 245760
+  },
+  "unknown": {
+    "groups": 2048,
+    "successes": 2048,
+    "complete": 2048,
+    "correct": 4096,
+    "unknown_correct": 2048,
+    "unknown_total": 2048,
+    "false_abstain": 0,
+    "tick_correct": 245760,
+    "ticks": 245760
+  },
+  "chain": {
+    "groups": 2048,
+    "successes": 2048,
+    "complete": 2048,
+    "correct": 4096,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 262144,
+    "ticks": 262144
+  },
+  "interrupt": {
+    "groups": 2048,
+    "successes": 2048,
+    "complete": 2048,
+    "correct": 4096,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 276480,
+    "ticks": 276480
+  },
+  "transfer": {
+    "groups": 2048,
+    "successes": 2048,
+    "complete": 2048,
+    "correct": 4096,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 266240,
+    "ticks": 266240
+  },
+  "cascade": {
+    "groups": 2048,
+    "successes": 2048,
+    "complete": 2048,
+    "correct": 4096,
+    "unknown_correct": 0,
+    "unknown_total": 0,
+    "false_abstain": 0,
+    "tick_correct": 335872,
+    "ticks": 335872
+  }
+}

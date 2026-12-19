@@ -1,11 +1,15 @@
 # Paired uncertainty in COUNTERPOINT 3
 
-Each call to [contrast](../frontier/stats.py) compares targeted replay with one
+Each call to [contrast](../frontier/stats.py) compares one candidate with one
 peer on a single metric at a fixed budget. Supply two Boolean matrices with the
 same training seeds in rows and the same layout pairs in columns, plus one cell
 name per column. Alignment is a responsibility of the caller. A true score means
 the method passed the **whole pair** under the chosen metric. Individual ticks
 and twins stay together throughout.
+
+The campaign records the actual method names in `candidate` and `comparator`.
+In the restricted-menu diagnostic, the `targeted` and `only_targeted` fields
+refer to the Paired candidate. In the other contrasts the candidate is Targeted.
 
 ## Reading a contrast
 
@@ -61,3 +65,13 @@ The [tests](../tests/test_frontier_stats.py) compare the dense implementation
 to explicit panel resampling, verify grouped probabilities and exercise a case
 where only the crossed interval reveals seed–layout interaction. Run them with
 `python -m unittest discover -s tests -p test_frontier_stats.py`.
+
+After the locked run is sealed, run
+`python tools/audit_frontier.py --run runs/v3`. This independent check reads
+the registered files, checkpoint hashes, selection, measured labels and costs.
+It checks the scores recoverable from every archived case record. At budget 16
+it also executes Targeted, Predictive, Random and the validation winner one
+tick at a time against the independent reference. It checks first errors,
+terminal answers, tick totals, point estimates and the decision. The audit
+uses the recorded interval endpoints. Reproducing the bootstrap samples and
+training heuristics belongs to the full campaign verification.

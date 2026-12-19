@@ -1,0 +1,8 @@
+{
+  "consistent": true,
+  "by_design": {
+    "primary": true,
+    "pool": true
+  },
+  "promotion": false
+}

@@ -1,5 +1,17 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V3 · Does Targeted consistently beat Predictive?
+
+**Yes on the registered 100-seed test.** At 16 replay units, Targeted solved 99.27% of the hard pairs and the unchanged Predictive baseline solved 15.55%. Targeted won 98 seeds, tied two and lost none. It beat a shuffled control with the same expanded question menu on all 100 seeds. Another active method, Weighted, reached 99.32%. The experiment did not establish superiority over that method.
+
+[Interactive V3 results](demo/frontier.html) · [Live V3 lab](demo/live.html#v3=10001,16,predictive) · [Decision and limitations](VERDICT-v3.md) · [Reproduce](REPRODUCE.md)
+
+Each controller still fits in 476 bytes. The new training policy can spend its two labels on different questions and chooses them to disprove plausible early rules. The benchmark contains 12,288 fresh pairs in six tasks. Three shifts supply the 6,144 primary pairs, two familiar tasks check for regressions, and a new five-edit cascade tests a different sequence structure.
+
+* **Compare.** Explore all 100 seeds, 11 methods, four budgets and 26,400 cell counts. Select a method and seed, then launch those exact tables in the [live lab](docs/v3-viewer.md).
+* **Debug.** [Inspect the shortest failure on seed 10082](demo/live.html?example=peer#v3=10082,16,weighted) or load the archived [cascade example](examples/v3/weighted-win/pair.json) with **Open pair JSON** in the V3 lab. Compare it with a [Targeted win](examples/v3/targeted-win/pair.json). Both examples include the controllers and their paid questions in the same folder.
+* **Verify.** Inspect the [registration](PROTOCOL-v3.md), [source freeze](configs/freeze-v3.json), [cases](docs/v3-cases.md), [uncertainty](docs/v3-statistics.md), [native replay](docs/v3-native.md), [contrasts](runs/v3/contrast.json) and [receipt](runs/v3/receipt.json). Both earlier editions and their results remain available below.
+
 ## V2 · Does targeted replay help when edits can be interrupted?
 
 **Targeted solved 23.80% of the hard pairs. Predictive solved 13.54%.** With the same predictor and 185 labels per model, the average gain was 10.26 percentage points. Targeted led on five training seeds, tied on three and lost on two. Just two seeds drove 93.5% of the net gain. The registered 90% accuracy requirement was missed.

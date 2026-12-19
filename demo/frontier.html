@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Counterpoint · Replay consistency</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="frontier.css">
+  <script defer src="frontier-data.js"></script>
+  <script defer src="frontier.js"></script>
+</head>
+<body>
+<header class="wrap masthead">
+  <div class="brand">
+    <svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true">
+      <path d="M4 7H14C23 7 21 25 31 25H40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M4 25H14C23 25 21 7 31 7H40" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+      <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
+      <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
+    </svg>
+    <strong>Counterpoint</strong><span class="byline">V3 · Replay consistency</span>
+  </div>
+  <nav class="edition"><a href="index.html">V1 replay</a><a href="challenge.html">V2 results</a><a href="live.html#v3=10001,16,predictive">Live lab ↗</a></nav>
+</header>
+
+<main class="wrap">
+  <div class="intro"><div>
+    <h1>How often does Targeted win?</h1>
+    <p>A clean pair requires the right action at every step in both histories. Each method faces the same pairs.</p>
+  </div></div>
+  <noscript>Enable JavaScript to display the archived measurements.</noscript>
+  <p id="issue" role="alert">Loading local evidence…</p>
+  <div id="panel" hidden>
+    <section class="console" id="verdict" aria-label="Registered result">
+      <div class="line">
+        <span class="kicker" id="fixed"></span>
+        <div class="checks"><span id="consistency"></span><span id="promotion"></span></div>
+      </div>
+      <div class="totals">
+        <div>Targeted<strong id="targeted"></strong></div>
+        <div>Predictive<strong id="baseline"></strong></div>
+        <div>Mean gain<strong id="gain"></strong></div>
+        <div id="split"><span>Training seeds</span><div id="stripe"></div><div id="tally"></div></div>
+      </div>
+      <p id="interpretation"></p>
+    </section>
+
+    <div class="study">
+      <section class="console block">
+        <h2>How certain is the gain?</h2>
+        <p class="caption">95% intervals for Targeted minus Predictive, in percentage points (pp). The dot marks the mean gain.</p>
+        <div id="intervals"></div>
+        <div id="bounds" aria-hidden="true"></div>
+        <p class="caption" id="uncertainty"></p>
+      </section>
+      <section class="console block" id="checks">
+        <h2>Additional comparisons</h2>
+        <div class="test"><strong>Random · same question pool</strong><code id="pool"></code></div>
+        <p id="poolNote" class="caption"></p>
+        <div class="test"><strong>Validation winner</strong><code id="best"></code></div>
+        <p id="competitor" class="caption"></p>
+        <p class="caption">Replay the shortest example behind each reversal at 16 replays.
+          <a id="exWin" href="live.html?example=target#v3=10045,16,weighted">Targeted wins on 10045</a> ·
+          <a id="exLoss" href="live.html?example=peer#v3=10082,16,weighted">Weighted wins on 10082</a>.
+          These are diagnostic histories outside the scored pairs.</p>
+        <div class="test"><strong>Cascade transfer</strong><code id="cascade"></code></div>
+        <p id="cascadeNote" class="caption"></p>
+      </section>
+    </div>
+
+    <details class="console" id="rules">
+      <summary>View consistency and promotion requirements</summary>
+      <p class="caption">Consistency requires a pass against both Predictive and Random. Each comparison needs at least 80% strict seed wins, a positive mean in all three primary tasks and a positive lower bound when both seeds and pairs vary.</p>
+      <div id="criteria"></div>
+      <p class="caption">Promotion also requires at least 90% clean pairs and compiled programs no larger than 512 bytes. Against each reference below, the mean gain must reach 10 pp and the pairs-only interval must lie above zero. Neither familiar task may drop by more than 2 pp.</p>
+      <div id="guardrails"></div>
+      <p class="caption">All checks use the recorded precision before rounding.</p>
+    </details>
+
+    <div class="line heading">
+      <h2>Explore the seed results</h2>
+      <button class="btn" id="reset">Reset filters</button>
+    </div>
+    <div class="settings">
+      <label>Compare Targeted with<select id="peer"></select></label>
+      <label>Score<select id="metric">
+        <option value="complete">Every action correct</option>
+        <option value="successes">Both final answers correct</option>
+      </select></label>
+      <label>Task<select id="cell">
+        <option value="primary">All three primary tasks</option>
+      </select></label>
+    </div>
+    <p class="caption" id="scope"></p>
+    <div id="budgets" role="group" aria-label="Replay budget"></div>
+
+    <div class="inspection">
+      <section class="console block">
+        <div class="line">
+          <h3>Gain by training seed</h3>
+          <select id="filter" aria-label="Show seeds">
+            <option value="all">All seeds</option>
+            <option value="wins">Wins at budget</option>
+            <option value="losses">Losses at budget</option>
+            <option value="ties">Ties at budget</option>
+            <option value="flips">Budget reversals</option>
+          </select>
+        </div>
+        <p class="caption">Pick a cell or use arrow keys to inspect it. A reversal means the same seed both wins and loses across budgets.</p>
+        <div id="legend"><span>− Comparator leads</span><span>+ Targeted leads</span></div>
+        <div class="matrixRow" id="axis"></div>
+        <div id="matrix"></div>
+        <p id="reversals" class="caption"></p>
+        <div id="extremes" class="line">
+          <button class="btn" id="low"></button>
+          <span id="median"></span>
+          <button class="btn" id="high"></button>
+        </div>
+      </section>
+      <section class="console block" id="detail">
+        <div class="line">
+          <h3>Inside one seed</h3>
+          <select id="seed" aria-label="Inspect training seed"></select>
+        </div>
+        <p id="selection" class="caption"></p>
+        <div id="individual"></div>
+        <div id="cells"></div>
+        <p class="caption" id="note"></p>
+        <a class="btn open" id="launch">Run these models in Live lab →</a>
+        <p class="caption">Explore fresh pairs with this seed and budget. The stream has its own scores.</p>
+      </section>
+    </div>
+
+    <div class="line heading">
+      <h2>All methods</h2>
+      <button class="btn" id="export">Download all scores CSV</button>
+    </div>
+    <section class="console block">
+      <h3 id="methodHeading"></h3>
+      <p class="caption">Bars average all training seeds. The last column shows Targeted minus each method. Choose a row to set the comparator above.</p>
+      <div id="ranks"></div>
+      <p class="caption">The CSV includes the raw counts for every task, training seed, method and budget. It is independent of the filters.</p>
+    </section>
+    <footer>V3 · Sealed campaign · SHA-256 of receipt<br><code id="hash"></code></footer>
+  </div>
+</main>
+</body>
+</html>

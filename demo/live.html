@@ -20,9 +20,9 @@
       <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
       <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
     </svg>
-    <strong>Counterpoint</strong><span class="byline">Live lab</span>
+    <strong>Counterpoint</strong><span class="byline" id="edition">Live lab · V2</span>
   </div>
-  <nav><a href="index.html">Replay</a><a href="results.html">V1 results</a><a href="challenge.html">V2 results</a></nav>
+  <nav><a href="index.html">Replay</a><a href="results.html">V1 results</a><a href="challenge.html">V2 results</a><a href="frontier.html">V3 results</a></nav>
 </header>
 <main class="wrap">
   <noscript>Enable JavaScript to run this local controller.</noscript>
@@ -31,7 +31,7 @@
     <div class="intro">
       <div>
         <h1>Live memory lab</h1>
-        <p>Two histories, one final query. Watch how each controller handles a pending edit.</p>
+        <p><strong id="version">V2</strong> · Two histories, one final query. <a href="live.html?v=3#v3=10001,16,predictive" id="swapEdition">Switch to V3</a></p>
       </div>
       <div class="badge" id="badge"><i></i><span id="status">Ready</span></div>
     </div>
@@ -119,6 +119,12 @@
       <button class="button" id="append">Test this suffix</button>
     </div>
     <p id="feedback" role="status"></p>
+    <details id="compare">
+      <summary><span>Which histories can only one model solve?</span></summary>
+      <p class="hint" id="language"></p>
+      <div id="examples"></div>
+      <p class="hint">This exact search compares each answer from empty memory. It tests all reachable combinations of correct states until it finds both kinds of win or exhausts the possibilities. Replay puts the shortest example in A and a reset control in B. Stream scores stay unchanged.</p>
+    </details>
     <details id="editor">
       <summary><span>Build a pair</span></summary>
       <p class="hint">Enter equal-length sequences using names or IDs, with the same query at the end. Limit 256 ticks. Each history starts empty.</p>
@@ -143,7 +149,7 @@
         <tbody id="ticks"></tbody>
       </table></div>
     </details>
-    <footer>Exploratory stream · Fresh browser-generated examples. The tables are frozen. This page cannot update training or alter the registered results. <a href="challenge.html">See the controlled comparison →</a></footer>
+    <footer>Exploratory stream · Fresh browser-generated examples. The tables are frozen. This page cannot update training or alter the registered results. <a id="report" href="challenge.html">See the controlled comparison →</a></footer>
   </div>
 </main>
 </body>

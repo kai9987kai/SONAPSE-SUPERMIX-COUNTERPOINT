@@ -90,6 +90,11 @@ i.blue { background: #9686db; }
 #diagnostic { padding: 14px; border-radius: 12px; margin-top: 12px; background: #e3f2ec; }
 #explanation { font-size: .91rem; }
 #append { margin-top: 12px; }
+#examples { display:grid; gap:10px; margin:12px 0; }
+#examples button { text-align:left; height:auto; line-height:1.6; }
+#examples code { display:block; font-weight:400; overflow-wrap:anywhere; }
+#examples .hint { margin:0; }
+#compare { padding-bottom:10px; }
 #feedback, #invalid { min-height: 22px; margin-block: 6px; color: var(--teal); }
 details { border-bottom: none; padding-bottom: 0; }
 details[open] { padding-bottom: 18px; }

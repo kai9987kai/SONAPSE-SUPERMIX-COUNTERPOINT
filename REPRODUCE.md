@@ -1,5 +1,42 @@
 # Reproduction and resumption
 
+## V3 · Consistency across 100 training seeds
+
+Unpack the archive into a new directory and enter **SONAPSE-SUPERMIX-COUNTERPOINT**. Keep the LF line endings and the included V2 archives. V3 verifies that its paired histories do not overlap those older cases. Open the [V3 results](demo/frontier.html) or [live models](demo/live.html#v3=10001,16,predictive) from disk. The pages need only the adjacent demo assets. For localhost use the server command in the V2 section and visit [Replay consistency](http://127.0.0.1:8794/frontier.html).
+
+The experiment and audit use CPython 3.12.10 and NumPy 2.4.3 locally. Full regression tests also use the V1 CPU environment described below. The browser test requires Playwright and Chromium. These checks read the supplied artifacts.
+
+~~~sh
+python tools/audit_frontier.py --run runs/v3
+python -m frontier verify --run runs/v3
+python -m frontier verify --run runs/v3-dev
+python -m unittest discover -s tests
+python tools/check_frontier.py
+~~~
+
+The audit checks 515 files and 4,400 programs, then replays 400 seed/method combinations at budget 16. It uses saved interval endpoints. The full verifier reconstructs model bytes using only recorded replies, checks all raw cases, and recomputes all six contrasts and their bootstrap intervals. The recorded campaign took 101.74 seconds. Reproduction speed varies. Use [native replay instructions](docs/v3-native.md) for C99.
+
+To repeat the same development or locked calculation locally, supply fresh output folders. The official registration is already frozen. Never change the registration for a reproduction. Repeating the same command after interruption resumes from the completed seed checkpoints. Repeating on a sealed run only verifies its hashes. Only a fresh study and untouched cases could contribute new evidence.
+
+~~~sh
+python -m frontier develop --out build/v3-development
+python -m frontier run --out build/v3-reproduction
+python -m frontier verify --run build/v3-reproduction
+python -m tools.publish_local_v3 --run runs/v3 --demo build/v3-assets
+~~~
+
+### Export a pair, its questions and the actual programs
+
+~~~sh
+python -m tools.frontier_export --seed 10082 --budget 16 --peer weighted --cell cascade --pair 1 --out build/v3-example
+~~~
+
+Select a seed from 10001–10100, a registered budget, any comparison method and a one-based pair number within the chosen cell. Use an empty output folder. Load `pair.json` via **Open pair JSON** in the V3 live lab. Inspect the two CPT1 files with the supplied C99 interpreter. The `questions.csv` file lists every charged terminal query on each arm, including the repeated common screen. The [two example folders](examples/v3/) are ready to use.
+
+### Archive layout
+
+The registered configuration in `runs/v3/start.json` gives the order of budgets and arms. Each seed's `models.bin` is the concatenation of 476-byte programs in budget-major, then arm-major order. The corresponding `labels.json.gz` and `costs.json` are bound by the training checkpoint. The later `cases.gz` file holds a C-order signed byte array shaped (4, 11, 12288, 2, 2) in a locked run. The last axes index the two histories and their terminal output and zero-based first error. A first error of −1 means the whole history passed. The final campaign receipt covers all training and test files. The lab validates V3 replay version, receipt and program bytes on import.
+
 ## V2 · Pending edits
 
 Unpack the archive and enter **SONAPSE-SUPERMIX-COUNTERPOINT**. Keep LF line endings. The browser pages are ready to use without installing dependencies. Open [the live lab](demo/live.html) or [the results explorer](demo/challenge.html) directly in a browser. To serve just these pages locally, use `python -m http.server 8794 --bind 127.0.0.1 --directory demo` and visit [the lab](http://127.0.0.1:8794/live.html).

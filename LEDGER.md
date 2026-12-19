@@ -28,6 +28,19 @@ The v1 experiment is complete. Start with the two read-only commands in [REPRODU
 * Post-run. Checked ARM64 and x64 C99 restart, malformed cases and state/output identity across 9,876,480 ticks per build. The independent standard-library audit verified the 365 files and rescored all 320 programs. The numerical verifier replayed all ten seeds and the registered uncertainty calculation. Repeating the original command detected the seal and skipped acquisition.
 * Added read-only diagnostics, the results explorer and the continuous lab. The all-history comparison is a separate post-run diagnostic. JavaScript and Python agreed on 280 shortest-example searches. Verified all 55 unit tests and offline browser checks for both editions. Rebuilt the two data bundles, CSV and diagnostic report in disposable output with matching hashes.
 
-## Resume here
+## V2 archive
 
 Both registered studies are closed. Start with [REPRODUCE.md](REPRODUCE.md) for verification and [VERDICT-v2.md](VERDICT-v2.md) for interpretation. The lab uses generated pairs or individual imported histories and leaves both campaigns untouched. Any future empirical comparison with altered training, scoring or layouts needs its own registration and unseen data.
+
+## V3 · 2026-12-19 UTC
+
+* Starting from 5529e1f. All 55 previous tests passed. Reproduced the 162-file V1 and 365-file V2 seals. The follow-up requested more consistent targeted replay, many more seeds and fresh cases while preserving existing functionality.
+* Development used only familiar layouts and seeds 3001 through 3024. Compared alternative query acquisition policies, kept weighted early-rule elimination, included the old paired menu as an ablation and added weighted disagreement as a competing policy. No fresh locked cases were scored before the freeze. A pilot was retained in ignored build output when the bootstrap wording was clarified. The final development campaign verified 127 files. All 73 pre-freeze tests passed.
+* 16:45:54. Committed d014bae with [the protocol](PROTOCOL-v3.md), [settings](configs/frontier-v3.json), [source digests](configs/freeze-v3.json) and [development receipt](runs/v3-dev/receipt.json). The prior source and raw archives were retained.
+* 16:46:00.406469. Began the single 100-seed run on the local CPU. Trained 4,400 tables across 11 methods and four nested budgets. Kept every seed. Selection bound all checkpoints at 16:46:43.218691. Weighted won validation. Acquisition at 16:46:43.290809 preceded generation of 12,288 unseen pairs.
+* 16:47:40.361986. Sealed 515 files in 101.74 seconds. SHA-256 of [the V3 receipt](runs/v3/receipt.json) is `01f0c3115247f835fc3030797e759aca879f99499172d1f116f60e16b009a391`. The two consistency checks passed. The broader promotion requirement failed. No changes to the scored code after freezing.
+* Post-run. Full recorded-reply verification reproduced the 515 files in 92.03 s. A second original invocation skipped acquisition. Independent audit checked every program and replayed all four focal arms at budget 16. C99 replay agreed across 318,111,744 ticks per build. Verified 76 tests, four browser integrations, CSV counts, linked model choices, both reversal examples and importing the real failure at tick 13 in cascade pair 10241.
+
+## Resume here
+
+Start with [VERDICT-v3.md](VERDICT-v3.md) and the read-only checks in [REPRODUCE.md](REPRODUCE.md). All three experiments are closed. Future tuning requires a new study with fresh evaluation data. The local lab loads the older model library by default and switches to the V3 library through its edition link or a V3 results link.
