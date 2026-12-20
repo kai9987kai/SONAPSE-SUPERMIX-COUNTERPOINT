@@ -175,6 +175,13 @@ def check_followup():
     jobs = report("jobs")
     test = report("intervals")
     effects = report("effects","pooled_report","tool")
+    stability = report("stability","pooled_stability")
+    pin(ROOT/"docs/pooled-stability-plan.md",stability["plan"])
+    pin(ROOT/"tools/pooled_statistics.py",stability["analysis"])
+    require(stability["draws"]==20000 and len(stability["groups"])==12 and
+            len(stability["conditions"])==64 and
+            all(sum(r["histogram"])==20000 and r["histogram"][-1]==r["all_five"]
+                for r in stability["groups"]),"sensitivity analysis coverage")
     require(buyers["answers"]==3670016 and buyers["deployments"]==1835008 and
             buyers["exact_protection_checks"]==1048576 and
             buyers["ticks"]==read(run/"training.json")["ticks"],"buyer checks")

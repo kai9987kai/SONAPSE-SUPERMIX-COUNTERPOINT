@@ -98,6 +98,38 @@ class Diagnostics(unittest.TestCase):
         observed,_,_ = independent.draws(cfg,self.ids,self.observations)
         np.testing.assert_array_equal(original,observed)
 
+    def test_reclassify_devices_after_sampling_families(self):
+        from tools.pooled_stability import evaluate,tests,replicate,report
+        # Include two unequal programs and a structural tie. Repeat each
+        # sampled device explicitly to check the grouped family counts.
+        rng = np.random.default_rng(71235)
+        bank = rng.integers(0,51,size=(6,4,24))
+        a = np.array([0,5,7])
+        b = np.array([9,20,7])
+        count = rng.multinomial(43,[.1,.3,.6],size=6)
+        original = np.array([1,-1,0])
+        stats = evaluate(bank,count,a,b,original)
+        for j,(draw,repeats) in enumerate(zip(bank,count,strict=True)):
+            diff = np.repeat(draw[:,a]-draw[:,b],repeats,axis=1)
+            rank = np.sign(diff.sum(0))
+            self.assertEqual(stats[j].tolist(),[(rank>0).sum(),(rank<0).sum(),diff.sum(),
+                              min(diff.sum(1)),(rank!=np.repeat(original,repeats)).sum()])
+        w = np.array([0,0,85,80,80,1000])
+        l = np.array([0,1000,15,20,21,0])
+        rules = tests(w,l,np.array([1,1,1,1,0,1]),1000)
+        self.assertEqual(rules["share"].tolist(),[False,False,True,True,False,True])
+        self.assertEqual(rules["win_lower"].tolist(),[False,False,True,True,True,True])
+        self.assertFalse(rules["loss_upper"][1])
+        self.assertFalse(rules["family"][4])
+        sampled = replicate(self.cfg,self.ids,self.observations,chunk=83)
+        data = report(self.cfg,sampled,audit.read(DEV/"results.json"))
+        self.assertEqual(len(data["conditions"]),64)
+        self.assertEqual(len(data["groups"]),12)
+        for g in data["groups"]:
+            self.assertEqual(sum(g["histogram"]),self.cfg["draws"])
+            self.assertEqual(g["all_five"],g["histogram"][-1])
+            self.assertLessEqual(g["all_five"],g["all_families_positive"])
+
     def test_first_example_preserves_each_joint_count(self):
         from tools.pooled_examples import partitions,examples
         from base64 import b64decode

@@ -27,6 +27,7 @@ COMPACT = ("READ-EVIDENCE.md","VERDICT-v11.md","PROTOCOL-v11.md","configs/freeze
            "docs/v11-diagnostic-plan.md","docs/v11-transfer-plan.md","docs/v11-planning.md","docs/v11-audit.md",
            "tools/__init__.py","tools/sentinel_summary.py","runs/v11/receipt.json",
            "tools/pooled_summary.py","PROTOCOL-pooled.md","docs/pooled-diagnostics.md",
+           "docs/pooled-stability-plan.md",
            "configs/pooled.json","configs/pooled-policy.json","configs/freeze-pooled.json",
            *(f"runs/pooled/{name}" for name in ("receipt.json","start.json","ids.bin","jobs.json",
               "tables.bin","training.json","acquisition.json","setup.json","scores.json.gz",

@@ -94,6 +94,7 @@ python -B -u -m tools.audit_pooled intervals --run runs/pooled --out build/check
 python -B -u -m tools.audit_pooled native --run runs/pooled --native runs/v2-arm64 --out build/check-paired/arm64.json
 python -B -u -m tools.audit_pooled native --run runs/pooled --native runs/v2-x64 --out build/check-paired/x64.json
 python -B -u -m tools.pooled_opportunity --run runs/pooled --out build/check-paired/bounds.json
+python -B -u -m tools.pooled_stability --run runs/pooled --out build/check-paired/stability.json
 python -B -u -m tools.pooled_field --run runs/pooled --out build/check-paired/field.json --workers 2
 python -B -u -m tools.pooled_report --run runs/pooled --out build/check-paired --demo build/check-paired/demo
 python -B -u -m tools.pooled_report --run runs/pooled --out docs/pooled --demo demo --verify
@@ -103,7 +104,7 @@ python -B -u -m tools.pooled_examples --run runs/pooled --out demo/paired-exampl
 node tools/paired_traces_check.cjs runs/pooled build/check-paired/demo build/check-paired/traces.json
 ~~~
 
-The [paired diagnostics](docs/pooled-diagnostics.md) use one joint resample for both inspection settings. The buyer checker recalculates charges and decisions from packed purchase records. The interval checker uses sorted byte vectors and an independent binomial inversion. Both native builds must reproduce the aggregate scores, individual action decisions and error offsets, with identical trace digests. The paired playback check reads every deployment and paid question. It verifies all 4,608 outcome tables against individual archived outcomes and reruns all 24 controllers on every example with and without checks. The field reader follows every recorded answer and every supported hypothetical branch. The [compact reader](READ-EVIDENCE.md) only checks archived counts and decisions. For offline use, see the [Pooled plan](READ-PLANS.md).
+The [paired diagnostics](docs/pooled-diagnostics.md) use the same joint draws for both inspection settings. The [additional sensitivity analysis](docs/pooled-stability-plan.md) recalculates wins, ties and losses in each of those draws before checking the five device and family criteria. The sensitivity, placement and binomial checks use the pinned SciPy version. The buyer checker recalculates charges and decisions from packed purchase records. The interval checker uses sorted byte vectors and an independent binomial inversion. Both native builds must reproduce the aggregate scores, individual action decisions and error offsets, with identical trace digests. The paired playback check reads every deployment and paid question. It verifies all 4,608 outcome tables against individual archived outcomes and reruns all 24 controllers on every example with and without checks. The field reader follows every recorded answer and every supported hypothetical branch. The [compact reader](READ-EVIDENCE.md) only checks archived counts and decisions. For offline use, see the [Pooled plan](READ-PLANS.md).
 
 ### Evidence integrity
 

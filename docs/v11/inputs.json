@@ -1,0 +1,117 @@
+{
+  "files": {
+    "validation": {
+      "pairs": 4096,
+      "ticks": 491520,
+      "ordered_checks": 0
+    },
+    "prior-0": {
+      "pairs": 139264,
+      "ticks": 34566842,
+      "ordered_checks": 0
+    },
+    "prior-1": {
+      "pairs": 139264,
+      "ticks": 34569506,
+      "ordered_checks": 0
+    },
+    "prior-2": {
+      "pairs": 139264,
+      "ticks": 34563160,
+      "ordered_checks": 0
+    },
+    "prior-3": {
+      "pairs": 139264,
+      "ticks": 34564866,
+      "ordered_checks": 0
+    },
+    "dispatch-0": {
+      "pairs": 32768,
+      "ticks": 17696662,
+      "ordered_checks": 32768
+    },
+    "dispatch-1": {
+      "pairs": 32768,
+      "ticks": 17696918,
+      "ordered_checks": 32768
+    },
+    "interlock-0": {
+      "pairs": 32768,
+      "ticks": 17717598,
+      "ordered_checks": 32768
+    },
+    "interlock-1": {
+      "pairs": 32768,
+      "ticks": 17716630,
+      "ordered_checks": 32768
+    },
+    "amend-0": {
+      "pairs": 32768,
+      "ticks": 17716452,
+      "ordered_checks": 32768
+    },
+    "amend-1": {
+      "pairs": 32768,
+      "ticks": 17717150,
+      "ordered_checks": 32768
+    },
+    "unfilled-0": {
+      "pairs": 32768,
+      "ticks": 17696268,
+      "ordered_checks": 32768
+    },
+    "unfilled-1": {
+      "pairs": 32768,
+      "ticks": 17699308,
+      "ordered_checks": 32768
+    },
+    "ticket-0": {
+      "pairs": 32768,
+      "ticks": 9514824,
+      "ordered_checks": 32768
+    },
+    "ticket-1": {
+      "pairs": 32768,
+      "ticks": 9514562,
+      "ordered_checks": 32768
+    },
+    "release-0": {
+      "pairs": 32768,
+      "ticks": 9535682,
+      "ordered_checks": 32768
+    },
+    "release-1": {
+      "pairs": 32768,
+      "ticks": 9536392,
+      "ordered_checks": 32768
+    },
+    "rewrite-0": {
+      "pairs": 32768,
+      "ticks": 9534944,
+      "ordered_checks": 32768
+    },
+    "rewrite-1": {
+      "pairs": 32768,
+      "ticks": 9534194,
+      "ordered_checks": 32768
+    },
+    "absent-0": {
+      "pairs": 32768,
+      "ticks": 9515430,
+      "ordered_checks": 32768
+    },
+    "absent-1": {
+      "pairs": 32768,
+      "ticks": 9515128,
+      "ordered_checks": 32768
+    }
+  },
+  "history": {
+    "distinct": 3678208,
+    "older": 2017024,
+    "sha256": "75ca6271dee0920b53fa8fbb6c79522b714a6b77629c58a73374a38f50e12d97"
+  },
+  "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+  "checker": "6b81142bbd58b77799f668fd9f46f84ff485efe5a31fa4d6dc5f608295466f1c",
+  "audited_scenarios": 524288
+}
