@@ -25,3 +25,35 @@ The [native checker](../tools/native_sentinel.py) reads precisely the same CPT1 
 Each training seed reuses a program from a small catalogue. Each program faces the same paired histories. Bootstrap samples draw seeds and complete job pairs separately and retain every multiplicity. The full-sample gate uses the registered 2,000 draws. The [additional analysis](v11-diagnostic-plan.md) uses 20,000 draws with disjoint seed and job halves and a separate simultaneous lower-bound sensitivity check. An upper bound over [possible assignments](v11-planning.md#independent-check-of-the-opportunity-bound) has different assumptions from either bootstrap.
 
 All files here describe a local synthetic experiment. Hashes link the released files and check for changes. They cannot establish a third-party replication or validity on another domain.
+
+## Main study coverage
+
+| Check | What the independent implementation matched |
+|---|---|
+| [Physical acquisitions](v11/audit.json) | All 44,564,480 device questions, 11,141,120 deployed controllers, 2,040 paired comparisons and 6,120 intervals. There were zero unknown decision contexts. |
+| [Input grammar](v11/inputs.json) | 3,678,208 distinct histories and constituent jobs across the new inputs including validation, with 2,017,024 earlier entries for comparison. The two practice corpora begin with RESET and all evaluation histories and constituent jobs begin differently. |
+| [Component counts](v11/parts.json) | 25,165,824 individual member outcomes, including terminal actions and first faults, over 24 programs and 524,288 inspected pairs. |
+| [Browser data](v11/browser.json) | Every deployed ID, all early purchase logs, 96 replication comparisons, 1,020 mixtures, 140 case links, 26 imports and 512 practice pairs. |
+| [ARM64](../runs/v11-arm64.json) and [x64](../runs/v11-x64.json) | The same 21 traces including validation. Each build checked 17,221,675,968 state and action steps, of which 17,197,689,792 were evaluation including boundary resets. Each resumed 48 times in a fresh process. |
+| [Archived Live compatibility](v11/legacy.json) | V2 through V10 retained the same playback over 55,144 archived and 1,416 practice pairs, with 8,901,048 pair ticks. |
+
+A history is a sequence of input events. An inspected two-job history contains a preceding job, two short checks and its final job. Distinct history and component counts therefore exceed the number of full histories. Public register checks are designed to recur.
+
+## Matched follow-up
+
+Use the [follow-up receipt](../runs/pooled/receipt.json) separately. The [training ledger](../runs/pooled/training.json) assigns IDs by device, panel, replay budget and buyer. To inspect a purchase, find the 256-device block containing that seed in [answers](../runs/pooled/answers). Within the block the schedule and buyer vary inside each device. One 26-byte record preserves all four purchases and both deployments. The [protocol](../PROTOCOL-pooled.md) defines the record fields. The [job ledger](../runs/pooled/jobs.json) identifies each matched pair by original family, checked family and common zero-based offset. Each archived case file has two unsigned 16-bit values per member for each of the 24 controllers, ordered by controller, position and member.
+
+The [independent follow-up reader](../tools/audit_pooled.py) checks setup and freeze digests before processing a device. The [statistics code](../tools/pooled_statistics.py) reconstructs complete pairs from first errors, resamples the original and inspected outcomes together and recomputes the exact binomial bounds by tail inversion. The [stability sensitivity](pooled-stability-plan.md) asks which controllers would still rank higher if the paired jobs and devices were sampled again. Its counts do not replace any registered interval. The [placement calculation](../tools/pooled_opportunity.py) uses study scores only to diagnose limits on possible buyers. It supplies no plan to a device.
+
+### Matched study coverage
+
+| Check | What the independent implementation matched |
+|---|---|
+| [Buyers](pooled/buyers.json) | 3,670,016 paid questions, 1,835,008 deployments and 1,048,576 exact-result protections. All observed public menus were listed. |
+| [Inputs](pooled/jobs.json) | 262,144 original pairs and their 262,144 inspected versions, including the shared jobs, crossing order and 1,441,792 distinct new histories and constituents checked against 6,274,816 earlier entries. |
+| [Statistics](pooled/intervals.json) | 256 contrasts, with all 20,000 shared draws, exact win and loss limits and gate decisions. The 178 distinct device profiles preserve the multiplicity of each assignment. |
+| [ARM64](pooled/arm64.json) and [x64](pooled/x64.json) | The same traces on both input encodings for all 24 programs. Each binary checked 9,966,166,272 state steps and 96 fresh-process resumes. |
+| [Browser](pooled/traces.json) and [Live](pooled/live.json) | All assignments, questions and 4,608 outcome matrices, with 91,104 replays of 949 examples, 160 Live transfers and 560 practice pairs. |
+| [Inspection rates](pooled/rates.json) | 529,530,880 device comparisons at whole percentages, including 1,515 downloadable summaries and 8,080 condition rows. See [the interval certificates](pooled/rate-bound.json) for separate limits on the population projection. |
+
+For one device, use the [case reader](../tools/pooled_case.py) to read the requested prefix and rerun both versions, including every action after the first miss. The [commands](../REPRODUCE.md#extract-a-matched-case) compare the two shipped exports against the archive, then use the browser engine to verify all 1,584 member ticks against the CSV files. The case reader checks its own inputs. The registered verification checks the entire study.
