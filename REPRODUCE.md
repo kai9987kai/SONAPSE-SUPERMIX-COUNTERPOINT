@@ -1,5 +1,65 @@
 # Reproduction and resumption
 
+## V11 · Guarded at one and two replays
+
+Use the project root, CPython 3.12.10 and LF endings. Keep every earlier sealed run. NumPy 2.4.3 is needed for campaign replay and the offline audits. The public policy refit also uses SciPy 1.17.1. See [environment pins](requirements-v11.txt), the [registration](configs/freeze-v11.json), [test design](PROTOCOL-v11.md) and [additional checks](docs/v11-diagnostic-plan.md). For a compact summary with the standard library alone, run the following.
+
+~~~sh
+python -B -S -m tools.sentinel_summary
+python -B -S -m tools.sentinel_summary --peer local
+python -B -S -m tools.sentinel_summary --all --json
+~~~
+
+The summary checks selected file digests, paired means, seed counts and family differences. It reads the archived intervals. Use `--sha256` with the expected digest of `runs/v11/receipt.json` to pin the run. Full verification reconstructs the question plans from the public setup, consumes the recorded answers in order, regenerates all validation and held-out cases and repeats the paired analysis.
+
+~~~sh
+python -B -u -m tools.train_sentinel --verify
+python -B -u -m sentinel verify --run runs/v11-dev
+python -B -u -m sentinel verify --run runs/v11
+python -B -m unittest discover -s tests
+~~~
+
+An interrupted acquisition resumes with `python -B -u -m sentinel run --out runs/v11`. A sealed run is checked and left intact by that command. To repeat the experiment separately, use `python -B -u -m sentinel develop --out build/second-dev` or `python -B -u -m sentinel run --out build/second-run`. Timing, chronology and receipt hashes can change across copies. The public parameters, selected questions, saved device outputs and scores should agree. Repeating the registered draws cannot generate a new holdout. Leave the original policy, development receipt and freeze intact.
+
+### Independent checks
+
+Use a fresh output directory outside the run. Each audit checks the archive manifest. The independent reconstruction checks the legal public trees, all purchases and product identities. The continuity check calls the V9 and V10 implementations themselves. The input check parses the task grammar and checks for overlap with earlier studies and rehearsals. Component replay checks the first failure and terminal action for each member. No extra labels from the installed devices enter any planner.
+
+~~~sh
+python -B -u -m tools.audit_sentinel --run runs/v11 --out build/check-v11/audit.json --workers 2
+python -B -u -m tools.sentinel_continuity --run runs/v11 --out build/check-v11/continuity.json --workers 2
+python -B -u -m tools.sentinel_inputs --run runs/v11 --out build/check-v11/inputs.json
+python -B -u -m tools.sentinel_parts --run runs/v11 --out build/check-v11
+python -B -u -m tools.sentinel_mounts --out build/check-v11/placements.bin.gz --workers 2
+python -B -u -m tools.sentinel_limit --run runs/v11 --placements build/check-v11/placements.bin.gz --out build/check-v11/ceiling.json
+python -B -u -m tools.sentinel_robustness --run runs/v11 --out build/check-v11
+python -B -u -m tools.report_sentinel --run runs/v11 --out build/check-v11
+python -B -u -m tools.check_sentinel_plans --out build/check-v11/prepared.json
+~~~
+
+The placement generator can run before the case scores exist. It uses all four public hypotheses. The ceiling calculation uses sealed scores and compares each installed branch with the stored program IDs. Only the former is independent of those scores. For a development check, replace the run path with `runs/v11-dev` and give `--dev` to the placement generator. The prepared-plan timing check always uses the development devices. Compare its table hashes and counts. Host timings vary.
+
+The C99 path requires the local [18-state builds](docs/v2-native.md). The full project includes the pinned Windows ARM64 and x64 builds with their manifests. Run them on a compatible host. The checker verifies source, fixture, program and decoder hashes before starting a native process.
+
+~~~sh
+python -B -u -m tools.native_sentinel --run runs/v11 --native runs/v2-arm64 --out build/check-v11/arm64.json --workers 1
+python -B -u -m tools.native_sentinel --run runs/v11 --native runs/v2-x64 --out build/check-v11/x64.json --workers 1
+~~~
+
+### Viewer, exports and offline field use
+
+Open [the comparison](demo/sentinel.html) from the included demo or serve the demo with `python -B -m http.server 8794 --bind 127.0.0.1 --directory demo`. The following commands rebuild the three generated data files locally and compare them with the archive using Node. To view the rebuilt copy, place the other files from `demo` in that directory. Node uses the checked-in reader code when checking a data-only directory.
+
+~~~sh
+python -B -u -m tools.publish_local_v11 --run runs/v11 --demo build/check-v11/site --limits build/check-v11/ceiling.json --replication build/check-v11/replication.json
+node tools/sentinel_browser_check.cjs runs/v11 build/check-v11/site
+python -B -m tools.sentinel_case --seed 401001 --suite long --panel pulse --peer guarded --budget 1 --number 557057 --out build/check-v11/first-dispatch
+~~~
+
+To regenerate the first examples on a fresh path, run `python -B -m tools.sentinel_examples --out build/check-v11/examples`. Check the supplied exports with `python -B -m tools.sentinel_examples --out examples/v11/replays --verify`.
+
+The first inspected pair follows 557,056 pairs on the existing families. To check an export round trip, append its output directory to the Node command. See [interactive playback](docs/v11-viewer.md), [device plans](READ-PLANS.md) and [planning assumptions](docs/v11-planning.md) for the difference between canonical scoring and a field installation.
+
 ## V10 · Two-job and V9 consistency tests against Local
 
 Run the commands from the project root with CPython 3.12.10, NumPy 2.4.3 and LF endings. Keep the prior receipts and runs. [Registration](configs/freeze-v10.json) binds the [protocol](PROTOCOL-v10.md), configuration, previous receipts, acquisition and scoring code, task specification and development receipt. A sealed directory is read-only to these commands. Verification reconstructs the four-answer plans from the public setup, replays all paid answers, checks every CPT1 table, regenerates the splits and recomputes statistics. The [independent audit](docs/v10-audit.md) is a separate implementation.

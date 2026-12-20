@@ -1,12 +1,17 @@
 "use strict";
 
-const editions = {3: "frontier", 4: "focus", 5: "pinpoint", 6: "horizon", 7: "prism", 8: "apex", 9: "delta", 10: "balance"};
+const editions = {3: "frontier", 4: "focus", 5: "pinpoint", 6: "horizon", 7: "prism", 8: "apex", 9: "delta", 10: "balance", 11: "sentinel"};
 function startLab(data, preset) {
   const E = LiveEngine;
   const $ = id => document.getElementById(id);
-  const name = arm => arm[0].toUpperCase() + arm.slice(1).replaceAll("_", " ");
+  const isV11 = data.version === 11;
+  const limit = isV11 ? 279 : 256;
+  const scenarios = isV11 ? {...E.scenarios, inspections:"Checked writes · practice"} : E.scenarios;
+  const name = arm => isV11 && arm==="targeted" ? (data.workload==="standard" ? "Standard" : "Targeted") :
+    isV11 && arm==="inspected" && data.workload==="standard" ? "Targeted" :
+    arm[0].toUpperCase() + arm.slice(1).replaceAll("_", " ");
   const title = kind => ({custom: "Custom test", imported: "Imported test", linked: "Linked case",
-                         example: "Shortest example"})[kind] || E.scenarios[kind];
+                         example: "Shortest example"})[kind] || scenarios[kind];
   const make = (parent, tag, text = "", cls = "") => {
     const node = document.createElement(tag);
     if (text !== "") node.textContent = text;
@@ -19,9 +24,17 @@ function startLab(data, preset) {
   const codes = data.events, actions = data.actions;
   const available = Object.keys(data.models[data.seeds[0]][data.primary])
     .filter(m => !["targeted", "reference"].includes(m));
-  options("seed", data.seeds.map(k => [k, k]));
+  if (isV11) {
+    const seed = document.createElement("input");
+    Object.assign(seed, {name:"seed", id:"seed", type:"number", min:data.seeds[0],
+                         max:data.seeds.at(-1), required:true, step:1});
+    $("seed").replaceWith(seed);
+    $("tickLimit").textContent = limit;
+    $("firstArm").textContent = $("logTarget").textContent = name("targeted");
+  } else options("seed", data.seeds.map(k => [k, k]));
   options("budget", data.budgets.map(k => [k, k]));
-  options("scenario", Object.entries(E.scenarios));
+  options("scenario", Object.entries(scenarios));
+  if (isV11 && data.workload === "inspected") $("scenario").value = "inspections";
   options("peer", available.map(m => [m, name(m)]));
   $("peer").value = "predictive";
   $("budget").value = data.primary;
@@ -48,14 +61,14 @@ function startLab(data, preset) {
 
   let config, live, view, timer = null, completed = 0;
   const history = [], failures = [];
-  const settings = () => ({seed: $("seed").value, budget: $("budget").value,
+  const settings = () => ({seed: isV11 ? String($("seed").valueAsNumber) : $("seed").value, budget: $("budget").value,
     scenario: $("scenario").value, stream: Number($("stream").value), peer: $("peer").value});
 
   function create(pair, cfg) {
     const source = data.models[cfg.seed][cfg.budget];
     const tables = {reference: data.reference, targeted: source.targeted, [cfg.peer]: source[cfg.peer]};
     const programs = Object.fromEntries(Object.entries(tables).map(([key, bytes]) => [key, E.machine(bytes)]));
-    return {cfg, tables, run: E.runner(pair, programs), tick: -1, counted: false};
+    return {cfg, tables, run: E.runner(pair, programs, data.version), tick: -1, counted: false};
   }
   function next() {
     live = view = create(E.generate(config.stream, completed + 1, config.scenario), config);
@@ -120,7 +133,7 @@ function startLab(data, preset) {
     const n = history.length;
     $("sample").textContent = completed.toLocaleString() + " complete · Last " + n + " scored";
     $("csv").disabled = n === 0;
-    $("active").textContent = "Active stream · " + E.scenarios[config.scenario] + " · Stream " +
+    $("active").textContent = "Active stream · " + scenarios[config.scenario] + " · Stream " +
       config.stream + " · Model seed " + config.seed + " · Budget " + config.budget +
       ". Apply starts fresh. Restart repeats the active stream.";
     arms(config).forEach((method, i) => {
@@ -214,11 +227,18 @@ function startLab(data, preset) {
       const panels = data.version >= 6 ? globalThis["CP_MODELS_V" + data.version].panels : globalThis.CP_MODELS_V5;
       const keys = Object.keys(panels);
       const panel = keys[(keys.indexOf(data.panel)+1)%keys.length];
-      const peer = panels[panel].arms.includes(cfg.peer) ? cfg.peer : panels[panel].arms[1];
+      const peer = isV11 || panels[panel].arms.includes(cfg.peer) ? cfg.peer : panels[panel].arms[1];
       $("version").textContent = "V" + data.version + " · " + name(data.panel);
       $("swapEdition").textContent = "Switch to " + name(panel) +
         (peer !== cfg.peer ? " with " + name(peer) : "");
-      $("swapEdition").href = "live.html#v" + data.version + "=" + [cfg.seed,cfg.budget,peer,panel].join(",");
+      const query = isV11 ? "?"+new URLSearchParams({workload:data.workload,suite:data.suite}) : "";
+      $("swapEdition").href = "live.html"+query+"#v" + data.version + "=" + [cfg.seed,cfg.budget,peer,panel].join(",");
+      if (isV11) {
+        $("version").textContent += " · " + name(data.workload);
+        const params = new URLSearchParams({suite:data.suite, panel:data.panel, workload:data.workload,
+          seed:cfg.seed,budget:cfg.budget,peer:cfg.peer==="inspected" ? "targeted" : cfg.peer});
+        $("report").href = "sentinel.html?"+params;
+      }
     }
     const ribbon = $("ribbon");
     ribbon.replaceChildren();
@@ -341,6 +361,7 @@ function startLab(data, preset) {
   function csv(file, rows) {
     // All values are numbers, booleans or controlled vocabulary.
     if (data.version >= 5) rows.forEach((r,i) => r.push(i ? data.panel : "panel"));
+    if (isV11) rows.forEach((r,i) => r.push(i ? data.workload : "workload"));
     download(file + ".csv", rows.map(row => row.join(",")).join("\r\n") + "\r\n", "text/csv");
   }
 
@@ -359,13 +380,13 @@ function startLab(data, preset) {
       return;
     }
     const merged = arms(cfg).filter(k => frame[k][0].after === frame[k][1].after).map(name);
-    const over = tick + 1 + test.suffix.length > 256;
+    const over = tick + 1 + test.suffix.length > limit;
     $("explanation").textContent = at + "A shortest distinguishing suffix is " +
       test.suffix.map(x => codes[x]).join(" → ") + ". The reference expects " +
       test.outputs.map(x => actions[x]).join(" and ") + " respectively." +
       (merged.length ? " " + merged.join(" and ") + " merged the histories and must miss at least one answer." :
         " Both controllers still have distinct states.") +
-      (over ? " Extending this pair would exceed 256 ticks." : "");
+      (over ? " Extending this pair would exceed "+limit+" ticks." : "");
     if (over) return;
     $("append").hidden = false;
     $("append").onclick = () => {
@@ -380,6 +401,7 @@ function startLab(data, preset) {
       stream: cfg.stream, number: run.pair.number, words: run.pair.words, tick, tables};
     if (data.version >= 3) Object.assign(payload,{format:"counterpoint.live.v" + data.version,receipt:data.receipt});
     if (data.version >= 5) payload.panel = data.panel;
+    if (isV11) payload.workload = data.workload;
     download("pair-" + run.pair.number + ".json", JSON.stringify(payload), "application/json");
   };
   $("load").onclick = () => { pause(); draw(); $("file").click(); };
@@ -429,7 +451,7 @@ function startLab(data, preset) {
   $("custom").onclick = () => {
     try {
       const words = ["wordA", "wordB"].map(id => E.parse($(id).value, codes));
-      inspect({words: E.validate(words), number: 0, kind: "custom"}, view.cfg, 0);
+      inspect({words: E.validate(words, data.version), number: 0, kind: "custom"}, view.cfg, 0);
       $("invalid").textContent = "";
     } catch (e) { $("invalid").textContent = e.message; }
   };
@@ -498,7 +520,7 @@ function startLab(data, preset) {
     else $("compare").scrollIntoView({block:"center"});
   }
   window.addEventListener("hashchange", () => {
-    if (preset || /^#v(?:[3-9]|10)=/.test(location.hash)) location.reload();
+    if (preset || /^#v(?:[3-9]|10|11)=/.test(location.hash)) location.reload();
     else linked();
   });
   linked();
@@ -510,7 +532,7 @@ function labFailure(error) {
 }
 
 // Load only the requested edition's controller library.
-const editionHash = /^#v([3-9]|10)=/.exec(location.hash);
+const editionHash = /^#v([3-9]|10|11)=/.exec(location.hash);
 if (editionHash) {
   const version = Number(editionHash[1]);
   const script = document.createElement("script");
@@ -524,6 +546,11 @@ if (editionHash) {
       const panel = version >= 5 ? preset.pop() : null;
       const panels = version >= 6 ? library.panels : library;
       if (version >= 5 && (!panel || !Object.hasOwn(panels,panel))) throw Error("Invalid V" + version + " panel.");
+      if (version === 11) {
+        const data = globalThis.SentinelRegistry(library).activate(panel,preset,new URLSearchParams(location.search));
+        startLab(data,preset);
+        return;
+      }
       const data = panel ? panels[panel] : library;
       if (panel && data?.panel !== panel) throw Error("Mismatched V" + version + " panel.");
       if (data?.version !== version || !data.receipt) throw Error("Mismatched controller library.");

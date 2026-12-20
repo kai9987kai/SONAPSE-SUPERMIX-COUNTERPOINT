@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Counterpoint · Targeted vs Guarded</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="sentinel.css">
+  <script defer src="sentinel-library.js"></script>
+  <script defer src="sentinel-models.js"></script>
+  <script defer src="sentinel-data.js"></script>
+  <script defer src="sentinel.js"></script>
+</head>
+<body>
+<header class="wrap masthead">
+  <div class="brand">
+    <svg viewBox="0 0 44 32" width="40" height="32" aria-hidden="true">
+      <path d="M4 7H14C23 7 21 25 31 25H40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M4 25H14C23 25 21 7 31 7H40" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+      <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
+      <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
+    </svg>
+    <strong>Counterpoint</strong><span class="byline">V11 · Replay</span>
+  </div>
+  <nav class="edition" aria-label="Studies">
+    <a href="index.html">All studies</a><a href="balance.html">V10 · Local</a>
+    <a href="live.html" id="liveTop">Live lab ↗</a>
+  </nav>
+</header>
+<main class="wrap">
+  <noscript>Enable JavaScript to open this local comparison.</noscript>
+  <p id="loading" role="status">Opening the local study…</p>
+  <div id="study" hidden>
+    <section class="lead" aria-labelledby="title">
+      <div>
+        <p class="kicker" id="design">Paired benchmark</p>
+        <h1 id="title">Targeted vs Guarded</h1>
+        <p id="lede"></p>
+      </div>
+      <p class="contract">Same predictor<br>Two answers per replay<br>476 bytes per controller</p>
+    </section>
+
+    <section aria-label="The two registered consistency tests">
+      <div class="twin" id="overview"></div>
+      <p class="legend">Select a result to inspect it. Values show the change in complete pairs in percentage points.
+        <strong class="pass-text">✓ Passed</strong> <strong class="low-text">× Missed</strong>
+      </p>
+    </section>
+
+    <section id="detail" class="surface">
+      <div class="band"><h2>Compare methods</h2><button type="button" class="outline" id="copy">Copy link</button></div>
+      <div class="filters">
+        <label>Workload<select id="suite"></select></label>
+        <label>Schedule<select id="panel"></select></label>
+        <label>Forecast<select id="workload"><option value="inspected">Two checks</option><option value="standard">No checks</option></select></label>
+        <label>Comparator<select id="peer"></select></label>
+        <div><span>Replays</span><div class="toggle" id="budgets" role="group" aria-label="Replays"><button value="1">1</button><button value="2">2</button></div></div>
+      </div>
+      <p id="context" class="note"></p>
+      <div class="comparison" aria-live="polite">
+        <div class="estimate">
+          <div class="band"><h3 id="compareLabel"></h3><span class="pill" id="gate"></span></div>
+          <div class="gain" id="gain"></div>
+          <p id="interval"></p>
+          <div class="pairScores" id="rates"></div>
+        </div>
+        <div class="families">
+          <h3>Change by family <small>pp</small></h3>
+          <div id="familyBars"></div>
+        </div>
+      </div>
+      <h3>How often did a seed improve?</h3>
+      <div id="share" class="share" role="img"></div>
+      <div class="key" id="key"></div>
+      <p id="shareText"></p>
+      <details id="criteria">
+        <summary id="why">Consistency requirements</summary>
+        <div id="tests" class="tests"></div>
+        <p id="strict" class="note"></p>
+        <p id="extraCI" class="note"></p>
+        <p class="note">Both histories must match the reference at every tick. A seed wins when its method completes more pairs across the four families. The crossed interval resamples seeds and whole pairs within families. These checks share seeds and programs.</p>
+      </details>
+      <details id="repeat" hidden>
+        <summary>Did both halves agree?</summary>
+        <p class="note" id="repeatNote"></p>
+        <div class="tableWrap"><table id="repeats"></table></div>
+        <p class="note">Each half uses different seeds and cases. The adjusted lower bound accounts for the eight checks against this comparator on this workload type. This extra check leaves the registered result above unchanged.</p>
+      </details>
+    </section>
+
+    <section id="inspectSeed" class="surface">
+      <div class="band"><h2>Replay a seed</h2><a id="openLive" class="primary" href="live.html">Run continuously ↗</a></div>
+      <div class="seedActions">
+        <label>Training seed <input id="seed" type="number" step="1" required></label>
+        <div id="jump">
+          <button class="outline" value="1">Next win</button>
+          <button class="outline" value="-1">Next loss</button>
+          <button class="outline" value="0">Next tie</button>
+        </div>
+        <label class="pin"><input type="checkbox" id="hold">Keep this seed when comparing</label>
+      </div>
+      <p class="note" id="seedInfo"></p>
+      <div class="traj" id="trajectory" aria-label="Seed performance by budget"></div>
+      <div class="twin examples" id="examples"></div>
+      <details id="purchases">
+        <summary>Which questions did they buy?</summary>
+        <p class="note" id="probeNote"></p>
+        <div class="twin" id="probes"></div>
+      </details>
+      <div class="exports">
+        <button class="outline" id="exportSeed">Seed record ↓</button>
+        <button class="outline" id="exportCsv">All seeds CSV ↓</button>
+        <button class="outline" id="exportTable">Controller ↓</button>
+        <button class="outline" id="exportPeer">Comparator CPT1 ↓</button>
+      </div>
+      <p class="note">Exports use canonical command order. Use a prepared plan for a physical device. Live practice runs separately from these scores.</p>
+    </section>
+
+    <section class="surface" aria-labelledby="budgetsHeading">
+      <div class="band"><h2 id="budgetsHeading">Accuracy by replay budget</h2><button class="outline" id="exportCurve">CSV ↓</button></div>
+      <p id="curveNote" class="note"></p>
+      <div class="tableWrap"><table id="methods"></table></div>
+      <p id="selection" class="note"></p>
+      <details id="sensitivity">
+        <summary>How much room does Guarded leave?</summary>
+        <div id="bound"></div>
+        <p class="note">This separate calculation gives each of the four supported wirings equal weight. It lets a planner know the job scores and choose questions adaptively. The ceiling bounds how often results can change with an 80% win share. Actual devices use one randomly selected wiring per seed.</p>
+      </details>
+    </section>
+    <details class="surface" id="designNotes">
+      <summary>Study design and limitations</summary>
+      <p>The predictor selects the first surviving maximum among 840 weighted programs. The acquisition policy chooses two terminal questions per replay. It simulates four possible wirings and keeps every exact Guarded and Local program at the first two checkpoints on a correct drawing.</p>
+      <p>The inspection suites add two immediate register checks after attempted edits. Long jobs add a separate preceding task. The original one-job and two-job suites contain fresh samples without the checks. The task grammar was known during development. Performance on another workload can differ.</p>
+      <p>Targeted uses a forecast with two checks. Standard uses the same planning method with no checks. Mean removes the population constraints. Balanced, Guarded and Local preserve the V10, V9 and V8 selectors. Stress supplies an unreliable drawing. Methods that need a drawing use Myopic when none is available.</p>
+      <p id="source"></p>
+    </details>
+    <footer><span>SONAPSE × SUPERMIX · Local study</span><a href="balance.html">Previous comparison ↗</a></footer>
+  </div>
+  <p id="notice" role="status" hidden></p>
+</main>
+</body>
+</html>

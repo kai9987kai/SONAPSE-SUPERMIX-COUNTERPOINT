@@ -33,6 +33,22 @@ const LiveEngine = (() => {
       z ^= z + Math.imul(z ^ (z >>> 7), 61 | z);
       return Math.floor(((z ^ (z >>> 14)) >>> 0) * n / 4294967296);
     };
+    if (scenario === "inspections") {
+      // An independent demonstration stream. Reset before each new task.
+      const check = () => {
+        const bit = choose(2), cancel = choose(2);
+        const wait = n => Array(n).fill(8);
+        return [bit,3-bit,9,10,4,...wait(choose(2)*(2-cancel)),
+          ...(cancel ? [5] : []),...wait(choose(2)),6+choose(2),9,10,12];
+      };
+      const prefix = [...check(), ...check()];
+      const last = generate(seed ^ 0x471325, number, "mixed");
+      // A practice delay may contain reads. Keep the cue hidden until
+      // the last tick by replacing intermediate reads with idle events.
+      const words = last.words.map(w => prefix.concat(w.map((x,i) =>
+        i<w.length-1 && x>=9 && x<=11 ? 8 : x)));
+      return {number, kind:scenario, words};
+    }
     const keys = Object.keys(scenarios).slice(1);
     const kind = scenario === "mixed" ? keys[choose(keys.length)] : scenario;
     const bit = choose(2), b = choose(2), edit = choose(2) + 6;
@@ -62,10 +78,11 @@ const LiveEngine = (() => {
     return {number, kind, words};
   }
 
-  function validate(words) {
+  function validate(words, version) {
+    const maximum = version === 11 ? 279 : MAX_TICKS;
     if (!Array.isArray(words) || words.length !== 2 || words.some(w =>
-      !Array.isArray(w) || !w.length || w.length > MAX_TICKS || !w.every(x => integer(x, 12)))) {
-      throw Error("Each history needs 1–256 valid events.");
+      !Array.isArray(w) || !w.length || w.length > maximum || !w.every(x => integer(x, 12)))) {
+      throw Error("Each history needs 1–"+maximum+" valid events.");
     }
     const [a, b] = words;
     if (a.length !== b.length) throw Error("Both histories must have the same length.");
@@ -84,8 +101,8 @@ const LiveEngine = (() => {
     });
   }
 
-  function runner(pair, programs) {
-    validate(pair.words);
+  function runner(pair, programs, version) {
+    validate(pair.words, version);
     const names = Object.keys(programs);
     const states = Object.fromEntries(names.map(n => [n, [0, 0]]));
     const frames = [];
@@ -179,7 +196,7 @@ const LiveEngine = (() => {
         !data.budgets.map(String).includes(value.budget) ||
         !integer(value.stream, 0xffffffff) || !integer(value.number, Number.MAX_SAFE_INTEGER) ||
         !Number.isSafeInteger(value.tick)) throw Error("Unsupported replay or model settings.");
-    const words = validate(value.words);
+    const words = validate(value.words, data.version);
     if (!integer(value.tick, words[0].length - 1)) throw Error("Replay tick outside history.");
     const training = data.models[value.seed][value.budget];
     if (typeof value.peer !== "string" || !Object.keys(training).includes(value.peer) ||
@@ -207,6 +224,7 @@ const LiveEngine = (() => {
     }
     if (version >= 3 && value.receipt !== data.receipt) throw Error("Different V" + version + " campaign receipt.");
     if (version >= 5 && value.panel !== data.panel) throw Error("Different V" + version + " panel. Switch panels to replay this file.");
+    if (version === 11 && value.workload !== data.workload) throw Error("Choose the workload saved in this V11 replay.");
     const cfg = validateCase(value, data);
     const training = data.models[cfg.seed][cfg.budget];
     const expected = {reference: data.reference, targeted: training.targeted, [cfg.peer]: training[cfg.peer]};

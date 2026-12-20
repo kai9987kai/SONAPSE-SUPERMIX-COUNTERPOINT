@@ -1,0 +1,90 @@
+# How V11 spends four answers
+
+[Protocol](../PROTOCOL-v11.md) · [Acquisition](../sentinel/replay.py) · [Fitted policy](../configs/sentinel-policy.json) · [Offline device reader](../READ-PLANS.md) · [Case viewer](v11-viewer.md)
+
+## What can change with so little evidence?
+
+A replay buys two terminal answers. Each answer tells us something about the meanings of four device ports. Some questions separate many hypotheses but leave the wrong one first in line. Others leave more hypotheses alive and put a better program first. If an exact solution is out of reach, the order can still affect whether a controller makes it through two demanding histories without a single mistake.
+
+V11 changes the choice of questions. Every buyer starts from the same setup and runs the same V5 predictor. On the main schedules, 72 trusted answers leave 840 weighted hypotheses, including 24 tied leaders. A public diagram admits four possible port arrangements. This support is **only a planning assumption**. The predictor retains all hypotheses until paid answers eliminate them, then compiles the first surviving maximum in the original order. A correct diagram guarantees that a leading program survives. The Stress schedule deliberately breaks that guarantee about the diagram.
+
+The answer budget is matched. The lengths of the questions, computer time and offline planning work can differ. Every deployed program is a 476-byte CPT1 table. A program matches the reference exactly only if a product search finds no reachable disagreement on any legal finite input. Tying the reference on one workload is weaker.
+
+## A concrete decision
+
+On development seed 27007 under Pulse, the shared setup left 840 candidates. Brackets mark the single command sent to the device. The intervening events have trusted meanings.
+
+| Buyer | Question | Observed terminal answer | Hypotheses left |
+|---|---|---|---:|
+| Targeted | `SET_A0 SET_B1 ARM [CANCEL] QUERY_B` | RIGHT | 480 |
+| Targeted | `SET_A1 SET_B0 ARM [CANCEL] SET_A0 FLIP_A QUERY_A` | LEFT | 120 |
+| Guarded | `SET_A0 SET_B1 ARM [SWAP] QUERY_B` | LEFT | 240 |
+| Guarded | `ARM [ARM] SET_A0 FLIP_A QUERY_A` | RIGHT | 160 |
+
+Targeted won case 8,803 when Guarded first failed at tick 125 of 272. Guarded won case 8,802 when Targeted first failed at tick 130 of 264. Across this seed's 1,024 long pairs Guarded led 18 to 9. Both methods were exact at two replays on this seed. A single winning case would give a misleading impression of the one-replay result.
+
+~~~sh
+python -B -m tools.sentinel_case --run runs/v11-dev --seed 27007 --number 8803 --out build/explain-8803
+python -B -m tools.sentinel_case --run runs/v11-dev --seed 27007 --number 8802 --out build/explain-8802
+~~~
+
+## Before seeing the device
+
+1. Simulate Local and Guarded on every supported wiring. Keep the deployment reached after two answers and after four. A candidate plan must retain every exact Guarded recovery at its **original checkpoint on that wiring**. Guarded already keeps the corresponding Local successes. Exact successes cannot be traded between devices or budgets.
+2. Use the [V10 search](../balance/replay.py) to enumerate reachable deployment maps under this constraint. Each node partitions the surviving programs by the answer to an available question. Combine compatible child maps at the node. This rules out choosing a different first question for each unknown wiring. Assemble both checkpoints on a single adaptive tree. Only its realized path costs device answers.
+3. Express each hypothetical deployment relative to its true ports. The same 24 programs then describe every possible disagreement. Match the Local map, the Guarded map and the ordered list of feasible maps to the [public survey](../sentinel/survey.py). The survey covers 16,384 seeds from a separate range, simulating all four placements on nine reliable schedules. An unseen menu pattern defaults to Guarded. A panel with no drawing uses Myopic. If real evidence rules out every supported layout, the planner gives up the drawing and uses its existing fallback.
+4. Select a feasible map with a fixed public draw from a fitted distribution. This draw is separate from placement. Questions use the original tie order and can only use the public menu and previous answers on this path. After four answers the established later-budget rule takes over. There is no extra device interrogation during selection.
+
+### What the rehearsal estimates
+
+The [practice generator](../sentinel/practice.py) uses 524,288 unlabelled histories. These form 262,144 contrasting pairs spread equally over value, guard choice, writing and location. Each calculation compares a possible deployment to a possible truth. There are no device responses, archived job outcomes or held-out labels in the rehearsal.
+
+For a relative program let **P** be its full-pair agreement in one practice family, **S** its pooled single-history agreement, and **C** the fraction of the 32 register checks it completes. The estimates are
+
+| Forecast | Short job | Long job |
+|---|---:|---:|
+| Targeted, expecting two checks | P × C² | S × P × C² |
+| Standard, expecting none | P | S × P |
+
+RESET isolates the components. Multiplication models independently selected components. Finite samples need not factor exactly. The practice checks omit the two trusted reads before the edit. All 768 combinations of the 24 programs and 32 complete check scripts agree with these shorter calculations on pass or fail. [Tests](../tests/test_sentinel_evidence.py) check the comparison. The [component analysis](../tools/sentinel_parts.py) reconstructs complete and failed cases using their actual components, including the first error location.
+
+### Training a distribution over plans
+
+A high mean can hide frequent small losses. The [linear program](../sentinel/optimize.py) uses the menu frequencies in the public survey, with uniform weights across the four supported placements. It chooses a probability per feasible map, summing to one in each context. Its primary floor is the minimum forecast improvement over the two controls, both checkpoints, both lengths and four practice families. Long gains get weight three. A small average-gain term resolves trade-offs. The training targets are at least 11.2% changed, 84% wins among changes and at most 3.7% losses. These are forecasts. They cannot certify the held-out result.
+
+The fit initially rejects plans that lower Guarded's average on a given drawing at either checkpoint or length. The registered fallbacks can relax the forecast goal when it is infeasible. Level 1 keeps the Local coverage target but uses the Guarded mean with a double margin at two replays. Level 2 drops training coverage. All levels preserve exact solutions on supported placements. The fitted levels below come from the policy file. The only nonzero drawing allowance is one point at the first checkpoint for Standard on Pulse.
+
+| Schedule | Survey contexts | Targeted level | Standard level |
+|---|---:|---:|---:|
+| Pulse | 25 | 0 | 1 |
+| Blackout | 19 | 0 | 1 |
+| Duplex | 42 | 0 | 1 |
+| Rotary | 35 | 0 | 0 |
+| Eclipse | 24 | 0 | 0 |
+| Outage | 22 | 1 | 1 |
+| Ring | 23 | 2 | 2 |
+| Tile | 21 | 2 | 2 |
+| Paired | 24 | 2 | 2 |
+
+The fitted probabilities are rounded to millionths by largest remainder. Only 3 of the 25 Pulse contexts and 2 of 19 Blackout contexts use more than one map for Targeted. Mean is a comparison arm that picks the highest weighted average among exact-preserving options. It has no population constraints. See [all contrasts](v11/comparisons.csv) for both forecasts and the simpler rule against Guarded and Local.
+
+## What even an ideal buyer could achieve
+
+The [ceiling calculation](../tools/sentinel_limit.py) runs **after** sealing. It is a diagnostic. It gives a hypothetical buyer the true score of every controller on the suite and permits repeated questions. It does not require preservation of exact recoveries, an earlier checkpoint or other families. These advantages can only increase its options. The installed device stays unknown. Each fixed schedule and public menu has four possible placements.
+
+1. At a terminal node deploy the first surviving maximum. Compare its suite score on each possible placement with the Guarded score on the same placement. Let W and L count wins and losses, with ties excluded.
+2. At an earlier node, consider every possible question partition. Branches with no supported device have no weight. For each question, combine attainable counts from its answer branches by adding all compatible pairs of counts. Take the union over questions. This finite recursion includes every allowed adaptive buyer because each can choose exactly one question at a node. Repetition permits the same or more options than the actual budget rules.
+3. Put D = W + L. For an 80% win share in expectation, the population totals require W ≥ 4L. For any h ≥ 0, the sum of D + h(W − 4L) then bounds the sum of D from above. Maximize each menu's contribution separately and divide by four times the number of menus. Minimize that bound over h. A sum of maxima of affine functions is piecewise linear, so zero and the nonnegative line crossings suffice. The implementation uses rational arithmetic for this bound. A randomized buyer averages over the same possible outcomes and cannot exceed it.
+4. On **independent uniform orientations** a finite set of devices can depart from the population. Meeting both 10% coverage and 80% wins implies W − L ≥ ceil(0.6 × ceil(0.1 × N)) over N devices. At each tested t ≥ 0 take the maximum of (W × exp(t) + L × exp(−t) + 4 − W − L) / 4 for each menu. Multiply those factors and divide by exp(t times the required net count). Markov's inequality gives an upper bound on the chance of meeting this necessary condition. The report gives the smallest computed log10 bound. This numerical sensitivity check depends on the stated independence assumption.
+
+These are bounds on a buyer using only the legal observations under the same predictor. The released simulator is deterministic. The public seed is an experiment identifier. A program that reconstructs the hidden assignment from the simulator seed would violate the acquisition contract. The bounds cannot rule out a lucky fixed assignment, a different connector or a changed predictor. Meeting the ceiling also does not guarantee gains on each family.
+
+## Deployment cost
+
+The [development measurements](v11/prepared.json) cover 2,304 plans, one per seed and supported schedule. Each plan stores both paths from the same 72 setup answers. The median plan was 4,765 bytes and the largest was 6,712 bytes, separate from the 476-byte deployment. Median warm preparation was 13.34 ms. Loading and checking a path took a median 2.04 ms and following all five prefixes took 15.7 microseconds. These are host timings for a local Python process. They exclude device latency, public practice generation and the offline optimizer. The [reader](../prepared_sentinel.py) needs only the Python standard library to consume an existing plan.
+
+### Mean score versus the share of wins
+
+The [score bounds](../tools/sentinel_limit.py) offer two further diagnostics on the uniformly weighted placements. Both know the sealed workload counts. The relaxed calculation maximizes the sum of complete pairs over the active truths at each leaf and the sum over the answer branches at each earlier question. It optimizes one suite and one budget at a time. The protected calculation enumerates the four-question deployments that preserve exact Guarded recoveries at both checkpoints. It reports the maximum for each budget and a separate maximum for the sum of the two. The same adaptive tree has to supply both terms of that sum.
+
+A few very large gains and many small losses can lift the mean while missing the win-share rule. A higher score ceiling therefore says little about how often improvements can occur. In the [ceiling file](v11/ceiling.json), divide each integer score by `seed_placement_pairs` for an accuracy and divide `joint_sum` by twice that denominator for the mean across both budgets. Accuracy ceilings vary by suite. The maximizing questions are never used to acquire answers.

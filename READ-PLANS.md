@@ -1,5 +1,60 @@
 # Follow a prepared replay plan
 
+Choose a reader that matches the plan. Both work with Python 3.12 and the standard library. The preparation step uses the full project. Read only the terminal answer on each purchase, and keep the answer history if you pause. The digest needs to come from the trusted setup process. A digest supplied by an unknown sender alongside a plan cannot establish its origin.
+
+## V11 · Choose a workload before asking the device
+
+[prepared_sentinel.py](prepared_sentinel.py) has two paths in one file. Use `inspected` for tasks with two early register checks and `standard` for tasks without those checks. Choose the forecast before collecting answers. A response to one question cannot be reused for a different question. Keep the same forecast across both budgets. Each replay buys two additional answers.
+
+The [V11 example](examples/v11/prepared-pulse-27058.json) is from the development study, with Pulse seed 27058 and port order 8, 6, 4, 5. Try the following in PowerShell from the extracted project or reader directory. Leave off `--out` to inspect a step without writing a file.
+
+~~~powershell
+$plan = 'examples/v11/prepared-pulse-27058.json'
+$pin = 'daedb7bd159a9debea55822a108f30c11418a79e59803e14ac5b343283423f62'
+$setup = @($plan, '--seed', '27058', '--panel', 'pulse', '--trusted-layout', '--sha256', $pin)
+python -B -S -m prepared_sentinel @setup --workload inspected
+python -B -S -m prepared_sentinel @setup --workload inspected --answers 1
+python -B -S -m prepared_sentinel @setup --workload inspected --answers 11 --out inspected-one.cpt
+python -B -S -m prepared_sentinel @setup --workload inspected --answers 1132 --out inspected-two.cpt
+~~~
+
+Each line gives the next coordinate, the input events and the one-based device tick. Only that tick uses a device port. The other events have their trusted meanings. The answer digits are 1 for LEFT, 2 for RIGHT and 3 for UNKNOWN. At two and four answers you can write a 476-byte CPT1 controller. For this example the surviving set falls from 840 to 220 to 60. The final program is the first surviving maximum. Several hypotheses can remain even when the deployed controller behaves exactly like the device.
+
+To compare the other path, start a **separate** trial on the same simulated device.
+
+~~~powershell
+python -B -S -m prepared_sentinel @setup --workload standard --answers 1
+python -B -S -m prepared_sentinel @setup --workload standard --answers 11 --out standard-one.cpt
+python -B -S -m prepared_sentinel @setup --workload standard --answers 1122 --out standard-two.cpt
+~~~
+
+After the first 1, the inspected path asks for `[10, 6, 2]` and the standard path asks for `[17, 4, 2]`. The different paths are why those two second answers, even when equal, cost one call each in separate trials.
+
+### Prepare one V11 plan
+
+This step needs the full project and the registered trusted setup. Pass your `anchor(word)` function, a schedule and a seed. Verify that the public connector order in the plan matches the device and the schedule. Supported schedules are Pulse, Blackout, Duplex, Rotary, Eclipse, Outage, Ring, Tile and Paired. The code checks the 72 setup answers. A valid-looking prefix cannot prove a diagram correct. An unsupported answer or invalid digest stops the reader.
+
+~~~python
+from hashlib import sha256
+from pathlib import Path
+from prepared_sentinel import prepare, Plan
+
+data = prepare(anchor, seed, panel, trusted_layout=True)
+with Path("both-workloads.json").open("xb") as f:
+    f.write(data)
+pin = sha256(data).hexdigest()
+plan = Plan(data, pin, seed, panel, workload="inspected", trusted_layout=True)
+answers = []
+for _ in range(2):
+    request = plan.step(answers)
+    answers.append(device(request.coordinate))
+one_replay = plan.step(answers).cpt1
+~~~
+
+Here `device((state, port, probe))` returns one terminal action. Preparing the paths uses no device calls. The selected checkpoint contains the controller in **device** coordinates. In contrast, exported archived comparisons use a common event order for scoring. To continue through four or eight replays use the full project's `targeted_replay.fit` with a workload argument.
+
+## V10 · Use the earlier planner
+
 A lab computer can choose V10's possible questions **before** connecting to a device. A second computer can follow the saved plan with Python's standard library. It needs the public connector diagram, the exact measurement schedule and a trusted copy of the plan for that setup. Each replay costs two real terminal answers. The device never has to run the planner.
 
 This is an optional utility for Pulse, Blackout, Duplex, Rotary, Ring, Tile and Paired. It assumes a reliable drawing. An impossible answer stops the reader. A wrong drawing can also produce answers that look possible, so the reader cannot certify the wiring for you. The original benchmark uses its registered planner directly.

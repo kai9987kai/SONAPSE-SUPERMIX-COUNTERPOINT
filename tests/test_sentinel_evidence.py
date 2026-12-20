@@ -1,0 +1,172 @@
+"""V11 evidence tools use the development sample exclusively in tests."""
+import csv
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+
+import numpy as np
+
+from counterpoint.io import ROOT, digest, read, unpack
+from sentinel import practice
+from tools.audit_sentinel import ARMS, BUDGETS, COMMON, SUITES, collect
+from tools.report_sentinel import absolute, comparisons, costs, overlap, failures
+from tools.sentinel_case import extract, transcript
+from tools.sentinel_parts import inspection_records
+from tools.sentinel_robustness import outcomes, profiles, paired, slices
+from tools.verify_v2 import decode
+
+DEV = ROOT/"runs/v11-dev"
+
+
+class Export(unittest.TestCase):
+    def test_both_sides_with_16_bit_offsets_and_costed_probes(self):
+        with TemporaryDirectory() as parent:
+            for side,number,good,bad,tick in (
+                    ("win",8803,"targeted","guarded",125),("loss",8802,"guarded","targeted",130)):
+                out = Path(parent)/side
+                info = extract(DEV,out,27007,outcome=side)
+                self.assertEqual(info["pair"],number)
+                self.assertGreater(info["ticks"],256)
+                self.assertEqual(info["first_error_tick"],{good:None,bad:tick})
+                payload = read(out/"pair.json")
+                self.assertEqual(payload["receipt"],digest(DEV/"receipt.json"))
+                self.assertEqual(payload["tick"],tick-1)
+                self.assertEqual(payload["seed"],"27007")
+                for name,code in payload["tables"].items():
+                    self.assertEqual(len(code),476)
+                    self.assertEqual((out/(name+".cpt")).read_bytes(),bytes(code))
+                with (out/"trace.csv").open() as f:
+                    actions = list(csv.DictReader(f))
+                self.assertEqual(len(actions),2*info["ticks"])
+                self.assertEqual(min(int(x["tick"]) for x in actions if x[bad+"_correct"]=="0"),tick)
+                self.assertEqual({x[good+"_correct"] for x in actions},{"1"})
+                with (out/"questions.csv").open() as f:
+                    calls = list(csv.DictReader(f))
+                self.assertEqual(len(calls),148)
+                self.assertEqual(sum(x["phase"]=="replay" for x in calls),4)
+                for name,pin in info["sha256"].items():
+                    self.assertEqual(pin,digest(out/name))
+
+    def test_global_index_and_standard_alias(self):
+        with TemporaryDirectory() as parent:
+            out = Path(parent)/"result"
+            a = extract(DEV,out,27058,budget=2,suite="double",peer="inspected",number=7681)
+            self.assertEqual(a["candidate"],"standard")
+            self.assertEqual(a["peer"],"targeted")
+            self.assertEqual(a["first_error_tick"],{"standard":None,"targeted":244})
+            payload = read(out/"pair.json")
+            self.assertEqual(payload["peer"],"inspected")
+            self.assertEqual(bytes(payload["tables"]["targeted"]),(out/"standard.cpt").read_bytes())
+            self.assertEqual(bytes(payload["tables"]["inspected"]),(out/"targeted.cpt").read_bytes())
+            with self.assertRaises(ValueError):
+                extract(DEV,out,27058,budget=2)
+
+    def test_rejections_and_ordinal(self):
+        with TemporaryDirectory() as parent:
+            path = Path(parent)/"new"
+            for args in (dict(number=0),dict(number=1),dict(ordinal=0),dict(peer="inspected"),
+                         dict(outcome="loss",number=8803),dict(ordinal=10000),dict(budget=5)):
+                with self.assertRaises(ValueError):
+                    extract(DEV,path,27007,**args)
+                self.assertFalse(path.exists())
+            other = extract(DEV,path,27007,suite="dispatch",outcome="win",ordinal=2)
+            self.assertGreater(other["pair"],8803)
+            self.assertIsNone(other["first_error_tick"]["targeted"])
+        with self.assertRaises(ValueError):
+            extract(DEV,DEV/"invalid",27007)
+
+    def test_all_schedules_and_budgets_reconcile(self):
+        seed = 27058
+        saved = unpack(DEV/"seeds/27058.json.gz")
+        for p in COMMON:
+            log = saved["logs"][p]
+            for b in BUDGETS:
+                items = list(transcript(p,seed,b,log,ARMS))[1:]
+                self.assertEqual(len(items),(len(log["common"])+2*b)*len(ARMS))
+                for arm in ARMS:
+                    calls = [x for x in items if x[0]==arm]
+                    self.assertEqual(sum(r[3] for r in calls),saved["costs"][p][str(b)][arm]["ticks"])
+                    self.assertEqual([r[-1] for r in calls[-2*b:]],log["arms"][arm]["remaining"][1:2*b+1])
+
+
+class Analysis(unittest.TestCase):
+    def test_rehearsal_masks_match_complete_check_scripts(self):
+        bank = (DEV/"tables.bin").read_bytes()
+        models = [decode(bank[i:i+476]) for i in range(0,len(bank),476)]
+        offsets,_ = inspection_records(models)
+        practice_scores = np.array(list(practice.masks(models,practice.checks())))
+        np.testing.assert_array_equal(offsets<0,practice_scores)
+        expected = read(ROOT/"configs/sentinel-policy.json")["practice"]["audits"]
+        np.testing.assert_array_equal(practice_scores.sum(1),expected)
+
+    def test_full_report_reconciles_all_buyers(self):
+        ids = np.fromfile(DEV/"ids.bin",np.uint8).reshape(-1,17,4,10)
+        cfg = read(DEV/"start.json")["config"]
+        costs_by = costs(DEV,cfg,ids.shape)
+        curve,families,complete = absolute(unpack(DEV/"scores.json.gz"),ids,costs_by)
+        rows,checks,panels = comparisons(DEV,ids,costs_by,complete)
+        self.assertEqual((len(rows),len(panels),len(curve),len(families)),(2040,68,2720,28560))
+        self.assertEqual(sum(r["consistent"] for r in rows if r["suite"] in ("long","short") and
+                         r["panel"] in ("pulse","blackout") and r["candidate"]=="targeted" and
+                         r["comparator"]=="guarded"),3)
+        for row in rows:
+            self.assertEqual(row["failed"]=="",row["consistent"])
+        for row in overlap(checks):
+            self.assertEqual(row["won_some_never_lost"]+row["tied_all"]+row["lost_any"],len(ids))
+
+    def test_weighted_profiles_recover_uncompressed_paired_effects(self):
+        ids = np.fromfile(DEV/"ids.bin",np.uint8).reshape(-1,17,4,10)
+        all_rows = collect(DEV,True)
+        for where in slices(len(ids)):
+            chosen = ids[where]
+            views,weights = profiles(chosen)
+            hist = outcomes({c:x[where] for c,x in all_rows.items()})
+            for key,summary,test,interval in paired(views,weights,hist,32,np.random.SeedSequence(44)):
+                s,p,b,a,z = key
+                both = chosen[:,list(COMMON).index(p),BUDGETS.index(b)]
+                totals = sum(all_rows[c][where].sum(0,dtype=np.int64) for c in SUITES[s])
+                delta = totals[both[:,ARMS.index(a)]]-totals[both[:,ARMS.index(z)]]
+                self.assertEqual(int((delta>0).sum()),summary["wins"])
+                self.assertEqual(int((delta<0).sum()),summary["losses"])
+                self.assertAlmostEqual(float(delta.mean()/totals[0]),summary["gain"])
+                self.assertLessEqual(interval["bonferroni_lower"],interval["crossed_lower"])
+                self.assertEqual(bool(failures(summary,test,SUITES[s],len(chosen))),not test["consistent"])
+
+    def test_standard_library_summary_and_receipt_pin(self):
+        from tools.sentinel_summary import summarize
+        rows = summarize(DEV,"guarded",True,digest(DEV/"receipt.json"))
+        self.assertEqual(len(rows["rows"]),136)
+        self.assertEqual(rows["checks"]["inspected"]["passed"],3)
+        self.assertEqual(rows["checks"]["original"]["passed"],0)
+        self.assertEqual(summarize(DEV,"local")["checks"]["inspected"]["passed"],1)
+        with self.assertRaises(ValueError):
+            summarize(DEV,wanted_digest="0"*64)
+
+    def test_original_acquisition_uses_only_corresponding_answers(self):
+        from copy import deepcopy
+        from tools.sentinel_continuity import original,guarded
+        info = unpack(DEV/"seeds/27007.json.gz")["logs"]["pulse"]
+        def replay(log):
+            return list(original(guarded,{"targeted":"guarded"},"pulse",27007,log,("targeted","local")))
+        self.assertEqual(len(replay(info)),8)
+        broken = deepcopy(info)
+        broken["arms"]["guarded"]["labels"][0][0][0] = 12
+        with self.assertRaises(ValueError):
+            replay(broken)
+
+    def test_relaxed_score_ceiling_enumerates_every_two_question_path(self):
+        from tools.sentinel_mounts import worker,deck,public,window
+        from tools.sentinel_limit import Bound,ScoreBounds
+        model,physical = worker()
+        scores = unpack(DEV/"scores.json.gz")
+        upper = ScoreBounds(Bound(model,physical),scores)
+        values = [sum(r[c]["complete"] for c in SUITES["long"]) for r in scores]
+        for p in ("pulse","blackout","duplex"):
+            choices = tuple(tuple(sorted(model.menu(m))) for m in window(p,*deck(27058)))
+            support = tuple(model.wirings[key] for key in public(27058,p))
+            def final(mask):
+                first = mask & -mask
+                return sum(values[model.relative[t,first]] for t in support if mask & t)
+            brute = max(sum(max(sum(final(m) for m in model.outcomes(branch)[b]) for b in choices[1])
+                            for branch in model.outcomes(model.top)[a]) for a in choices[0])
+            self.assertEqual(upper.relaxed(model.top,choices[:2],support)[0],brute)
