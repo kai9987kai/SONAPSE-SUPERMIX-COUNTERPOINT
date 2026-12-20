@@ -1,0 +1,315 @@
+{
+  "version": 11,
+  "first_seed": 401001,
+  "training_seeds": 16384,
+  "development_first": 27001,
+  "development_seeds": 256,
+  "workers": 4,
+  "panels": {
+    "pulse": {
+      "common": 72,
+      "description": "Tile with an armed flag measurement in the second slot of each early replay.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    },
+    "blackout": {
+      "common": 72,
+      "description": "Tile with unrestricted first replay followed by a register-only second replay.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    },
+    "duplex": {
+      "common": 72,
+      "description": "Paired with an armed flag measurement in the second slot of each early replay.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    },
+    "rotary": {
+      "common": 72,
+      "description": "Ring with an armed flag measurement in the second slot of each early replay.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    },
+    "ring": {
+      "common": 72,
+      "description": "Four commands in cyclic order on a rotating connector. Its phase is unknown. All replay questions are available.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    },
+    "tile": {
+      "common": 72,
+      "description": "The same four commands on a two-by-two connector. Each axis can be reversed independently.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    },
+    "paired": {
+      "common": 72,
+      "description": "Two labeled pairs of sockets, with the order inside each pair unknown.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    },
+    "stress": {
+      "common": 72,
+      "description": "A ring drawing accompanies an independently shuffled device. The drawing may match by chance. The protection can fail.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    },
+    "scan": {
+      "common": 76,
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ],
+      "description": "Four varied register readings. Each of two replay units ends with an armed flag read on its scheduled command. Other commands have no armed flag access during that unit."
+    },
+    "fixture": {
+      "common": 76,
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ],
+      "description": "Scan with one fixed register and setup for all four initial readings."
+    },
+    "open": {
+      "common": 76,
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ],
+      "description": "The Scan screen with an unrestricted first purchase before each scheduled flag reading."
+    },
+    "burst": {
+      "common": 81,
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ],
+      "description": "Scan windows after one random initial reading of each of nine commands."
+    },
+    "static": {
+      "common": 76,
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ],
+      "description": "Scan's initial evidence with unrestricted replay."
+    },
+    "shuffled": {
+      "common": 81,
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ],
+      "description": "Four device commands are randomly reassigned for each seed. The learner starts with one reading per command."
+    },
+    "cold": {
+      "common": 72,
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ],
+      "description": "The same shuffled commands, with only the setup readings. The first device observation costs a replay answer."
+    },
+    "eclipse": {
+      "common": 72,
+      "description": "Ring connector with the Blackout timetable. Only register tests are available in the second replay.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    },
+    "outage": {
+      "common": 72,
+      "description": "Paired connector with the Blackout timetable. Only register tests are available in the second replay.",
+      "arms": [
+        "targeted",
+        "guarded",
+        "balanced",
+        "standard",
+        "mean",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random"
+      ]
+    }
+  },
+  "budgets": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "focal": [
+    1,
+    2
+  ],
+  "primary": 1,
+  "development": {
+    "n": 256,
+    "key": 742900331
+  },
+  "validation": {
+    "n": 2048,
+    "key": 1610400793
+  },
+  "locked": {
+    "key": 1409221067,
+    "history_blocks": 4,
+    "history_n": 4096,
+    "crossings": 2
+  },
+  "bootstrap": 2000,
+  "bootstrap_seed": 37329486,
+  "gate": {
+    "gain": 0.1,
+    "absolute": 0.9,
+    "loss": 0.02,
+    "bytes": 512
+  }
+}

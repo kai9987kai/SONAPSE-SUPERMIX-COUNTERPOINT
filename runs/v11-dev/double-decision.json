@@ -1,0 +1,4320 @@
+{
+  "pulse": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 27,
+          "win_share": 0.6666666666666666,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.4905217587959859
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 48,
+          "win_share": 0.8125,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.6956093421488636
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 34,
+          "win_share": 0.7941176470588235,
+          "loss_upper95": 0.05074424259612598,
+          "win_lower95": 0.6478387830138159
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 49,
+          "win_share": 0.7959183673469388,
+          "loss_upper95": 0.0653578135416617,
+          "win_lower95": 0.6784577235856022
+        },
+        "standard-balanced": {
+          "consistent": true,
+          "strict": false,
+          "informative": 29,
+          "win_share": 0.9310344827586207,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.7984394120784961
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 56,
+          "win_share": 0.8214285714285714,
+          "loss_upper95": 0.0653578135416617,
+          "win_lower95": 0.7159480819804336
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 53,
+          "win_share": 0.8113207547169812,
+          "loss_upper95": 0.0653578135416617,
+          "win_lower95": 0.701000473985917
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 140,
+          "win_share": 0.7,
+          "loss_upper95": 0.20696657946307573,
+          "win_lower95": 0.6299146681590309
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 140,
+          "win_share": 0.7,
+          "loss_upper95": 0.20696657946307573,
+          "win_lower95": 0.6299146681590309
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 154,
+          "win_share": 0.6688311688311688,
+          "loss_upper95": 0.24476319147360504,
+          "win_lower95": 0.6011198431989164
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 181,
+          "win_share": 0.8232044198895028,
+          "loss_upper95": 0.1642399178319971,
+          "win_lower95": 0.7699048752226869
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 48,
+          "win_share": 0.4166666666666667,
+          "loss_upper95": 0.14687436197080106,
+          "win_lower95": 0.2958770027182115
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 69,
+          "win_share": 0.5942028985507246,
+          "loss_upper95": 0.14687436197080106,
+          "win_lower95": 0.48808049777586193
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 50,
+          "win_share": 0.54,
+          "loss_upper95": 0.12488220826147645,
+          "win_lower95": 0.4147572409967595
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 40,
+          "win_share": 0.6,
+          "loss_upper95": 0.09338156692386956,
+          "win_lower95": 0.457783307589707
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 34,
+          "win_share": 0.058823529411764705,
+          "loss_upper95": 0.1642399178319971,
+          "win_lower95": 0.010553049708684006
+        },
+        "targeted-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 44,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.934181228855066
+        },
+        "standard-targeted": {
+          "consistent": true,
+          "strict": false,
+          "informative": 34,
+          "win_share": 0.9411764705882353,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.8261886934616913
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 7,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6518363448688391
+        },
+        "standard-mean": {
+          "consistent": true,
+          "strict": false,
+          "informative": 44,
+          "win_share": 0.9545454545454546,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.8637414644111621
+        },
+        "standard-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 74,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9603256161296866
+        },
+        "standard-myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 113,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9738374240068027
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 113,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9738374240068027
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 125,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9763190424896652
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 227,
+          "win_share": 0.9955947136563876,
+          "loss_upper95": 0.01839576988627356,
+          "win_lower95": 0.9792734636002007
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 44,
+          "win_share": 0.045454545454545456,
+          "loss_upper95": 0.20696657946307573,
+          "win_lower95": 0.008136551376709364
+        },
+        "mean-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 34,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9156603566493746
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 7,
+          "win_share": 0.0,
+          "loss_upper95": 0.05074424259612598,
+          "win_lower95": 0.0
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 74,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9603256161296866
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "blackout": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 61,
+          "win_share": 0.3442622950819672,
+          "loss_upper95": 0.19848937586252657,
+          "win_lower95": 0.24359795152893648
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 69,
+          "win_share": 0.9130434782608695,
+          "loss_upper95": 0.0457327551980935,
+          "win_lower95": 0.835575186640531
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 54,
+          "win_share": 0.7592592592592593,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.6447398339297885
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 11,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.7615958096191473
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 14,
+          "win_share": 0.5714285714285714,
+          "loss_upper95": 0.0457327551980935,
+          "win_lower95": 0.32502848160377507
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 69,
+          "win_share": 0.7681159420289855,
+          "loss_upper95": 0.09338156692386956,
+          "win_lower95": 0.6693563329499015
+        },
+        "standard-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 53,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9450445115348222
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 182,
+          "win_share": 0.8076923076923077,
+          "loss_upper95": 0.17715233695362897,
+          "win_lower95": 0.753241085074468
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 182,
+          "win_share": 0.8076923076923077,
+          "loss_upper95": 0.17715233695362897,
+          "win_lower95": 0.753241085074468
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 187,
+          "win_share": 0.8074866310160428,
+          "loss_upper95": 0.18143727183548553,
+          "win_lower95": 0.7538364582102199
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 210,
+          "win_share": 0.9095238095238095,
+          "loss_upper95": 0.10700336768717378,
+          "win_lower95": 0.8700691020394495
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 71,
+          "win_share": 0.28169014084507044,
+          "loss_upper95": 0.24476319147360504,
+          "win_lower95": 0.19514191336566672
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 76,
+          "win_share": 0.8157894736842105,
+          "loss_upper95": 0.084173995712717,
+          "win_lower95": 0.7271085470282093
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 17,
+          "win_share": 0.7647058823529411,
+          "loss_upper95": 0.03539721805782059,
+          "win_lower95": 0.5394506401101671
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 50,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9418449208830277
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 28,
+          "win_share": 0.6785714285714286,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.5062110280808656
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 69,
+          "win_share": 0.8695652173913043,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.7834248052908468
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 13,
+          "win_share": 0.15384615384615385,
+          "loss_upper95": 0.07012142126586385,
+          "win_lower95": 0.02805337732017584
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 18,
+          "win_share": 0.5555555555555556,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.340598064759287
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 19,
+          "win_share": 0.5789473684210527,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.36811520702051526
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 23,
+          "win_share": 0.0,
+          "loss_upper95": 0.12488220826147645,
+          "win_lower95": 0.0
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 60,
+          "win_share": 0.8666666666666667,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.772260054335675
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 125,
+          "win_share": 0.784,
+          "loss_upper95": 0.1425032730107052,
+          "win_lower95": 0.7146509126115113
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 125,
+          "win_share": 0.784,
+          "loss_upper95": 0.1425032730107052,
+          "win_lower95": 0.7146509126115113
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 158,
+          "win_share": 0.930379746835443,
+          "loss_upper95": 0.07012142126586385,
+          "win_lower95": 0.8873932532046562
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 215,
+          "win_share": 0.9953488372093023,
+          "loss_upper95": 0.01839576988627356,
+          "win_lower95": 0.9781266937788371
+        },
+        "mean-guarded": {
+          "consistent": true,
+          "strict": false,
+          "informative": 35,
+          "win_share": 0.8857142857142857,
+          "loss_upper95": 0.03539721805782059,
+          "win_lower95": 0.75727793180255
+        },
+        "mean-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 76,
+          "win_share": 0.9473684210526315,
+          "loss_upper95": 0.03539721805782059,
+          "win_lower95": 0.8835978035717775
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 13,
+          "win_share": 0.3076923076923077,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.11266578079028214
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 47,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9382498652891755
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "duplex": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 59,
+          "win_share": 0.559322033898305,
+          "loss_upper95": 0.13811919173650766,
+          "win_lower95": 0.44416495563393066
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 62,
+          "win_share": 0.5806451612903226,
+          "loss_upper95": 0.13811919173650766,
+          "win_lower95": 0.46828925214777717
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 36,
+          "win_share": 0.75,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.6042932189708055
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 46,
+          "win_share": 0.8260869565217391,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.708021287417339
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 26,
+          "win_share": 0.5384615384615384,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.362089239072491
+        },
+        "standard-mean": {
+          "consistent": true,
+          "strict": false,
+          "informative": 41,
+          "win_share": 0.8536585365853658,
+          "loss_upper95": 0.0457327551980935,
+          "win_lower95": 0.7314557855826207
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 51,
+          "win_share": 0.8431372549019608,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.7347246416802629
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 163,
+          "win_share": 0.803680981595092,
+          "loss_upper95": 0.1642399178319971,
+          "win_lower95": 0.7454269995149687
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 163,
+          "win_share": 0.803680981595092,
+          "loss_upper95": 0.1642399178319971,
+          "win_lower95": 0.7454269995149687
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 168,
+          "win_share": 0.7678571428571429,
+          "loss_upper95": 0.19423893669607462,
+          "win_lower95": 0.7079510899325372
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 189,
+          "win_share": 0.8677248677248677,
+          "loss_upper95": 0.13372147180783167,
+          "win_lower95": 0.8201763936171762
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 70,
+          "win_share": 0.4714285714285714,
+          "loss_upper95": 0.18571315475848338,
+          "win_lower95": 0.3685858780035449
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 73,
+          "win_share": 0.4931506849315068,
+          "loss_upper95": 0.18571315475848338,
+          "win_lower95": 0.391679095411103
+        },
+        "balanced-guarded": {
+          "consistent": true,
+          "strict": false,
+          "informative": 34,
+          "win_share": 0.8529411764705882,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.7153513351429466
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 36,
+          "win_share": 0.8611111111111112,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.7299002150333662
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 30,
+          "win_share": 0.3333333333333333,
+          "loss_upper95": 0.11150073323232768,
+          "win_lower95": 0.1933084211205931
+        },
+        "targeted-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 30,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9049661471446958
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 23,
+          "win_share": 0.8695652173913043,
+          "loss_upper95": 0.0300075429981419,
+          "win_lower95": 0.6963622984425382
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 10,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.7411344491069477
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 13,
+          "win_share": 0.9230769230769231,
+          "loss_upper95": 0.01839576988627356,
+          "win_lower95": 0.6836602352372703
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 24,
+          "win_share": 0.8333333333333334,
+          "loss_upper95": 0.03539721805782059,
+          "win_lower95": 0.6581926505958837
+        },
+        "standard-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 50,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9418449208830277
+        },
+        "standard-myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 130,
+          "win_share": 0.9923076923076923,
+          "loss_upper95": 0.01839576988627356,
+          "win_lower95": 0.9640300012180782
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 130,
+          "win_share": 0.9923076923076923,
+          "loss_upper95": 0.01839576988627356,
+          "win_lower95": 0.9640300012180782
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 141,
+          "win_share": 0.9929078014184397,
+          "loss_upper95": 0.01839576988627356,
+          "win_lower95": 0.9667989539089099
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 230,
+          "win_share": 0.9956521739130435,
+          "loss_upper95": 0.01839576988627356,
+          "win_lower95": 0.9795416113537114
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 31,
+          "win_share": 0.3548387096774194,
+          "loss_upper95": 0.11150073323232768,
+          "win_lower95": 0.21336046293527156
+        },
+        "mean-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 31,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9078859400526763
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 9,
+          "win_share": 0.4444444444444444,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.168750495987324
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 44,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.934181228855066
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "rotary": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 50,
+          "win_share": 0.76,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.6403443031678688
+        },
+        "targeted-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 64,
+          "win_share": 0.90625,
+          "loss_upper95": 0.0457327551980935,
+          "win_lower95": 0.8233309776759259
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 51,
+          "win_share": 0.11764705882352941,
+          "loss_upper95": 0.21962646698447807,
+          "win_lower95": 0.05249450171109746
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 64,
+          "win_share": 0.5,
+          "loss_upper95": 0.1642399178319971,
+          "win_lower95": 0.3911187895026532
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 36,
+          "win_share": 0.6666666666666666,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.5165849506810201
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 59,
+          "win_share": 0.15254237288135594,
+          "loss_upper95": 0.24058961490738007,
+          "win_lower95": 0.08195277150126742
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 74,
+          "win_share": 0.6756756756756757,
+          "loss_upper95": 0.1293094041885534,
+          "win_lower95": 0.5751702484714465
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 161,
+          "win_share": 0.7453416149068323,
+          "loss_upper95": 0.20273184647467768,
+          "win_lower95": 0.6826125547234305
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 161,
+          "win_share": 0.7453416149068323,
+          "loss_upper95": 0.20273184647467768,
+          "win_lower95": 0.6826125547234305
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 143,
+          "win_share": 0.6643356643356644,
+          "loss_upper95": 0.23222385328751782,
+          "win_lower95": 0.5937290156638269
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 177,
+          "win_share": 0.807909604519774,
+          "loss_upper95": 0.17285803153806478,
+          "win_lower95": 0.7526218499020645
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 90,
+          "win_share": 0.6444444444444445,
+          "loss_upper95": 0.1642399178319971,
+          "win_lower95": 0.5531651742717429
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 96,
+          "win_share": 0.7708333333333334,
+          "loss_upper95": 0.12043902124714223,
+          "win_lower95": 0.6892052019459791
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 47,
+          "win_share": 0.23404255319148937,
+          "loss_upper95": 0.18143727183548553,
+          "win_lower95": 0.13715198442703352
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 53,
+          "win_share": 0.5094339622641509,
+          "loss_upper95": 0.13811919173650766,
+          "win_lower95": 0.3889712976684172
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 54,
+          "win_share": 0.7222222222222222,
+          "loss_upper95": 0.08879186781421411,
+          "win_lower95": 0.6049648155844023
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 38,
+          "win_share": 0.6842105263157895,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.5391388524263372
+        },
+        "standard-targeted": {
+          "consistent": true,
+          "strict": false,
+          "informative": 34,
+          "win_share": 0.8235294117647058,
+          "loss_upper95": 0.0457327551980935,
+          "win_lower95": 0.6811306606936791
+        },
+        "standard-guarded": {
+          "consistent": true,
+          "strict": false,
+          "informative": 38,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9241923483170355
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 11,
+          "win_share": 0.36363636363636365,
+          "loss_upper95": 0.05074424259612598,
+          "win_lower95": 0.13507547291964123
+        },
+        "standard-mean": {
+          "consistent": true,
+          "strict": false,
+          "informative": 32,
+          "win_share": 0.8125,
+          "loss_upper95": 0.0457327551980935,
+          "win_lower95": 0.6631260814910092
+        },
+        "standard-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 57,
+          "win_share": 0.9122807017543859,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.8243689185879284
+        },
+        "standard-myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 122,
+          "win_share": 0.9590163934426229,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.9157630069041602
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 122,
+          "win_share": 0.9590163934426229,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.9157630069041602
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 135,
+          "win_share": 0.9629629629629629,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.9237071874006504
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 220,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9864753266015994
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 57,
+          "win_share": 0.7719298245614035,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.6620465754389566
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 36,
+          "win_share": 0.7777777777777778,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.6346268080438391
+        },
+        "balanced-guarded": {
+          "consistent": true,
+          "strict": false,
+          "informative": 39,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9260624110733134
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 57,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9488005163229608
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "ring": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 52,
+          "win_share": 0.5961538461538461,
+          "loss_upper95": 0.11597888551279123,
+          "win_lower95": 0.4726686520727126
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 61,
+          "win_share": 0.7049180327868853,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.5944602159813313
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 63,
+          "win_share": 0.4126984126984127,
+          "loss_upper95": 0.18571315475848338,
+          "win_lower95": 0.30765264155554295
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 27,
+          "win_share": 0.5185185185185185,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.3469716996903497
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 18,
+          "win_share": 0.2777777777777778,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.11642559165289146
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 91,
+          "win_share": 0.5054945054945055,
+          "loss_upper95": 0.21962646698447807,
+          "win_lower95": 0.414654984728016
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 37,
+          "win_share": 0.6486486486486487,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.5004513709379559
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 170,
+          "win_share": 0.8,
+          "loss_upper95": 0.17285803153806478,
+          "win_lower95": 0.7428053665457752
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 170,
+          "win_share": 0.8,
+          "loss_upper95": 0.17285803153806478,
+          "win_lower95": 0.7428053665457752
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 184,
+          "win_share": 0.6902173913043478,
+          "loss_upper95": 0.2696824383538683,
+          "win_lower95": 0.629387117501711
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 186,
+          "win_share": 0.8602150537634409,
+          "loss_upper95": 0.13811919173650766,
+          "win_lower95": 0.8113782630337143
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 83,
+          "win_share": 0.46987951807228917,
+          "loss_upper95": 0.215413690273057,
+          "win_lower95": 0.3757261073123196
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 81,
+          "win_share": 0.5802469135802469,
+          "loss_upper95": 0.17285803153806478,
+          "win_lower95": 0.4827860114775083
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 12,
+          "win_share": 0.8333333333333334,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.5618945648846887
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 20,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.8608916593317348
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "standard-myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 76,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9613492332742745
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 76,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9613492332742745
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 187,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9841076783669632
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 234,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9872793258498066
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "tile": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 77,
+          "win_share": 0.4935064935064935,
+          "loss_upper95": 0.19423893669607462,
+          "win_lower95": 0.3947883089454053
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 67,
+          "win_share": 0.8059701492537313,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.7093198694640235
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 75,
+          "win_share": 0.6266666666666667,
+          "loss_upper95": 0.14687436197080106,
+          "win_lower95": 0.5255329483468465
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 30,
+          "win_share": 0.7333333333333333,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.5700660661937069
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 31,
+          "win_share": 0.6129032258064516,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.44955662596945234
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 76,
+          "win_share": 0.6973684210526315,
+          "loss_upper95": 0.12488220826147645,
+          "win_lower95": 0.5992610033556753
+        },
+        "standard-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 59,
+          "win_share": 0.9322033898305084,
+          "loss_upper95": 0.03539721805782059,
+          "win_lower95": 0.8515363985328466
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 191,
+          "win_share": 0.774869109947644,
+          "loss_upper95": 0.2111937923446554,
+          "win_lower95": 0.71949578653663
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 191,
+          "win_share": 0.774869109947644,
+          "loss_upper95": 0.2111937923446554,
+          "win_lower95": 0.71949578653663
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 190,
+          "win_share": 0.7789473684210526,
+          "loss_upper95": 0.20696657946307573,
+          "win_lower95": 0.7236839034802509
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 205,
+          "win_share": 0.9073170731707317,
+          "loss_upper95": 0.10700336768717378,
+          "win_lower95": 0.8669712730369008
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 75,
+          "win_share": 0.4266666666666667,
+          "loss_upper95": 0.2111937923446554,
+          "win_lower95": 0.32962636916504395
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 61,
+          "win_share": 0.8524590163934426,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.75665718075693
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 32,
+          "win_share": 0.59375,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.43348737298945805
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 50,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9418449208830277
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 73,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9597932057468341
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 73,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9597932057468341
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 187,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9841076783669632
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 238,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9874917759503496
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "paired": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 46,
+          "win_share": 0.6086956521739131,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.4767802094788488
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 74,
+          "win_share": 0.7972972972972973,
+          "loss_upper95": 0.08879186781421411,
+          "win_lower95": 0.7051726380869934
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 34,
+          "win_share": 0.47058823529411764,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.32176969939658884
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 12,
+          "win_share": 0.8333333333333334,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.5618945648846887
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 29,
+          "win_share": 0.4482758620689655,
+          "loss_upper95": 0.09338156692386956,
+          "win_lower95": 0.2892714845570572
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 39,
+          "win_share": 0.46153846153846156,
+          "loss_upper95": 0.11597888551279123,
+          "win_lower95": 0.3234610958775326
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 61,
+          "win_share": 0.7704918032786885,
+          "loss_upper95": 0.084173995712717,
+          "win_lower95": 0.6647016384888542
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 180,
+          "win_share": 0.7833333333333333,
+          "loss_upper95": 0.19423893669607462,
+          "win_lower95": 0.7267003655505506
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 180,
+          "win_share": 0.7833333333333333,
+          "loss_upper95": 0.19423893669607462,
+          "win_lower95": 0.7267003655505506
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 194,
+          "win_share": 0.7577319587628866,
+          "loss_upper95": 0.22803137965555886,
+          "win_lower95": 0.701776089308076
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 218,
+          "win_share": 0.8532110091743119,
+          "loss_upper95": 0.1642399178319971,
+          "win_lower95": 0.8078959281992915
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 51,
+          "win_share": 0.6078431372549019,
+          "loss_upper95": 0.11150073323232768,
+          "win_lower95": 0.4830716512438429
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 72,
+          "win_share": 0.7916666666666666,
+          "loss_upper95": 0.08879186781421411,
+          "win_lower95": 0.6974849088085897
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 41,
+          "win_share": 0.6341463414634146,
+          "loss_upper95": 0.08879186781421411,
+          "win_lower95": 0.4938756903870867
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 44,
+          "win_share": 0.9090909090909091,
+          "loss_upper95": 0.03539721805782059,
+          "win_lower95": 0.8039215031874396
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "standard-myopic": {
+          "consistent": true,
+          "strict": false,
+          "informative": 79,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9627893239384198
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 79,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9627893239384198
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 191,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.98443789845606
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": true,
+          "informative": 240,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.987595361949591
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 6,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.6069622310029172
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "stress": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 86,
+          "win_share": 0.5581395348837209,
+          "loss_upper95": 0.1899802834618849,
+          "win_lower95": 0.4637803672325057
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 99,
+          "win_share": 0.5959595959595959,
+          "loss_upper95": 0.19848937586252657,
+          "win_lower95": 0.5084308726193632
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 102,
+          "win_share": 0.5098039215686274,
+          "loss_upper95": 0.24058961490738007,
+          "win_lower95": 0.4241048261006791
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 55,
+          "win_share": 0.5818181818181818,
+          "loss_upper95": 0.12488220826147645,
+          "win_lower95": 0.4620428569873116
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 31,
+          "win_share": 0.5161290322580645,
+          "loss_upper95": 0.08879186781421411,
+          "win_lower95": 0.3565721369616579
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 127,
+          "win_share": 0.4094488188976378,
+          "loss_upper95": 0.34335476374597773,
+          "win_lower95": 0.33593066321800913
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 76,
+          "win_share": 0.631578947368421,
+          "loss_upper95": 0.14687436197080106,
+          "win_lower95": 0.5312577096821123
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 161,
+          "win_share": 0.577639751552795,
+          "loss_upper95": 0.3148808128477878,
+          "win_lower95": 0.5098222978055904
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 161,
+          "win_share": 0.577639751552795,
+          "loss_upper95": 0.3148808128477878,
+          "win_lower95": 0.5098222978055904
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 188,
+          "win_share": 0.46808510638297873,
+          "loss_upper95": 0.44349580098117314,
+          "win_lower95": 0.406270492950935
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 173,
+          "win_share": 0.6936416184971098,
+          "loss_upper95": 0.2530924053281538,
+          "win_lower95": 0.630891677182793
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 128,
+          "win_share": 0.6171875,
+          "loss_upper95": 0.23640988238408367,
+          "win_lower95": 0.5410988046675254
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 122,
+          "win_share": 0.6639344262295082,
+          "loss_upper95": 0.20273184647467768,
+          "win_lower95": 0.5870103817930303
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 31,
+          "win_share": 0.7096774193548387,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.5480955827806315
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 45,
+          "win_share": 0.7111111111111111,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.5804213640481886
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 76,
+          "win_share": 0.42105263157894735,
+          "loss_upper95": 0.215413690273057,
+          "win_lower95": 0.32499115970663284
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 83,
+          "win_share": 0.4457831325301205,
+          "loss_upper95": 0.22383230565149126,
+          "win_lower95": 0.35265237118165615
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 68,
+          "win_share": 0.6470588235294118,
+          "loss_upper95": 0.1293094041885534,
+          "win_lower95": 0.5408590335668704
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 44,
+          "win_share": 0.5227272727272727,
+          "loss_upper95": 0.11597888551279123,
+          "win_lower95": 0.38942815537299225
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 23,
+          "win_share": 0.5217391304347826,
+          "loss_upper95": 0.07012142126586385,
+          "win_lower95": 0.335147647471543
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 113,
+          "win_share": 0.6371681415929203,
+          "loss_upper95": 0.20273184647467768,
+          "win_lower95": 0.5562500649921494
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 58,
+          "win_share": 0.5172413793103449,
+          "loss_upper95": 0.14687436197080106,
+          "win_lower95": 0.4020328118561681
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 110,
+          "win_share": 0.45454545454545453,
+          "loss_upper95": 0.2820684862484504,
+          "win_lower95": 0.37358602032323696
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 110,
+          "win_share": 0.45454545454545453,
+          "loss_upper95": 0.2820684862484504,
+          "win_lower95": 0.37358602032323696
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 156,
+          "win_share": 0.8717948717948718,
+          "loss_upper95": 0.11150073323232768,
+          "win_lower95": 0.8191781929206747
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 209,
+          "win_share": 0.9617224880382775,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.9319961674031791
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 107,
+          "win_share": 0.38317757009345793,
+          "loss_upper95": 0.3067059532409733,
+          "win_lower95": 0.3044174169472893
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 104,
+          "win_share": 0.40384615384615385,
+          "loss_upper95": 0.29030037393775077,
+          "win_lower95": 0.32278445457027183
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 25,
+          "win_share": 0.52,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.34138866342907437
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 36,
+          "win_share": 0.5,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.35332426079492185
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "scan": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 67,
+          "win_share": 0.9253731343283582,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.849475709957763
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 99,
+          "win_share": 0.9292929292929293,
+          "loss_upper95": 0.05074424259612598,
+          "win_lower95": 0.8712953969517276
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 114,
+          "win_share": 0.9210526315789473,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.8662804377519913
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 34,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9156603566493746
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 75,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9608441125278288
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 134,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9778918371773591
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "fixture": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 79,
+          "win_share": 0.9746835443037974,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.9224457728302282
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 107,
+          "win_share": 0.9532710280373832,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.9042613694184718
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 104,
+          "win_share": 0.9423076923076923,
+          "loss_upper95": 0.0457327551980935,
+          "win_lower95": 0.8893107947151111
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 61,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9520760478933926
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 129,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9770448415544873
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 135,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9780537910035135
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "open": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 85,
+          "win_share": 0.7058823529411765,
+          "loss_upper95": 0.13372147180783167,
+          "win_lower95": 0.6140748649756074
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 91,
+          "win_share": 0.8021978021978022,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.720925223776949
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 108,
+          "win_share": 0.9259259259259259,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.8703156161742083
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 39,
+          "win_share": 0.8205128205128205,
+          "loss_upper95": 0.05074424259612598,
+          "win_lower95": 0.6891586329040591
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 61,
+          "win_share": 0.9180327868852459,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.8353521442039988
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 139,
+          "win_share": 0.9856115107913669,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.9554013658551845
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "burst": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 41,
+          "win_share": 0.8048780487804879,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.6753868791155744
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 48,
+          "win_share": 0.8333333333333334,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.7193192656874341
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 105,
+          "win_share": 0.8285714285714286,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.7564622438716484
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": true,
+          "strict": false,
+          "informative": 45,
+          "win_share": 0.9333333333333333,
+          "loss_upper95": 0.0300075429981419,
+          "win_lower95": 0.8366116189004775
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 77,
+          "win_share": 0.922077922077922,
+          "loss_upper95": 0.0457327551980935,
+          "win_lower95": 0.8519925005375089
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 138,
+          "win_share": 0.9637681159420289,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.9253322688561758
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "static": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 66,
+          "win_share": 0.8636363636363636,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.7741044259685361
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 173,
+          "win_share": 0.976878612716763,
+          "loss_upper95": 0.03539721805782059,
+          "win_lower95": 0.9478737364004921
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 188,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9841915402609456
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "shuffled": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 71,
+          "win_share": 0.6901408450704225,
+          "loss_upper95": 0.12043902124714223,
+          "win_lower95": 0.5879273222688772
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 153,
+          "win_share": 0.8954248366013072,
+          "loss_upper95": 0.09338156692386956,
+          "win_lower95": 0.8455062849964816
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 42,
+          "win_share": 0.9761904761904762,
+          "loss_upper95": 0.01839576988627356,
+          "win_lower95": 0.8919623038387878
+        },
+        "standard-random": {
+          "consistent": true,
+          "strict": false,
+          "informative": 183,
+          "win_share": 0.994535519125683,
+          "loss_upper95": 0.01839576988627356,
+          "win_lower95": 0.9743409064017452
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "cold": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 179,
+          "win_share": 0.37988826815642457,
+          "loss_upper95": 0.4868730917665378,
+          "win_lower95": 0.31926269572577115
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 177,
+          "win_share": 0.632768361581921,
+          "loss_upper95": 0.30261164482586755,
+          "win_lower95": 0.5689904613826049
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 151,
+          "win_share": 0.9470198675496688,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.9064386485162217
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": true,
+          "informative": 213,
+          "win_share": 0.9624413145539906,
+          "loss_upper95": 0.05567765523294388,
+          "win_lower95": 0.9332537045402185
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 0,
+          "win_share": null,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": null
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "eclipse": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 43,
+          "win_share": 0.3023255813953488,
+          "loss_upper95": 0.1555798787725755,
+          "win_lower95": 0.18900882145510084
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 45,
+          "win_share": 0.5111111111111111,
+          "loss_upper95": 0.12043902124714223,
+          "win_lower95": 0.37987226098399385
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 50,
+          "win_share": 0.7,
+          "loss_upper95": 0.08879186781421411,
+          "win_lower95": 0.5762670333919175
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 33,
+          "win_share": 0.6363636363636364,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.4784150061371678
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 27,
+          "win_share": 0.48148148148148145,
+          "loss_upper95": 0.084173995712717,
+          "win_lower95": 0.31313871821804484
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 63,
+          "win_share": 0.7142857142857143,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.6063168858004264
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 41,
+          "win_share": 0.7073170731707317,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.5693483568658446
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 170,
+          "win_share": 0.8,
+          "loss_upper95": 0.17285803153806478,
+          "win_lower95": 0.7428053665457752
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 170,
+          "win_share": 0.8,
+          "loss_upper95": 0.17285803153806478,
+          "win_lower95": 0.7428053665457752
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 187,
+          "win_share": 0.7058823529411765,
+          "loss_upper95": 0.26139851933120695,
+          "win_lower95": 0.6461917373437431
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 186,
+          "win_share": 0.8602150537634409,
+          "loss_upper95": 0.13811919173650766,
+          "win_lower95": 0.8113782630337143
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 64,
+          "win_share": 0.296875,
+          "loss_upper95": 0.21962646698447807,
+          "win_lower95": 0.20392751716222768
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 62,
+          "win_share": 0.43548387096774194,
+          "loss_upper95": 0.17715233695362897,
+          "win_lower95": 0.328032004554218
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 15,
+          "win_share": 0.8666666666666667,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.6365582344585978
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 20,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.8608916593317348
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 43,
+          "win_share": 0.7906976744186046,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.6631759804390189
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 66,
+          "win_share": 0.8636363636363636,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.7741044259685361
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 24,
+          "win_share": 0.375,
+          "loss_upper95": 0.08879186781421411,
+          "win_lower95": 0.21156555719702858
+        },
+        "standard-guarded": {
+          "consistent": true,
+          "strict": false,
+          "informative": 32,
+          "win_share": 0.84375,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.6991583057345521
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 23,
+          "win_share": 0.782608695652174,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.596101125125313
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 43,
+          "win_share": 0.32558139534883723,
+          "loss_upper95": 0.15123304977211016,
+          "win_lower95": 0.20875052828971669
+        },
+        "standard-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 58,
+          "win_share": 0.9137931034482759,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.8272495772495791
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 118,
+          "win_share": 0.7457627118644068,
+          "loss_upper95": 0.1555798787725755,
+          "win_lower95": 0.671334359289498
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 118,
+          "win_share": 0.7457627118644068,
+          "loss_upper95": 0.1555798787725755,
+          "win_lower95": 0.671334359289498
+        },
+        "standard-entropy": {
+          "consistent": true,
+          "strict": false,
+          "informative": 152,
+          "win_share": 0.9671052631578947,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.9320835837071078
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": true,
+          "informative": 219,
+          "win_share": 0.9452054794520548,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.9127316787541935
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 65,
+          "win_share": 0.7230769230769231,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.6175070437494443
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 92,
+          "win_share": 0.8043478260869565,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.7238025663568015
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 20,
+          "win_share": 0.9,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.7173814751141392
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 36,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.9201534904801056
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  },
+  "outage": {
+    "gates": {
+      "1": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 11,
+          "win_share": 0.18181818181818182,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.03331921768422984
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 54,
+          "win_share": 0.6666666666666666,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.5467733579156626
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 16,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.8292502770175191
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 14,
+          "win_share": 0.7857142857142857,
+          "loss_upper95": 0.0300075429981419,
+          "win_lower95": 0.5343433878057824
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 22,
+          "win_share": 0.5454545454545454,
+          "loss_upper95": 0.0653578135416617,
+          "win_lower95": 0.3525440815834854
+        },
+        "standard-mean": {
+          "consistent": true,
+          "strict": false,
+          "informative": 27,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.8949807698236557
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 55,
+          "win_share": 0.7818181818181819,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.6705995093310653
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 182,
+          "win_share": 0.7802197802197802,
+          "loss_upper95": 0.19848937586252657,
+          "win_lower95": 0.7237160219578815
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 182,
+          "win_share": 0.7802197802197802,
+          "loss_upper95": 0.19848937586252657,
+          "win_lower95": 0.7237160219578815
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 193,
+          "win_share": 0.7512953367875648,
+          "loss_upper95": 0.23222385328751782,
+          "win_lower95": 0.6948122301640252
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": false,
+          "informative": 215,
+          "win_share": 0.8604651162790697,
+          "loss_upper95": 0.1555798787725755,
+          "win_lower95": 0.8155304493631346
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 22,
+          "win_share": 0.09090909090909091,
+          "loss_upper95": 0.11150073323232768,
+          "win_lower95": 0.016397516313484142
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 47,
+          "win_share": 0.574468085106383,
+          "loss_upper95": 0.11150073323232768,
+          "win_lower95": 0.4442992831902012
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 14,
+          "win_share": 0.6428571428571429,
+          "loss_upper95": 0.040625618499410265,
+          "win_lower95": 0.39041486752991683
+        },
+        "balanced-local": {
+          "consistent": true,
+          "strict": false,
+          "informative": 33,
+          "win_share": 0.9393939393939394,
+          "loss_upper95": 0.02438741456735527,
+          "win_lower95": 0.8212657124025022
+        }
+      },
+      "2": {
+        "targeted-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 34,
+          "win_share": 0.6176470588235294,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.46224786064750734
+        },
+        "targeted-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 54,
+          "win_share": 0.7592592592592593,
+          "loss_upper95": 0.07952522337896006,
+          "win_lower95": 0.6447398339297885
+        },
+        "standard-targeted": {
+          "consistent": false,
+          "strict": false,
+          "informative": 31,
+          "win_share": 0.41935483870967744,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.2688262762232274
+        },
+        "standard-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 3,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.3684031498640387
+        },
+        "standard-balanced": {
+          "consistent": false,
+          "strict": false,
+          "informative": 27,
+          "win_share": 0.5555555555555556,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.38161272347820385
+        },
+        "standard-mean": {
+          "consistent": false,
+          "strict": false,
+          "informative": 33,
+          "win_share": 0.45454545454545453,
+          "loss_upper95": 0.1024854402610671,
+          "win_lower95": 0.3049095797287307
+        },
+        "standard-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 47,
+          "win_share": 0.7446808510638298,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.619398599571408
+        },
+        "standard-myopic": {
+          "consistent": false,
+          "strict": false,
+          "informative": 121,
+          "win_share": 0.7933884297520661,
+          "loss_upper95": 0.13372147180783167,
+          "win_lower95": 0.7235489618365141
+        },
+        "standard-peak": {
+          "consistent": false,
+          "strict": false,
+          "informative": 121,
+          "win_share": 0.7933884297520661,
+          "loss_upper95": 0.13372147180783167,
+          "win_lower95": 0.7235489618365141
+        },
+        "standard-entropy": {
+          "consistent": false,
+          "strict": false,
+          "informative": 174,
+          "win_share": 0.9482758620689655,
+          "loss_upper95": 0.060545675358939954,
+          "win_lower95": 0.9114774180352301
+        },
+        "standard-random": {
+          "consistent": false,
+          "strict": true,
+          "informative": 227,
+          "win_share": 0.9295154185022027,
+          "loss_upper95": 0.09338156692386956,
+          "win_lower95": 0.8949122406971721
+        },
+        "mean-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 36,
+          "win_share": 0.5833333333333334,
+          "loss_upper95": 0.08879186781421411,
+          "win_lower95": 0.43308560759193016
+        },
+        "mean-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 64,
+          "win_share": 0.765625,
+          "loss_upper95": 0.08879186781421411,
+          "win_lower95": 0.66229027609331
+        },
+        "balanced-guarded": {
+          "consistent": false,
+          "strict": false,
+          "informative": 24,
+          "win_share": 0.5,
+          "loss_upper95": 0.07484232206137098,
+          "win_lower95": 0.31942102236108094
+        },
+        "balanced-local": {
+          "consistent": false,
+          "strict": false,
+          "informative": 20,
+          "win_share": 1.0,
+          "loss_upper95": 0.011633876163163248,
+          "win_lower95": 0.8608916593317348
+        }
+      }
+    },
+    "consistent": {
+      "guarded": false,
+      "local": false
+    },
+    "strict": false,
+    "promotion": false
+  }
+}

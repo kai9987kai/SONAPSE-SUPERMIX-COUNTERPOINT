@@ -1,0 +1,187 @@
+{
+  "groups": 10752,
+  "episodes": 21504,
+  "ticks": 3009350,
+  "counts": {
+    "id": 256,
+    "unknown": 256,
+    "chain": 256,
+    "interrupt": 256,
+    "transfer": 256,
+    "cascade": 256,
+    "relay": 256,
+    "rearm": 256,
+    "recovery": 256,
+    "masked": 256,
+    "braid": 256,
+    "burst": 256,
+    "latch": 256,
+    "partial": 256,
+    "mirror": 256,
+    "vacancy": 256,
+    "echo": 256,
+    "splice": 256,
+    "handoff": 256,
+    "orbit": 256,
+    "occlusion": 256,
+    "residue": 256,
+    "crossing": 256,
+    "veto": 256,
+    "shadow": 256,
+    "detour": 256,
+    "curtain": 256,
+    "hinge": 256,
+    "fuse": 256,
+    "phantom": 256,
+    "parcel": 256,
+    "switch": 256,
+    "overwrite": 256,
+    "blank": 256,
+    "dispatch": 256,
+    "interlock": 256,
+    "amend": 256,
+    "unfilled": 256,
+    "ticket": 256,
+    "release": 256,
+    "rewrite": 256,
+    "absent": 256
+  },
+  "distinct": {
+    "prior_entries": 2543360,
+    "fresh_distinct": 30720,
+    "sha256": "05fb76a6c86b1ad602695e128dde5968964e7b1be0bc81972cae29f36e4c707e"
+  },
+  "blocks": {
+    "pilot-history": {
+      "groups": 8704,
+      "episodes": 17408,
+      "ticks": 2159200,
+      "counts": {
+        "id": 256,
+        "unknown": 256,
+        "chain": 256,
+        "interrupt": 256,
+        "transfer": 256,
+        "cascade": 256,
+        "relay": 256,
+        "rearm": 256,
+        "recovery": 256,
+        "masked": 256,
+        "braid": 256,
+        "burst": 256,
+        "latch": 256,
+        "partial": 256,
+        "mirror": 256,
+        "vacancy": 256,
+        "echo": 256,
+        "splice": 256,
+        "handoff": 256,
+        "orbit": 256,
+        "occlusion": 256,
+        "residue": 256,
+        "crossing": 256,
+        "veto": 256,
+        "shadow": 256,
+        "detour": 256,
+        "curtain": 256,
+        "hinge": 256,
+        "fuse": 256,
+        "phantom": 256,
+        "parcel": 256,
+        "switch": 256,
+        "overwrite": 256,
+        "blank": 256
+      },
+      "sha256": "89306795184d79bad128682fee08c10b200f15da1820e55785e1e264c5815fa6",
+      "distinct_jobs": 3072
+    },
+    "pilot-dispatch": {
+      "groups": 256,
+      "episodes": 512,
+      "ticks": 138010,
+      "counts": {
+        "dispatch": 256
+      },
+      "ordered_checks": 256,
+      "distinct_jobs": 768,
+      "sha256": "5938cc0cb972198bbc11f5b1bca57b27cb735ab796ba7489171c8dc6823b2cf2"
+    },
+    "pilot-interlock": {
+      "groups": 256,
+      "episodes": 512,
+      "ticks": 138164,
+      "counts": {
+        "interlock": 256
+      },
+      "ordered_checks": 256,
+      "distinct_jobs": 768,
+      "sha256": "d78b88863d1c5bd5484f204a9d98e4692d580070011c90152a2f215cb793e947"
+    },
+    "pilot-amend": {
+      "groups": 256,
+      "episodes": 512,
+      "ticks": 138214,
+      "counts": {
+        "amend": 256
+      },
+      "ordered_checks": 256,
+      "distinct_jobs": 768,
+      "sha256": "b133ecc385f7113f358e7190c8b7098afa1dc3f01cd90c0b8a36cd217cc56d0c"
+    },
+    "pilot-unfilled": {
+      "groups": 256,
+      "episodes": 512,
+      "ticks": 138052,
+      "counts": {
+        "unfilled": 256
+      },
+      "ordered_checks": 256,
+      "distinct_jobs": 768,
+      "sha256": "f692315bb6028e41e7aad4e161e73267aa86ebe5208d58fbd8067aae423ba13a"
+    },
+    "pilot-ticket": {
+      "groups": 256,
+      "episodes": 512,
+      "ticks": 74272,
+      "counts": {
+        "ticket": 256
+      },
+      "ordered_checks": 256,
+      "distinct_jobs": 512,
+      "sha256": "789b9aefa23515f01113440f9d2eb435463684a06ebb5f4588566b09d856d892"
+    },
+    "pilot-release": {
+      "groups": 256,
+      "episodes": 512,
+      "ticks": 74588,
+      "counts": {
+        "release": 256
+      },
+      "ordered_checks": 256,
+      "distinct_jobs": 512,
+      "sha256": "1d5c186b8c7d946fe1a54b38f744d6204008ef9e93ec516c6ff2c8f45b504a43"
+    },
+    "pilot-rewrite": {
+      "groups": 256,
+      "episodes": 512,
+      "ticks": 74406,
+      "counts": {
+        "rewrite": 256
+      },
+      "ordered_checks": 256,
+      "distinct_jobs": 512,
+      "sha256": "4ae5599940e760def9af83700c6d630910cab1d699768343f9cfef4a51ca861d"
+    },
+    "pilot-absent": {
+      "groups": 256,
+      "episodes": 512,
+      "ticks": 74444,
+      "counts": {
+        "absent": 256
+      },
+      "ordered_checks": 256,
+      "distinct_jobs": 512,
+      "sha256": "33c92e6843967df67c938881209e3f49291f48f99efbf5963f1c19e3d24e2c4f"
+    }
+  }
+}
