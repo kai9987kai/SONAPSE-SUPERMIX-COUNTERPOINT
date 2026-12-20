@@ -87,6 +87,24 @@
         <div class="tableWrap"><table id="repeats"></table></div>
         <p class="note">Each half uses different seeds and cases. The adjusted lower bound accounts for the eight checks against this comparator on this workload type. This extra check leaves the registered result above unchanged.</p>
       </details>
+      <details id="mixture" hidden>
+        <summary>What if only some jobs include inspections?</summary>
+        <p id="mixScope" class="note"></p>
+        <div class="twin">
+          <label>Jobs with at least one check <output id="firstValue" for="firstCheck"></output>
+            <input id="firstCheck" type="range" value="100" min="0" max="100" step="1">
+          </label>
+          <label>Of those, jobs with both checks <output id="secondValue" for="secondCheck"></output>
+            <input id="secondCheck" type="range" value="100" min="0" max="100" step="1">
+          </label>
+        </div>
+        <div class="mixBand" id="mixBand" aria-hidden="true"></div>
+        <p class="note" id="mixShares"></p>
+        <div class="band"><strong id="mixResult" aria-live="polite"></strong>
+          <button type="button" id="exportMix" class="outline">Mix CSV ↓</button></div>
+        <div class="tableWrap"><table id="mixRows" aria-label="Accuracy and seed outcomes on a workload mixture"></table></div>
+        <p class="note">Exploratory estimates. Keep the same devices, questions and delayed jobs. Remove the second check for one inspection or both for none. Apply those proportions to every seed. The sliders leave the official test above unchanged.</p>
+      </details>
     </section>
 
     <section id="inspectSeed" class="surface">

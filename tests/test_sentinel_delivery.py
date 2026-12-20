@@ -168,3 +168,30 @@ class Independent(unittest.TestCase):
         verified = inference(DEV,cfg,ids)
         self.assertEqual(verified["comparisons"],2040)
         self.assertEqual(verified["intervals"],6120)
+
+
+class ReleaseIntegrity(unittest.TestCase):
+    def test_sealed_inventory_rejects_added_missing_and_changed_members(self):
+        from tools.check_sentinel_release import check_archive
+        with TemporaryDirectory() as parent:
+            root = Path(parent)
+            (root/"seeds").mkdir()
+            key = "seeds/0001.gz"
+            raw = b"frozen"
+            (root/"receipt.json").write_text(json.dumps({"sha256":{key:sha256(raw).hexdigest()}}))
+            with self.assertRaisesRegex(ValueError,"archive members"):
+                check_archive(root)
+            (root/key).write_bytes(raw)
+            self.assertEqual(check_archive(root),1)
+            (root/key).write_bytes(b"edited")
+            with self.assertRaisesRegex(ValueError,"digest mismatch"):
+                check_archive(root)
+            (root/key).write_bytes(raw)
+            (root/"seed-extra").write_bytes(raw)
+            with self.assertRaisesRegex(ValueError,"archive members"):
+                check_archive(root)
+
+    def test_reader_checks_run_without_site_packages(self):
+        command = ("from tools.check_sentinel_release import ROOT,check_readers,read\n"
+                   "check_readers(read(ROOT/'configs/freeze-v11.json')['development'])")
+        subprocess.run([sys.executable,"-B","-S","-c",command],cwd=ROOT,check=True)

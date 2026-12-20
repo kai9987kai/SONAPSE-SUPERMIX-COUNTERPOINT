@@ -32,13 +32,15 @@ python -B -u -m tools.sentinel_continuity --run runs/v11 --out build/check-v11/c
 python -B -u -m tools.sentinel_inputs --run runs/v11 --out build/check-v11/inputs.json
 python -B -u -m tools.sentinel_parts --run runs/v11 --out build/check-v11
 python -B -u -m tools.sentinel_mounts --out build/check-v11/placements.bin.gz --workers 2
+python -B -u -m tools.sentinel_field --run runs/v11 --placements build/check-v11/placements.bin.gz --out build/check-v11/field.json --workers 2
+python -B -u -m tools.sentinel_transfer --run runs/v11 --parts build/check-v11/parts.json --out build/check-v11
 python -B -u -m tools.sentinel_limit --run runs/v11 --placements build/check-v11/placements.bin.gz --out build/check-v11/ceiling.json
 python -B -u -m tools.sentinel_robustness --run runs/v11 --out build/check-v11
 python -B -u -m tools.report_sentinel --run runs/v11 --out build/check-v11
 python -B -u -m tools.check_sentinel_plans --out build/check-v11/prepared.json
 ~~~
 
-The placement generator can run before the case scores exist. It uses all four public hypotheses. The ceiling calculation uses sealed scores and compares each installed branch with the stored program IDs. Only the former is independent of those scores. For a development check, replace the run path with `runs/v11-dev` and give `--dev` to the placement generator. The prepared-plan timing check always uses the development devices. Compare its table hashes and counts. Host timings vary.
+The [inspection transfer](docs/v11-transfer-plan.md) integrates the optional checks over each observed job. The field test replays every trusted installation with the portable plan reader, then exercises all public placements on the six timed schedules. Both compare against the sealed deployments. The placement generator can run before the case scores exist. It uses all four public hypotheses. The ceiling calculation uses sealed scores and compares each installed branch with the stored program IDs. Only the former is independent of those scores. For a development check, replace the run path with `runs/v11-dev` and give `--dev` to the placement generator. The prepared-plan timing check always uses the development devices. Compare its table hashes and counts. Host timings vary.
 
 The C99 path requires the local [18-state builds](docs/v2-native.md). The full project includes the pinned Windows ARM64 and x64 builds with their manifests. Run them on a compatible host. The checker verifies source, fixture, program and decoder hashes before starting a native process.
 
@@ -52,8 +54,8 @@ python -B -u -m tools.native_sentinel --run runs/v11 --native runs/v2-x64 --out 
 Open [the comparison](demo/sentinel.html) from the included demo or serve the demo with `python -B -m http.server 8794 --bind 127.0.0.1 --directory demo`. The following commands rebuild the three generated data files locally and compare them with the archive using Node. To view the rebuilt copy, place the other files from `demo` in that directory. Node uses the checked-in reader code when checking a data-only directory.
 
 ~~~sh
-python -B -u -m tools.publish_local_v11 --run runs/v11 --demo build/check-v11/site --limits build/check-v11/ceiling.json --replication build/check-v11/replication.json
-node tools/sentinel_browser_check.cjs runs/v11 build/check-v11/site
+python -B -u -m tools.publish_local_v11 --run runs/v11 --demo build/check-v11/site --limits build/check-v11/ceiling.json --replication build/check-v11/replication.json --parts build/check-v11/parts.json
+node tools/sentinel_browser_check.cjs runs/v11 build/check-v11/site --parts build/check-v11/parts.json
 python -B -m tools.sentinel_case --seed 401001 --suite long --panel pulse --peer guarded --budget 1 --number 557057 --out build/check-v11/first-dispatch
 ~~~
 
@@ -66,6 +68,10 @@ For a regression check on Live, compare the extended engine with the original fi
 ~~~sh
 node tools/sentinel_legacy.cjs tests/fixtures/live-engine-v10.js docs/v11/legacy.json
 ~~~
+
+### Evidence integrity
+
+Use `python -B -S -m tools.check_sentinel_release` on the supplied files. This checks the index against the registered sources, summaries, audits, native traces, examples, viewer and field reader. Include `--full` to rehash every member of both V11 archives, or `--sha256` with a trusted copy of the index digest. File integrity and the recalculation of the results are separate checks. For recalculation use the commands above.
 
 ### Offline copies
 

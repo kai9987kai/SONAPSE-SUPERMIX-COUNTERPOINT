@@ -3,6 +3,7 @@
 An auxiliary analysis on fixed predictions. Does not modify campaign decisions.
 """
 import argparse
+from collections import Counter
 import csv
 import gzip
 from io import StringIO
@@ -55,6 +56,7 @@ def measure(chunk,archived,controllers,lookup,lengths,totals,long):
     initial = first.lengths[:,0]+1 if long else np.zeros(len(chunk),np.int64)
     center = initial+lengths[a]
     start = center+lengths[b]
+    profile = np.zeros(len(chunk),np.uint32)
     for i,t in enumerate(controllers):
         x = first.score(t)[1][:,0,1].astype(np.int64) if long else np.full(len(chunk),-1)
         y,z = lookup[i,a],lookup[i,b]
@@ -69,6 +71,8 @@ def measure(chunk,archived,controllers,lookup,lengths,totals,long):
         joins = [s,p&s,p&q&s,p&q&r&s,q&r&s,~p,p&~q,p&q&~r,p&q&r&~s,
                  (position>=255)&(position<65535)]
         totals[i] += np.array([v.sum() for v in joins],np.int64)
+        profile |= (p&s).astype(np.uint32)<<i
+    return profile
 
 
 def parts(run):
@@ -78,6 +82,7 @@ def parts(run):
     offsets,lengths = inspection_records(controllers)
     scores = read(run/"scores.json.gz")
     counts = {cell:np.zeros((24,len(COLUMNS)),np.int64) for cell in CHECKS}
+    joint = {c:Counter() for c in CHECKS}
     total = 0
     dev = read(run/"start.json")["mode"]=="development"
     for name,columns,n in shard_names(dev):
@@ -90,8 +95,9 @@ def parts(run):
         for start in range(0,n,4096):
             chunk = list(islice(records,4096))
             check(len(chunk)==min(n-start,4096),"incomplete part")
-            measure(chunk,archived[:,start:start+len(chunk)],controllers,offsets,lengths,
-                    counts[cell],cell in SUITES["long"])
+            profiles = measure(chunk,archived[:,start:start+len(chunk)],controllers,offsets,lengths,
+                               counts[cell],cell in SUITES["long"])
+            joint[cell].update(profiles.tolist())
         check(next(records,None) is None,"trailing input")
         total += n
         print("Recomposed",name,n*24,"pair records",flush=True)
@@ -115,7 +121,11 @@ def parts(run):
                                      for a,z in ((1,3),(0,3),(1,2),(2,3))]])
     report = dict(receipt=digest(run/"receipt.json"),checker=digest(Path(__file__)),pairs=total,
                   program_pairs=total*24,reconstructed_members=total*48,columns=list(COLUMNS),
-                  counts={k:v.tolist() for k,v in counts.items()})
+                  counts={k:v.tolist() for k,v in counts.items()},
+                  without_checks={c:[list(x) for x in sorted(v.items())] for c,v in joint.items()})
+    for cell,rows in joint.items():
+        for i,count in enumerate(counts[cell][:,1]):
+            check(sum(v for mask,v in rows.items() if mask & (1<<i))==count,"joint profile mismatch")
     return report,output.getvalue().encode()
 
 

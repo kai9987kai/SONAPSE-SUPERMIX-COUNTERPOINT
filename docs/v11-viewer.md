@@ -11,6 +11,12 @@ Open [Targeted vs Guarded](../demo/sentinel.html) in a current browser. The demo
 5. **Inspect the purchases.** The expandable log shows the terminal answer and remaining hypotheses on each arm's own branch. The device command appears in bold. There are two entries for one replay and four for two. This section loads compressed logs on demand. A browser without gzip decompression can still use the other controls or the export command below.
 6. **Compare individual pairs.** A seed can win the workload yet lose on some histories. Open “Inspect this pair” under either method to pause at the first wrong action. [Prepared examples](../examples/v11/replays/README.md) include both directions whenever present. The displayed tick starts at one. One history can fail before its partner.
 
+## Estimate a different inspection frequency
+
+For a long or short workload expand **What if only some jobs include inspections?** The first slider sets the fraction with at least one check. The second sets the fraction of those jobs with a second check. For example, 60% and 25% assign 40% of the weight to no checks, 45% to one and 15% to two. **Mix CSV** saves that comparison and the three endpoints. **Copy link** preserves the two slider values while this section is open.
+
+The tool uses the original programs and the same delayed jobs throughout. Deleting checks cannot spoil a prior pass because RESET separates the components. For one check keep the first. The same weights apply to all seeds. Calculate each seed’s weighted number of complete pairs, then count positive, zero and negative differences. Averaging separate win counts would give a different answer. The calculation is exact for this hypothetical mix of the observed jobs. It gives no new interval or consistency decision. The two-check endpoint must reproduce the published result. The no-check endpoint is an ablation of these jobs. The separate One job and Two jobs options use different independent samples.
+
 ## Practice separately
 
 “Run continuously” opens [Live](../demo/live.html) with the selected V11 seed, schedule, forecast and comparator. Use **Run** to start. **Finish pair** scores the current stream item. **Pause on first error** stops on the failing tick. Click any tick to inspect each controller's memory and answer. Inspecting an archived or imported example leaves stream scores unchanged. Use **Back to stream** to return.

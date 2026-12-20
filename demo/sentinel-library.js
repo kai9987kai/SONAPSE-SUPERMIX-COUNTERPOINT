@@ -80,3 +80,34 @@ globalThis.SentinelRegistry = function SentinelRegistry(library) {
   }
   return {arms,budgets,first,n,seeds,tables,schedule,reference,row,example,liveHref,activate};
 };
+
+// Keep count differences exact even when both sliders are in use. Each job
+// contributes integer weights out of 10,000 and each seed keeps its own IDs.
+globalThis.SentinelMix = function(programs,rows,left,right) {
+  const pairs = programs[0][2];
+  if (!pairs || !rows.length || !Number.isSafeInteger(10000*pairs*rows.length) ||
+      !programs.every(r=>r.length===3 && r.every(Number.isSafeInteger) &&
+        pairs>=r[0] && r[0]>=r[1] && r[1]>=r[2] && r[2]>=0)) throw Error("Invalid job counts.");
+  const n=programs.length, freq=new Uint32Array(n*n);
+  for (const ids of rows) {
+    const a=ids[left], b=ids[right];
+    if (!programs[a] || !programs[b]) throw Error("Unknown deployment.");
+    freq[n*a+b]++;
+  }
+  const occupied=[];
+  freq.forEach((k,i)=>{ if (k) occupied.push([Math.floor(i/n),i%n,k]); });
+  return (first,second)=>{
+    if (![first,second].every(x=>Number.isInteger(x) && x>=0 && x<=100)) throw Error("Invalid percentage.");
+    const weights=[100*(100-first),first*(100-second),first*second];
+    const scores=programs.map(p=>p[0]*weights[0]+p[1]*weights[1]+p[2]*weights[2]);
+    let a=0,b=0,wins=0,losses=0;
+    for (const [i,j,k] of occupied) {
+      a+=k*scores[i]; b+=k*scores[j];
+      if (scores[i]>scores[j]) wins+=k;
+      else if (scores[i]<scores[j]) losses+=k;
+    }
+    const total=10000*pairs*rows.length;
+    return {weights,first,second,buyer:a/total,peer:b/total,gain:(a-b)/total,
+      wins,ties:rows.length-wins-losses,losses};
+  };
+};

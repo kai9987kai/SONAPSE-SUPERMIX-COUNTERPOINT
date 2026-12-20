@@ -14,7 +14,7 @@ import numpy as np
 
 from challenge import domain
 from challenge.learn import ACCESS,PROBES
-from counterpoint.io import write
+from counterpoint.io import ROOT,write
 from sentinel.storage import old_groups
 from tools.audit_sentinel import (registration,read,digest,check,shard_names,ARMS,COMMON,
                                   SUITES,BUDGETS,CELLS)
@@ -151,7 +151,28 @@ def replications(run,path):
     return dict(draws=metadata["replicates"],sets=metadata["sets"],rows=rows)
 
 
-def bundle(run,demo,limits,replication=None):
+def components(run,path):
+    """Same archived jobs with zero, one or both inspections retained."""
+    doc = read(path)
+    check(doc["receipt"]==digest(run/"receipt.json") and
+          doc["checker"]==digest(ROOT/"tools/sentinel_parts.py"),"unmatched component replay")
+    check(doc["columns"][1:4]==["no_checks","one_check","two_checks"],"wrong component order")
+    official = read(run/"scores.json.gz")
+    result = {}
+    for s in ("long","short"):
+        counts = []
+        for cell in SUITES[s]:
+            rows = np.array(doc["counts"][cell],dtype=np.int64)[:,1:4]
+            check(rows.shape==(24,3) and (rows[:,2]>=0).all() and (np.diff(rows,axis=1)<=0).all()
+                  and (rows<=official[0][cell]["groups"]).all() and (rows[0]==rows[0,2]).all()
+                  and rows[:,2].tolist()==[r[cell]["complete"] for r in official],
+                  "inconsistent component counts for "+cell)
+            counts.append(rows)
+        result[s] = sum(counts).tolist()
+    return result
+
+
+def bundle(run,demo,limits,replication=None,parts=None):
     check(not demo.resolve().is_relative_to(run.resolve()),"keep browser data outside the campaign")
     cfg,ids,_ = registration(run)
     stamp = dict(version=11,receipt=digest(run/"receipt.json"),mode=read(run/"start.json")["mode"])
@@ -165,6 +186,8 @@ def bundle(run,demo,limits,replication=None):
     results = dict(**stamp,**summary(run,cfg,limits))
     if replication:
         results["replication"] = replications(run,replication)
+    if parts:
+        results["components"] = components(run,parts)
     traces = dict(**stamp,logs=questions(run,cfg))
     entries = [("models","CP_MODELS_V11",lab),("data","CP_RESULTS_V11",results),
                ("traces","CP_TRACES_V11",traces)]
@@ -183,7 +206,8 @@ if __name__=="__main__":
     for option in ("run","demo","limits"):
         parser.add_argument("--"+option,type=Path,required=True)
     parser.add_argument("--replication",type=Path,help="Optional replication.json and adjacent CSV")
+    parser.add_argument("--parts",type=Path,help="Optional parts.json for the workload simulator")
     args = parser.parse_args()
     start = perf_counter()
-    bundle(args.run,args.demo,args.limits,args.replication)
+    bundle(args.run,args.demo,args.limits,args.replication,args.parts)
     print("Built local browser files in",round(perf_counter()-start,2),"s")

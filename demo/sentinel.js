@@ -36,6 +36,11 @@ function startSentinel(facts,library) {
   if (![1,2].includes(ui.budget)) ui.budget=1;
   if (!R.seeds.includes(ui.seed)) ui.seed=null;
   $("hold").checked=params.get("hold")==="1";
+  for (const id of ["firstCheck","secondCheck"]) {
+    const value=params.get(id);
+    if (value!==null && /^(100|[1-9]?[0-9])$/.test(value)) $(id).value=value;
+  }
+  $("mixture").open=params.has("firstCheck") && !!facts.components?.[ui.suite];
   const section = () => facts.suites[ui.suite];
   ui.focus = params.get("workload")==="standard" ? "standard" :
              params.get("workload")==="inspected" ? "targeted" : section().focus;
@@ -45,7 +50,9 @@ function startSentinel(facts,library) {
   const scoreboard = (s,p,b) => facts.suites[s].panels[p][b][facts.suites[s].focus+"-guarded"];
   let totals,indices,curve,toastTimer;
   const query = () => new URLSearchParams({suite:ui.suite,panel:ui.panel,budget:ui.budget,
-      seed:ui.seed,peer:ui.peer,hold:$("hold").checked ? 1 : 0,workload:ui.focus==="standard" ? "standard" : "inspected"});
+      seed:ui.seed,peer:ui.peer,hold:$("hold").checked ? 1 : 0,workload:ui.focus==="standard" ? "standard" : "inspected",
+      ...($("mixture").open && !$("mixture").hidden ?
+        {firstCheck:$("firstCheck").value,secondCheck:$("secondCheck").value} : {})});
   const permalink = () => location.href.split(/[?#]/)[0]+"?"+query();
   const notify = text => {
     $("notice").textContent=text; $("notice").hidden=false;
@@ -253,6 +260,49 @@ function startSentinel(facts,library) {
         ". This falls below the 10% requirement on these evenly weighted placements."));
     }
   }
+  function prepareMix() {
+    const mix=$("mixture"), programs=facts.components?.[ui.suite];
+    mix.hidden=!programs;
+    if (mix.hidden) return;
+    const make=globalThis.SentinelMix(programs,indices,R.arms.indexOf(ui.focus),R.arms.indexOf(ui.peer));
+    const source=[make(0,0),make(100,0),make(100,100)], official=current();
+    for (const key of ["gain","wins","ties","losses"]) {
+      if (source[2][key]!==official[key]) throw Error("Two-check replay differs from the published scores.");
+    }
+    $("mixScope").textContent=title(ui.panel)+" · "+labels[ui.suite]+" · "+ui.budget+
+      (ui.budget===1 ? " replay. " : " replays. ")+"Change the inspection frequency with the forecast held fixed.";
+    const headers=["Workload",method(ui.focus),method(ui.peer),"Change (pp)","Wins","Ties","Losses"];
+    const names=["No checks","One check","Two checks","Your mix"];
+    const update=()=>{
+      const sample=make(+$("firstCheck").value,+$("secondCheck").value);
+      $("firstValue").textContent=sample.first+"%";
+      $("secondCheck").disabled=sample.first===0;
+      $("secondValue").textContent=sample.first ? sample.second+"%" : "—";
+      $("mixBand").replaceChildren();
+      for (const w of sample.weights) add($("mixBand"),"span").style.width=w/100+"%";
+      $("mixShares").textContent=sample.weights.map((w,i)=>names[i]+" "+(w/100)+"%").join("   ·   ");
+      $("mixResult").textContent=method(ui.focus)+" vs "+method(ui.peer)+"   "+diff(sample.gain)+" pp";
+      $("mixResult").className=tint(sample.gain);
+      const rows=[...source,sample];
+      $("mixRows").replaceChildren();
+      const head=add(add($("mixRows"),"thead"),"tr");
+      for (const h of headers) add(head,"th",h);
+      const body=add($("mixRows"),"tbody");
+      rows.forEach((r,i)=>{
+        const tr=add(body,"tr","",i===3?"chosen":"");
+        for (const x of [names[i],pct(r.buyer,3),pct(r.peer,3),diff(r.gain),count(r.wins),count(r.ties),count(r.losses)]) {
+          add(tr,"td",x);
+        }
+      });
+      $("exportMix").onclick=()=>csv(filename()+"-mix",[
+        ["suite","panel","budget","buyer","peer","workload","none_pct","one_pct","both_pct",
+          "buyer_rate","peer_rate","gain_pp","wins","ties","losses","receipt"],
+        ...rows.map((r,i)=>[ui.suite,ui.panel,ui.budget,ui.focus,ui.peer,names[i],...r.weights.map(w=>w/100),
+          r.buyer,r.peer,100*r.gain,r.wins,r.ties,r.losses,facts.receipt])]);
+    };
+    $("firstCheck").oninput=$("secondCheck").oninput=update;
+    update();
+  }
   function seedPair(seed,budget=ui.budget) {
     const row=budget===ui.budget ? indices[seed-R.first] : R.row(ui.panel,seed,budget);
     return [ui.focus,ui.peer].map(arm=>row[R.arms.indexOf(arm)]);
@@ -358,7 +408,7 @@ function startSentinel(facts,library) {
     }
   }
   function render(keep=false) {
-    filters(); comparison(); replication(); scores();
+    filters(); comparison(); replication(); scores(); prepareMix();
     for (const b of $("jump").children) b.disabled=!R.seeds.some(s=>sign(s)===+b.value);
     inspect((keep || $("hold").checked) && ui.seed!==null ? ui.seed : (R.seeds.find(s=>sign(s)!==0) || R.first));
   }
@@ -384,6 +434,11 @@ function startSentinel(facts,library) {
     if (b) { ui.budget=+b.value; render(); }
   };
   $("purchases").ontoggle=showPurchases;
+  const syncMix=()=>{
+    try { history.replaceState(null,"",permalink()); } catch { /* Local file URLs can be read-only. */ }
+  };
+  $("mixture").ontoggle=syncMix;
+  $("firstCheck").onchange=$("secondCheck").onchange=syncMix;
   $("copy").onclick=async()=>{
     try { await navigator.clipboard.writeText(permalink()); notify("Comparison link copied"); }
     catch { window.prompt("Copy the comparison link",permalink()); }

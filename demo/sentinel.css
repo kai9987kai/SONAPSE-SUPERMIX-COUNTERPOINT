@@ -153,3 +153,14 @@ footer { padding:4px 0 30px; font-size:.85rem; }
 .traj strong { margin:2px 0; font-size:1.025rem; }
 .traj small { font-size:.76rem; }
 @media (max-width:740px) { .traj { grid-template-columns:1fr 1fr; } }
+
+#mixture input { accent-color:var(--teal); padding:0; height:24px; margin:8px 0 0; cursor:pointer; }
+#mixture input:disabled { cursor:default; }
+#mixture output { float:right; font-variant-numeric:tabular-nums; color:var(--teal); margin-left:6px; }
+.mixBand { display:flex; height:10px; border-radius:5px; overflow:hidden; margin-top:12px; }
+.mixBand span { background:#bcc9c8; }
+.mixBand span:nth-child(2) { background:var(--indigo); }
+.mixBand span:nth-child(3) { background:var(--teal); }
+#mixShares { margin-top:6px; }
+#mixRows { font-variant-numeric:tabular-nums; }
+#mixResult { font-size:1.08rem; }

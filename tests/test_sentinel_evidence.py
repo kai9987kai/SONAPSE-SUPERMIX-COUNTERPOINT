@@ -193,3 +193,66 @@ class Analysis(unittest.TestCase):
             brute = max(sum(max(sum(final(m) for m in model.outcomes(branch)[b]) for b in choices[1])
                             for branch in model.outcomes(model.top)[a]) for a in choices[0])
             self.assertEqual(upper.relaxed(model.top,choices[:2],support)[0],brute)
+
+
+class Supplemental(unittest.TestCase):
+    def test_reader_rejects_a_changed_public_result(self):
+        from tools.sentinel_field import replay
+        from tools.sentinel_mounts import simulate
+        mounted = simulate(27007)
+        values,_,low,high,nodes = replay((DEV,27007,mounted))
+        self.assertEqual(len(values),36)
+        self.assertTrue(0<low<=high and nodes>=60)
+        changed = bytearray(mounted)
+        changed[3] = (changed[3]+1)%24
+        with self.assertRaisesRegex(ValueError,"counterfactual reader"):
+            replay((DEV,27007,changed))
+
+    def test_composition_all_script_pairs(self):
+        from tools.sentinel_transfer import BANKS,agreements,matches,script
+        raw = (DEV/"tables.bin").read_bytes()
+        models = [decode(raw[i:i+476]) for i in range(0,len(raw),476)]
+        hits = agreements(models)
+        for j,bank in enumerate(BANKS):
+            words = [script(bank,i) for i in range(32)]
+            i = next(k for k,n in enumerate(hits[j]) if 0<n<32)
+            # Identical checks precede both histories. A single shared pass suffices.
+            total = sum(matches(models[i],x+y) for x in words for y in words)
+            self.assertEqual(total,hits[j,i]**2)
+        broken = [list(row) for row in models[0]]
+        broken[1][12] = (1,0)
+        with self.assertRaisesRegex(ValueError,"unreliable reset"):
+            agreements([broken,*models[1:]])
+
+    def test_transfer_matches_uncompressed_primary_scores(self):
+        from tools.sentinel_parts import parts
+        from tools.sentinel_transfer import BANKS,agreements,study
+        from tools.publish_local_v11 import components
+        import json
+        doc,_ = parts(DEV)
+        with TemporaryDirectory() as d:
+            p = Path(d)/"parts.json"
+            p.write_text(json.dumps(doc))
+            short = components(DEV,p)["short"]
+            self.assertEqual(short[0],[1024]*3)
+            self.assertTrue(all(a>=b>=c for a,b,c in short))
+            doc["counts"]["dispatch"][0][3] -= 1
+            p.write_text(json.dumps(doc))
+            with self.assertRaisesRegex(ValueError,"inconsistent component"):
+                components(DEV,p)
+            doc["counts"]["dispatch"][0][3] += 1
+        raw = (DEV/"tables.bin").read_bytes()
+        hits = agreements([decode(raw[i:i+476]) for i in range(0,len(raw),476)])
+        ids = np.fromfile(DEV/"ids.bin",np.uint8).reshape(-1,17,4,10)
+        rows = study(ids,doc,hits,32)
+        self.assertEqual(len(rows),48)
+        for row in rows:
+            rate = hits[BANKS.index(row["bank"])]/32
+            panel = list(COMMON).index(row["panel"])
+            code = ids[:,panel,row["budget"]-1]
+            totals = np.array([sum(doc["counts"][c][i][1] for c in SUITES[row["suite"]])
+                               for i in range(24)])*rate*rate
+            delta = totals[code[:,0]]-totals[code[:,ARMS.index(row["peer"])]]
+            self.assertEqual(row["gain"],delta.mean()/1024)
+            self.assertEqual(row["wins"],int((delta>0).sum()))
+            self.assertEqual(row["losses"],int((delta<0).sum()))
