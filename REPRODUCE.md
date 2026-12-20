@@ -119,6 +119,18 @@ node tools/paired_live_check.cjs runs/pooled build/check-paired/demo build/check
 
 The [paired diagnostics](docs/pooled-diagnostics.md) use the same joint draws for both inspection settings. The [additional sensitivity analysis](docs/pooled-stability-plan.md) recalculates wins, ties and losses in each of those draws before checking the five device and family criteria. The sensitivity, placement and binomial checks use the pinned SciPy version. The buyer checker recalculates charges and decisions from packed purchase records. The interval checker uses sorted byte vectors and an independent binomial inversion. Both native builds must reproduce the aggregate scores, individual action decisions and error offsets, with identical trace digests. The paired playback check reads every deployment and paid question. It verifies all 4,608 outcome tables against individual archived outcomes and reruns all 24 controllers on every example with and without checks. The field reader follows every recorded answer and every supported hypothetical branch. The adapter check uses both schedules on the entire pilot and the two endpoint devices of every held-out block. The draw checker rebuilds the complete joint draw matrix and checks all 256 intervals. The [compact reader](READ-EVIDENCE.md) reconstructs archived counts and decisions, checks the placement bounds and can recompute the [inspection-rate analysis](docs/pooled-mixture-plan.md) from the saved matrix. For offline use, see the [Pooled plan](READ-PLANS.md).
 
+### Extract a matched case
+
+Use the full project for archive access. These commands compare the bundled exports with the study and replay every CSV row in the same player as the browser. Omit `--verify` and choose a fresh directory to save another pair. Omit both `--out` and `--verify` to print a summary. For an independent receipt check pass the expected digest with `--sha256`.
+
+~~~sh
+python -B -S -m tools.pooled_case --seed 801005 --panel pulse --budget 2 --family parcel --pair 129 --verify --out examples/v11/paired/parcel-129
+python -B -S -m tools.pooled_case --seed 866536 --panel blackout --budget 1 --buyer pooled --peer local --family phantom --pair 32768 --verify --out examples/v11/paired/phantom-32768
+node tools/paired_case_check.cjs
+~~~
+
+The CLI uses one-based pair numbers. The [viewer instructions](docs/v11-viewer.md#open-any-of-the-262144-matched-pairs) describe the files. The Node check accepts one or more custom locked export folders as arguments. Choose the production receipt for those exports. The Live data in this checkout come from that study.
+
 ### Evidence integrity
 
 The standalone certificate command checks both supplied archives. It replays every conditional upper bound using integer arithmetic, including the rational coverage and win-share limits on the original Pulse jobs. It reads the aggregate count and placement files. It needs no solver and no new evaluation. The [installation sensitivity](docs/pooled-sensitivity.md) reader takes the same files plus the installed IDs. The second orientation checker needs NumPy and SciPy. It matches the installed branches from the controller bytes assigned by ID, then checks the smallest change and the previous step separately.

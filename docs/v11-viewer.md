@@ -72,3 +72,21 @@ Use **Run this device in Live** in [Matched jobs](../demo/paired.html) for a con
 For a specific job, expand **Inspect the paid questions and replay a matched job**. Select the version and tick. Choose **Open this tick in Live**. For example, on [device 801005, tick 130](../demo/live.html?study=paired&buyer=targeted&length=double&archive=paired&inspect=parcel&pattern=7&checks=2&tick=130#v11=801005,2,guarded,pulse) Guarded misses the first inspection of pair 129 and Targeted succeeds. The same device and pair pass without checks. Use the controlled-comparison link in the footer to return to the matched job. Switching schedules starts a fresh practice stream.
 
 Follow-up exports retain the study receipt, schedule and buyer. The Live format keeps the chosen buyer in the `targeted` table slot and identifies it in `workload`, for example `paired-pooled`. To reopen a saved pair choose the same buyer and schedule from Matched jobs, then import the JSON in Live. The reader validates the recorded device, budget, controller bytes and receipt before replay. The [transfer check](pooled/live.json) compared all 1,835,008 assignments with the archive and followed 160 sample transfers on both versions of the jobs.
+
+### Open any of the 262,144 matched pairs
+
+The browser includes 949 examples. In the full project, choose any seed from 801001 through 866536, an original family and a pair number from 1 through 32768. This example uses only the Python standard library.
+
+~~~sh
+python -B -S -m tools.pooled_case --seed 801005 --panel pulse --budget 2 --family parcel --pair 129 --out build/parcel-129
+~~~
+
+Use `parcel`, `switch`, `overwrite` or `blank` for two jobs. Choose `curtain`, `hinge`, `fuse` or `phantom` for a single job. Add `--panel blackout` in place of `--panel pulse` for the other schedule. Use `--budget 1` for the first two purchases. The defaults compare Targeted with Guarded. See `--help` for the full list.
+
+Open the Live link in `record.json` relative to the project root, then use **Open pair JSON** for either `original.json` or `inspected.json`. The player starts at the first error, or the last tick if neither program missed. You can also read `steps.csv` one member at a time. Each row gives the input event, states before and after, and action for the reference and both programs. All displayed ticks start at 1. The file includes full histories even after a miss.
+
+The record includes only the paid prefix for each buyer. Physical input numbers identify device sockets. Actions in the archived `setup.json` use the public reference channel. The three CPT1 files use the same canonical scoring coordinates as the Live histories. Use a [prepared plan](../READ-PLANS.md) for a physical deployment.
+
+[Parcel 129](../examples/v11/paired/parcel-129/record.json) records the inspection that separated Targeted and Guarded. In [Phantom 32768](../examples/v11/paired/phantom-32768/record.json), Pooled and Local miss at tick 125 on the original and tick 9 after the checks are inserted. These individual outcomes do not determine the aggregate result.
+
+For a byte comparison rerun the command with `--verify`. The tool checks each file it reads against the supplied study receipt. To pin the receipt too, give `--sha256` with a trusted digest. Use the [full verification commands](../REPRODUCE.md#extract-a-matched-case) to check both shipped exports and their Live traces.

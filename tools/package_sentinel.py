@@ -40,7 +40,8 @@ COMPACT = ("READ-EVIDENCE.md","VERDICT-v11.md","PROTOCOL-v11.md","configs/freeze
            "runs/v11/inputs.json","runs/v11/scores.json.gz",
            *(f"runs/v11/{suite}-{report}" for suite in ("long","short","double","single")
              for report in ("decision.json","contrast.json.gz")))
-PARTS = {"evidence":("COUNTERPOINT-v11-evidence/","-evidence",(*COMPACT,"docs/v11","docs/pooled","examples/v11/replays")),
+PARTS = {"evidence":("COUNTERPOINT-v11-evidence/","-evidence",(*COMPACT,"docs/v11","docs/pooled",
+                                                              "examples/v11/replays","examples/v11/paired")),
          "reader":("COUNTERPOINT-v11-reader/","-reader",READERS),
          "demo":("COUNTERPOINT-v11/","-demo",("demo",)),
          "full":("SONAPSE-SUPERMIX-COUNTERPOINT/","",())}

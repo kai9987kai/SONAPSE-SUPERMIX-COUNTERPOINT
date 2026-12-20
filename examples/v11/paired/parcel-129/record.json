@@ -1,0 +1,303 @@
+{
+  "format": "counterpoint.paired.case.v1",
+  "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+  "mode": "locked",
+  "seed": 801005,
+  "panel": "pulse",
+  "budget": 2,
+  "buyer": "targeted",
+  "peer": "guarded",
+  "pair": 129,
+  "family": "parcel",
+  "checked": "dispatch",
+  "setup_answers": 72,
+  "buyers": {
+    "targeted": {
+      "program": 21,
+      "paid": [
+        {
+          "coordinate": [
+            15,
+            6,
+            1
+          ],
+          "physical": [
+            0,
+            3,
+            4,
+            6,
+            10
+          ],
+          "word": [
+            "SET_A0",
+            "SET_B1",
+            "ARM",
+            "SWAP",
+            "QUERY_B"
+          ],
+          "answer": "RIGHT",
+          "remaining": 480
+        },
+        {
+          "coordinate": [
+            13,
+            5,
+            2
+          ],
+          "physical": [
+            3,
+            4,
+            5,
+            0,
+            7,
+            9
+          ],
+          "word": [
+            "SET_B1",
+            "ARM",
+            "CANCEL",
+            "SET_A0",
+            "FLIP_A",
+            "QUERY_A"
+          ],
+          "answer": "LEFT",
+          "remaining": 220
+        },
+        {
+          "coordinate": [
+            12,
+            5,
+            1
+          ],
+          "physical": [
+            2,
+            4,
+            5,
+            10
+          ],
+          "word": [
+            "SET_B0",
+            "ARM",
+            "CANCEL",
+            "QUERY_B"
+          ],
+          "answer": "UNKNOWN",
+          "remaining": 80
+        },
+        {
+          "coordinate": [
+            12,
+            8,
+            2
+          ],
+          "physical": [
+            2,
+            4,
+            8,
+            0,
+            7,
+            9
+          ],
+          "word": [
+            "SET_B0",
+            "ARM",
+            "IDLE",
+            "SET_A0",
+            "FLIP_A",
+            "QUERY_A"
+          ],
+          "answer": "LEFT",
+          "remaining": 28
+        }
+      ]
+    },
+    "guarded": {
+      "program": 2,
+      "paid": [
+        {
+          "coordinate": [
+            15,
+            6,
+            1
+          ],
+          "physical": [
+            0,
+            3,
+            4,
+            6,
+            10
+          ],
+          "word": [
+            "SET_A0",
+            "SET_B1",
+            "ARM",
+            "SWAP",
+            "QUERY_B"
+          ],
+          "answer": "RIGHT",
+          "remaining": 480
+        },
+        {
+          "coordinate": [
+            13,
+            5,
+            2
+          ],
+          "physical": [
+            3,
+            4,
+            5,
+            0,
+            7,
+            9
+          ],
+          "word": [
+            "SET_B1",
+            "ARM",
+            "CANCEL",
+            "SET_A0",
+            "FLIP_A",
+            "QUERY_A"
+          ],
+          "answer": "LEFT",
+          "remaining": 220
+        },
+        {
+          "coordinate": [
+            7,
+            6,
+            2
+          ],
+          "physical": [
+            1,
+            2,
+            6,
+            0,
+            7,
+            9
+          ],
+          "word": [
+            "SET_A1",
+            "SET_B0",
+            "SWAP",
+            "SET_A0",
+            "FLIP_A",
+            "QUERY_A"
+          ],
+          "answer": "LEFT",
+          "remaining": 160
+        },
+        {
+          "coordinate": [
+            12,
+            8,
+            2
+          ],
+          "physical": [
+            2,
+            4,
+            8,
+            0,
+            7,
+            9
+          ],
+          "word": [
+            "SET_B0",
+            "ARM",
+            "IDLE",
+            "SET_A0",
+            "FLIP_A",
+            "QUERY_A"
+          ],
+          "answer": "LEFT",
+          "remaining": 56
+        }
+      ]
+    }
+  },
+  "actions": [
+    "WAIT",
+    "LEFT",
+    "RIGHT",
+    "UNKNOWN"
+  ],
+  "events": [
+    "SET_A0",
+    "SET_A1",
+    "SET_B0",
+    "SET_B1",
+    "ARM",
+    "CANCEL",
+    "SWAP",
+    "FLIP_A",
+    "IDLE",
+    "QUERY_A",
+    "QUERY_B",
+    "QUERY_XOR",
+    "RESET"
+  ],
+  "live": "demo/live.html?study=paired&buyer=targeted&length=double#v11=801005,2,guarded,pulse",
+  "versions": {
+    "original": {
+      "cell": "parcel",
+      "ticks": 249,
+      "first_errors": {
+        "reference": [
+          null,
+          null
+        ],
+        "targeted": [
+          null,
+          null
+        ],
+        "guarded": [
+          null,
+          null
+        ]
+      },
+      "open_at": 249
+    },
+    "inspected": {
+      "cell": "dispatch",
+      "ticks": 271,
+      "first_errors": {
+        "reference": [
+          null,
+          null
+        ],
+        "targeted": [
+          null,
+          null
+        ],
+        "guarded": [
+          130,
+          130
+        ]
+      },
+      "open_at": 130
+    }
+  },
+  "questions": "Physical input bytes and recorded device answers. Names denote socket labels.",
+  "tables": "Canonical scoring coordinates, for use with the two saved job versions.",
+  "source": {
+    "start.json": "0cf781c724c6795194a291188e28b9d853a9a5e2061c8c4a3531c4c2659bce22",
+    "setup.json": "26a6e87dc52a91991d7faaaad678df63fca6c071d24a1de4079b770f080216e6",
+    "training.json": "47cae4d90d667ffe5dcab591581f99e867ac83075e7f01fff211f37615990dd0",
+    "ids.bin": "280eda2d546279363b16dd1c1bd6b7ed0f084b578b65b70d3d6c33fddbee46d9",
+    "tables.bin": "bfccc811ee7a80fb1b56d58e04205f8c8c6a7e2902683c8b00c45a9cb4645642",
+    "answers/801001.bin.gz": "608e74b8cbea0ab83bcbdb5f4ce3c36d2a887c1e49208f59fb0525aa5307714f",
+    "inputs/parcel.json.gz": "3aa26b9bd9eacc011b976f4ee84f6ea036504b49e9ef33fc6f18231fbcbc8b9f",
+    "cases/parcel.bin.gz": "c33766978653e97a9c3f38f063ea2c93822354634fa840723a144aaace6aa5ec",
+    "inputs/dispatch.json.gz": "13709db2d8639c9f5553d5aabfc18c718a71f750ebf6f0d1ca35d2700a031066",
+    "cases/dispatch.bin.gz": "88347547acc350262845bb27e377a703e1d1d4745e544da5dcbc3d6d9e69a4c2"
+  },
+  "sha256": {
+    "reference.cpt": "b806ea5c62f0a0ec99959a78a62cccf562bdcb5e7e2ed1c26e2fb09c0f1d8e8a",
+    "targeted.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "guarded.cpt": "e0eb123fb83e99a4a4bc1238a0b9b5d73f9778d60ac50761e3b7eb0f1ebd52f9",
+    "setup.json": "26a6e87dc52a91991d7faaaad678df63fca6c071d24a1de4079b770f080216e6",
+    "original.json": "38872b2ba73d13c75cc1398c24e2e69e5316495608f86631fd5594e379c332d6",
+    "inspected.json": "c19d64e3afcda1926b7056ab6f86256cf1e8d772758e5a37793152ba77ce5104",
+    "steps.csv": "b56dd7ff25b1e30037dff2289f6b2c80fcd3123cd368df4b3f4b828d1a3ac031"
+  }
+}

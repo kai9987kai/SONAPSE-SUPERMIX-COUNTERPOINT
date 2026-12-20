@@ -13,6 +13,8 @@ Look for **two** decisions. Targeted expects two inspections on the long and sho
 
 ## Follow the same job on both sides
 
+Two complete exports are included. In [Parcel 129](examples/v11/paired/parcel-129/record.json) Guarded misses an inspection. In [Phantom 32768](examples/v11/paired/phantom-32768/record.json) Pooled and Local fail at the same step. Each folder has a `steps.csv` file with both versions of the job, the recorded purchase prefix and setup, and three scoring tables. Reopen `original.json` and `inspected.json` in the separate demo using the matched Live page named in the record. The full project also has a reader for extracting other cases.
+
 The [separate follow-up](PROTOCOL-pooled.md) uses 65,536 new seeds. Look for Pooled on the original job, then Targeted with both inspections. Keep the same buyer across both conditions with `--buyer`. The [paired effects](docs/pooled/effects.csv) give the gain with checks minus the gain without them. Positive means adding the checks favored the buyer relative to the comparator. [All 256 contrasts](docs/pooled/comparisons.csv) include failed criteria.
 
 ~~~sh

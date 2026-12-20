@@ -149,6 +149,16 @@ def check_readers(development):
     require(old["cases"]==55144 and old["generated"]==1416,"legacy coverage")
 
 
+def check_matched_exports(run,stamp):
+    from tools.pooled_case import extract,persist
+    cases = ((801005,"pulse",2,"targeted","guarded","parcel",129),
+             (866536,"blackout",1,"pooled","local","phantom",32768))
+    for args in cases:
+        folder = ROOT/"examples/v11/paired"/f"{args[-2]}-{args[-1]}"
+        persist(extract(run,*args,pin=stamp),folder,verify=True)
+    return len(cases)
+
+
 def check_followup():
     """Check the independent follow-up and keep its receipt and decisions distinct."""
     from tools.pooled_summary import summarize as paired_summary
@@ -312,6 +322,7 @@ def check_followup():
             "paired native architectures disagree")
     return dict(receipt=stamp,registered=len(freeze["files"]),members=count,seeds=paired["seeds"],
                 pairs=paired["pairs"],variants=paired["variants"],checks=paired["checks"],
+                exports=check_matched_exports(run,stamp),
                 deployments=buyers["deployments"],steps_per_build=steps,overlap=paired["overlap"])
 
 
@@ -335,7 +346,8 @@ def index():
     paired = check_followup()
     paths = set()
     for pattern in ("docs/pooled*","docs/pooled/*","tools/*pooled*.py",
-                    "tools/paired_browser_check.cjs","tools/paired_traces_check.cjs","tools/paired_rates_check.cjs","tools/paired_live_check.cjs",
+                    "tools/paired_browser_check.cjs","tools/paired_traces_check.cjs","tools/paired_rates_check.cjs",
+                    "tools/paired_live_check.cjs","tools/paired_case_check.cjs",
                     "tests/test_pooled*.py","prepared_pooled.py","targeted_replay.py","runs/pooled-mixture.bin.gz",
                     "configs/freeze-pooled.json","configs/pooled*.json","PROTOCOL-pooled.md",
                     "demo/paired*","REPRODUCE.md","README.md","docs/v11-*","docs/v11/*","examples/v11/**/*","tools/*sentinel*.py",

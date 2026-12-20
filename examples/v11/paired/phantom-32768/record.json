@@ -1,0 +1,211 @@
+{
+  "format": "counterpoint.paired.case.v1",
+  "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+  "mode": "locked",
+  "seed": 866536,
+  "panel": "blackout",
+  "budget": 1,
+  "buyer": "pooled",
+  "peer": "local",
+  "pair": 32768,
+  "family": "phantom",
+  "checked": "absent",
+  "setup_answers": 72,
+  "buyers": {
+    "pooled": {
+      "program": 11,
+      "paid": [
+        {
+          "coordinate": [
+            17,
+            8,
+            2
+          ],
+          "physical": [
+            1,
+            3,
+            4,
+            8,
+            0,
+            7,
+            9
+          ],
+          "word": [
+            "SET_A1",
+            "SET_B1",
+            "ARM",
+            "IDLE",
+            "SET_A0",
+            "FLIP_A",
+            "QUERY_A"
+          ],
+          "answer": "LEFT",
+          "remaining": 360
+        },
+        {
+          "coordinate": [
+            16,
+            4,
+            1
+          ],
+          "physical": [
+            1,
+            2,
+            4,
+            4,
+            10
+          ],
+          "word": [
+            "SET_A1",
+            "SET_B0",
+            "ARM",
+            "ARM",
+            "QUERY_B"
+          ],
+          "answer": "LEFT",
+          "remaining": 220
+        }
+      ]
+    },
+    "local": {
+      "program": 11,
+      "paid": [
+        {
+          "coordinate": [
+            17,
+            8,
+            2
+          ],
+          "physical": [
+            1,
+            3,
+            4,
+            8,
+            0,
+            7,
+            9
+          ],
+          "word": [
+            "SET_A1",
+            "SET_B1",
+            "ARM",
+            "IDLE",
+            "SET_A0",
+            "FLIP_A",
+            "QUERY_A"
+          ],
+          "answer": "LEFT",
+          "remaining": 360
+        },
+        {
+          "coordinate": [
+            16,
+            4,
+            1
+          ],
+          "physical": [
+            1,
+            2,
+            4,
+            4,
+            10
+          ],
+          "word": [
+            "SET_A1",
+            "SET_B0",
+            "ARM",
+            "ARM",
+            "QUERY_B"
+          ],
+          "answer": "LEFT",
+          "remaining": 220
+        }
+      ]
+    }
+  },
+  "actions": [
+    "WAIT",
+    "LEFT",
+    "RIGHT",
+    "UNKNOWN"
+  ],
+  "events": [
+    "SET_A0",
+    "SET_A1",
+    "SET_B0",
+    "SET_B1",
+    "ARM",
+    "CANCEL",
+    "SWAP",
+    "FLIP_A",
+    "IDLE",
+    "QUERY_A",
+    "QUERY_B",
+    "QUERY_XOR",
+    "RESET"
+  ],
+  "live": "demo/live.html?study=paired&buyer=pooled&length=single#v11=866536,1,local,blackout",
+  "versions": {
+    "original": {
+      "cell": "phantom",
+      "ticks": 125,
+      "first_errors": {
+        "reference": [
+          null,
+          null
+        ],
+        "pooled": [
+          125,
+          125
+        ],
+        "local": [
+          125,
+          125
+        ]
+      },
+      "open_at": 125
+    },
+    "inspected": {
+      "cell": "absent",
+      "ticks": 147,
+      "first_errors": {
+        "reference": [
+          null,
+          null
+        ],
+        "pooled": [
+          9,
+          9
+        ],
+        "local": [
+          9,
+          9
+        ]
+      },
+      "open_at": 9
+    }
+  },
+  "questions": "Physical input bytes and recorded device answers. Names denote socket labels.",
+  "tables": "Canonical scoring coordinates, for use with the two saved job versions.",
+  "source": {
+    "start.json": "0cf781c724c6795194a291188e28b9d853a9a5e2061c8c4a3531c4c2659bce22",
+    "setup.json": "26a6e87dc52a91991d7faaaad678df63fca6c071d24a1de4079b770f080216e6",
+    "training.json": "47cae4d90d667ffe5dcab591581f99e867ac83075e7f01fff211f37615990dd0",
+    "ids.bin": "280eda2d546279363b16dd1c1bd6b7ed0f084b578b65b70d3d6c33fddbee46d9",
+    "tables.bin": "bfccc811ee7a80fb1b56d58e04205f8c8c6a7e2902683c8b00c45a9cb4645642",
+    "answers/866281.bin.gz": "2587c5ef2f46d5ffc298381bed120e00fbd10a6c6c5318b15933c07b0bf1f274",
+    "inputs/phantom.json.gz": "ac1535207bcdba51076c170833b8d08b4f88beacbb41082ae3955477b42a3c36",
+    "cases/phantom.bin.gz": "ca6c5461ef5027b43e4f3639f2d0e12673c7111a628180e0e43489de4409d5d9",
+    "inputs/absent.json.gz": "b002ca340dbea976616530ba139df2bde9ad10e4a4402442c4d187942c976d14",
+    "cases/absent.bin.gz": "69afb342b10b26b334cc5e3cff9e13342f4830349d264faa2253290e8baaed31"
+  },
+  "sha256": {
+    "reference.cpt": "b806ea5c62f0a0ec99959a78a62cccf562bdcb5e7e2ed1c26e2fb09c0f1d8e8a",
+    "pooled.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "local.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "setup.json": "26a6e87dc52a91991d7faaaad678df63fca6c071d24a1de4079b770f080216e6",
+    "original.json": "cae58aecebfa9a53c4ae4422b02cc4d17d64b230991f0c95800f9dbb9f207c70",
+    "inspected.json": "46d1717e6f577dc9a5b9b8748f357bb32eeb4df545e278ae1cfed88961f8ccb5",
+    "steps.csv": "ad857c553947010e09ef07d3cd7541a3b2d4550f32e6836fedaa903d5d48cff4"
+  }
+}
