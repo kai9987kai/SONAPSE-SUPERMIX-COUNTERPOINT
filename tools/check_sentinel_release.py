@@ -160,9 +160,9 @@ def check_followup():
             header["files"]==freeze["files"] and
             header["config"]==read(ROOT/"configs/pooled.json")["locked"],"wrong follow-up registration")
     count = len(read(run/"receipt.json")["sha256"])
-    paired = paired_summary(run,stamp)
+    paired = paired_summary(run,stamp,with_overlap=True)
     require(paired["seeds"]==65536 and paired["pairs"]==262144 and paired["variants"]==524288
-            and paired["comparisons"]==256,"follow-up coverage")
+            and paired["comparisons"]==256 and len(paired["overlap"])==20,"follow-up coverage")
     def report(name,tool="audit_pooled",field="checker"):
         doc = read(reports/(name+".json"))
         require(doc["receipt"]==stamp,"wrong follow-up in "+name)
@@ -205,6 +205,8 @@ def check_followup():
         require(set(record["budgets"])=={"1","2"} and len(record["shared_workload_plan"])==3 and
                 all(len(row["tests"])==15 for group in record["simultaneous"].values()
                     for row in group.values()),"incomplete bound calculation")
+    from tools.pooled_certificates import audit as verify_upper_bounds
+    require(read(reports/"certificates.json")==verify_upper_bounds(),"conditional certificates differ")
     field = report("field","pooled_field")
     pin(ROOT/"prepared_pooled.py",field["reader"])
     pin(ROOT/"tools/audit_pooled.py",field["audit"])
@@ -216,6 +218,12 @@ def check_followup():
     require(js["data"]==effects["viewer"] and js["receipt"]==stamp and js["views"]==80
             and js["seed_comparisons"]==5242880 and js["deployments"]==buyers["deployments"]
             and js["seed_csv_rows"]==131072 and js["mixtures"]==8080,"paired browser coverage")
+    require(js["format"]=="counterpoint.paired.browser.v2" and js["device_gaps"]==10485760 and
+            js["profile_rows"]==65536 and len(js["joint"])==10,"device profile coverage")
+    for record in paired["overlap"]:
+        counts = js["joint"][record["buyer"]+"-"+record["peer"]][int(record["workload"]=="inspected")]
+        fields = ("all_tied","win_only","loss_only","mixed","won_every","lost_every")
+        require([record["all_eight"][key] for key in fields]==counts,"device profile mismatch")
     playback = read(reports/"traces.json")
     pin(ROOT/"tools/paired_traces_check.cjs",playback["checker"])
     pin(ROOT/"demo/paired-replay.js",playback["reader"])
@@ -244,7 +252,7 @@ def check_followup():
             "paired native architectures disagree")
     return dict(receipt=stamp,registered=len(freeze["files"]),members=count,seeds=paired["seeds"],
                 pairs=paired["pairs"],variants=paired["variants"],checks=paired["checks"],
-                deployments=buyers["deployments"],steps_per_build=steps)
+                deployments=buyers["deployments"],steps_per_build=steps,overlap=paired["overlap"])
 
 
 def index():
@@ -272,6 +280,7 @@ def index():
                     "demo/paired*","REPRODUCE.md","README.md","docs/v11-*","docs/v11/*","examples/v11/**/*","tools/*sentinel*.py",
                     "tools/*sentinel*.cjs","tools/publish_local_v11.py","demo/sentinel*",
                     "demo/live*","demo/*.html","tests/test_sentinel*.py","runs/v11-*.json",
+                    "runs/v11-placements.bin.gz","runs/pooled-placements.bin.gz",
                     "configs/freeze-v11.json","READ-PLANS.md","READ-EVIDENCE.md","VERDICT-v11.md","requirements-v11.txt"):
         paths.update(p for p in ROOT.glob(pattern) if p.is_file() and p!=INDEX)
     require(ROOT/"VERDICT-v11.md" in paths,"missing verdict")

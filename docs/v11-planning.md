@@ -114,3 +114,31 @@ Under these assumptions, of the eight original comparisons against Guarded, at m
 The same [follow-up analysis](../tools/pooled_opportunity.py) adds a shared-plan check. A buyer must choose a single observation tree before it learns whether the job has inspections. Keep the same four legal paid answers, exact Guarded protections and first surviving predictor maximum. Start with the necessary conditions on both inspected lengths and both replay budgets against Guarded. Then add the same conditions against Local, first on checked jobs only and finally on the originals too. In each case ask whether the buyer can also avoid losing **average** complete pairs against Guarded at all four original checkpoints. This last condition is weaker than the consistency gate.
 
 Each of the four new columns is the equal average of the integer gains in the four original families. Suppose an integer certificate has upper sum U below zero and puts total weight A on these four columns. For any policy satisfying the other necessary conditions, every other term has nonnegative contribution. The smallest original mean gain is therefore at most U divided by A, by the number of public menus and by the column scale of 80 times the family size. The [report](pooled/bounds.json) saves numerator and denominator in `worst_original_gain_upper` when the checked constraints are open and this bound is negative. A small [worked test](../tests/test_pooled_evidence.py) has a known one-point loss. This bound concerns the worst of four comparisons. It does not predict the outcome of a particular device or tell us which job will lose.
+
+### Checking the bounds from controller bytes
+
+The [standalone verifier](../tools/pooled_certificates.py) runs with standard Python. It reads the reference controller and the four placement rows for each menu. It derives the possible terminal responses over all 24 leading wirings from the controller bytes. An answer partitions those 24 hypotheses, including the ones outside the drawing. On each supported branch the predictor selects the earliest surviving leader in V5 order. At checkpoints two and four the verifier records the deployed program in canonical command order. Its search composes child maps only across branches of a **single** shared question. It allows repeated probes and an uninformative split, so an exclusion still applies to the more restrictive live menu.
+
+For the joint limits it additionally discards plans that lose an exact Guarded recovery on any supported branch at the same checkpoint. It checks that Guarded preserved the exact Local deployments and that the archived proposed maps are reachable. The [certificate record](pooled/certificates.json) contains 120 checked upper bounds for the main study and 132 for the matched follow-up, plus the results of expanding the actual policies on every orientation. This check verifies the upper witnesses. It does not claim every open case is attainable. Both studies supplied their own sealed per-program complete counts and menu records. The full purchase audits check the archived controls separately.
+
+#### An easier problem for the buyer on Pulse 2
+
+Drop the one-replay and exact protections entirely. Hold a set of public menus and the job scores fixed. Tell the planner the scores, allow a different adaptive strategy on every menu and average uniformly over the four possible hidden orientations of each menu. Group the possible strategies for each menu by their win and loss counts `(w,l)` against Guarded. Write `d = w+l`. The following two bounds use only those small integer counts. There are `n` menus.
+
+* To win at least 80% of changes in expectation requires the sum of `w−4l` to be nonnegative. For any nonnegative `h`, maximize `d+h(w−4l)` on each menu, sum and divide by `4n`. Taking the smallest value over zero and the nonnegative breakpoints of these lines gives an upper bound on the fraction that can change.
+* For any slope `p`, sum the menu maxima of `w−pd` to obtain `M(p)`. This sum is nonnegative because choosing Guarded itself gives zero. At 10% or more changes in expectation, the share of wins is at most `p+10 M(p)/(4n)`. The verifier tests rational intersections and the two endpoints. Both bounds permit randomized choices.
+
+For each length the first calculation gives `6235/196608` (3.171%) on the main menus and `23785/786432` (3.024%) on the follow-up. The second gives `39003/65536` (59.514%) and `154857/262144` (59.073%). Both are incompatible with jointly attaining 10% changes and 80% wins on those expected counts. In the [follow-up](pooled/results.md) the installed Pooled buyer changed 917 of 65,536 devices on each original Pulse 2 comparison.
+
+#### Could random placements get lucky?
+
+This separate thought experiment assumes **independent uniform orientations**, including independence from the planner's random choices. Keep the public menus, scores and strategy fixed before the placements. Include all within-device branches on paid answers. For a sampled set to pass coverage and share, total wins minus losses must be at least `t = ceil(3 ceil(n/10) / 5)`. For a rational `x > 1`, the chance that this happens is bounded above by
+
+~~~text
+x^(-t) times the product over menus of
+max over (w,l) of [w x + l/x + 4 − w − l] / 4.
+~~~
+
+Each factor bounds the mean of `x` raised to that device's signed outcome. Independence lets us multiply those bounds. On success the corresponding power of the total is at least `x^t`. The checker verifies the inequality with integer products after a numerical search supplies a candidate fraction. With `x = 85/78` the bound is at most 10⁻¹² in the first study. With `95/87` it is at most 10⁻⁵² on the fresh menus. Each bound concerns one original length at two replays. The two lengths share placements. Do not multiply their bounds together.
+
+These calculations are conditional on the observed menus, jobs, predictor and allowed interface. They describe the specified random placement model. They are neither measured frequencies nor a claim of independence for the particular deterministic seed generator. Choosing strategies after learning hidden placements, obtaining more information or changing the pilot assumptions can invalidate the argument. They do not bound other workloads.

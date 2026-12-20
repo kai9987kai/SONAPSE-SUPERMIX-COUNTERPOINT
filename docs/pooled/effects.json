@@ -1,0 +1,2939 @@
+{
+  "format": "counterpoint.paired.effects.v1",
+  "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+  "mode": "locked",
+  "decisions": {
+    "inspected": {
+      "guarded": {
+        "passed": 8,
+        "strict": 0,
+        "positive": 8,
+        "required": 8
+      },
+      "local": {
+        "passed": 8,
+        "strict": 0,
+        "positive": 8,
+        "required": 8
+      }
+    },
+    "original": {
+      "guarded": {
+        "passed": 5,
+        "strict": 0,
+        "positive": 8,
+        "required": 8
+      },
+      "local": {
+        "passed": 8,
+        "strict": 0,
+        "positive": 8,
+        "required": 8
+      }
+    }
+  },
+  "plan": "1c304dcb7dff790a2b287921781a26ff491d32a76af5349c8ed1926912c4215f",
+  "tool": "722453ccbfa1fc3a4ef4e72ea949897dd01225534a36aa088b106dda72a2767d",
+  "analysis": "e5c2c93f6d84a0de30c636ae3ad0271cc705ba314247a5b957f6999f3dcc898e",
+  "draws": 20000,
+  "profiles": 178,
+  "job_profiles": [
+    1955,
+    311,
+    85,
+    5284,
+    3807,
+    347,
+    109,
+    17097
+  ],
+  "comparisons": 256,
+  "effects": [
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "targeted",
+      "peer": "guarded",
+      "without": 0.001047629863023758,
+      "with_checks": 0.00047604157589375973,
+      "effect": -0.0005715882871299982,
+      "low": -0.0006313335878076031,
+      "high": -0.0005115557461977005,
+      "buyer_penalty": 0.017132694483734667,
+      "peer_penalty": 0.01656110619660467,
+      "different_programs": 7040,
+      "improved_gap": 3796,
+      "unchanged_gap": 58496,
+      "reduced_gap": 3244,
+      "movement": [
+        [
+          5023,
+          0,
+          0
+        ],
+        [
+          0,
+          58496,
+          0
+        ],
+        [
+          901,
+          0,
+          1116
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "targeted",
+      "peer": "local",
+      "without": 0.0027448697946965694,
+      "with_checks": 0.0012539718300104141,
+      "effect": -0.0014908979646861553,
+      "low": -0.0016590619838098065,
+      "high": -0.0013220848311902955,
+      "buyer_penalty": 0.017132694483734667,
+      "peer_penalty": 0.015641796519048512,
+      "different_programs": 14929,
+      "improved_gap": 3215,
+      "unchanged_gap": 50607,
+      "reduced_gap": 11714,
+      "movement": [
+        [
+          12912,
+          0,
+          0
+        ],
+        [
+          0,
+          50607,
+          0
+        ],
+        [
+          901,
+          0,
+          1116
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "pooled",
+      "peer": "guarded",
+      "without": 0.003230817732401192,
+      "with_checks": -0.0001360874157398939,
+      "effect": -0.003366905148141086,
+      "low": -0.0035298358736326916,
+      "high": -0.0032051452028099446,
+      "buyer_penalty": 0.019928011344745755,
+      "peer_penalty": 0.01656110619660467,
+      "different_programs": 14736,
+      "improved_gap": 4143,
+      "unchanged_gap": 50800,
+      "reduced_gap": 10593,
+      "movement": [
+        [
+          6152,
+          0,
+          5949
+        ],
+        [
+          0,
+          50800,
+          0
+        ],
+        [
+          440,
+          0,
+          2195
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "pooled",
+      "peer": "local",
+      "without": 0.004928057664074004,
+      "with_checks": 0.0006418428383767605,
+      "effect": -0.004286214825697243,
+      "low": -0.00445688416948542,
+      "high": -0.004117624840000644,
+      "buyer_penalty": 0.019928011344745755,
+      "peer_penalty": 0.015641796519048512,
+      "different_programs": 16841,
+      "improved_gap": 3250,
+      "unchanged_gap": 48695,
+      "reduced_gap": 13591,
+      "movement": [
+        [
+          8257,
+          0,
+          6261
+        ],
+        [
+          0,
+          48695,
+          0
+        ],
+        [
+          440,
+          0,
+          1883
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "standard",
+      "peer": "guarded",
+      "without": 0.002366421860642731,
+      "with_checks": -0.00030575902201235294,
+      "effect": -0.002672180882655084,
+      "low": -0.002830485790036619,
+      "high": -0.002514547895407304,
+      "buyer_penalty": 0.019233287079259753,
+      "peer_penalty": 0.01656110619660467,
+      "different_programs": 12580,
+      "improved_gap": 3542,
+      "unchanged_gap": 52956,
+      "reduced_gap": 9038,
+      "movement": [
+        [
+          4341,
+          0,
+          6244
+        ],
+        [
+          0,
+          52956,
+          0
+        ],
+        [
+          297,
+          0,
+          1698
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "standard",
+      "peer": "local",
+      "without": 0.004063661792315543,
+      "with_checks": 0.00047217123210430145,
+      "effect": -0.0035914905602112412,
+      "low": -0.003757147761643864,
+      "high": -0.003429076771135442,
+      "buyer_penalty": 0.019233287079259753,
+      "peer_penalty": 0.015641796519048512,
+      "different_programs": 14685,
+      "improved_gap": 2649,
+      "unchanged_gap": 50851,
+      "reduced_gap": 12036,
+      "movement": [
+        [
+          6446,
+          0,
+          6556
+        ],
+        [
+          0,
+          50851,
+          0
+        ],
+        [
+          297,
+          0,
+          1386
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "mean",
+      "peer": "guarded",
+      "without": 0.0018755255732685328,
+      "with_checks": 0.0006947345100343227,
+      "effect": -0.00118079106323421,
+      "low": -0.0012850992323365062,
+      "high": -0.0010753900540294125,
+      "buyer_penalty": 0.01774189725983888,
+      "peer_penalty": 0.01656110619660467,
+      "different_programs": 12836,
+      "improved_gap": 6555,
+      "unchanged_gap": 52700,
+      "reduced_gap": 6281,
+      "movement": [
+        [
+          7818,
+          0,
+          313
+        ],
+        [
+          0,
+          52700,
+          0
+        ],
+        [
+          1177,
+          0,
+          3528
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "mean",
+      "peer": "local",
+      "without": 0.0035727655049413443,
+      "with_checks": 0.0014726647641509771,
+      "effect": -0.002100100740790367,
+      "low": -0.002296160697005689,
+      "high": -0.0019041658233618364,
+      "buyer_penalty": 0.01774189725983888,
+      "peer_penalty": 0.015641796519048512,
+      "different_programs": 20725,
+      "improved_gap": 5974,
+      "unchanged_gap": 44811,
+      "reduced_gap": 14751,
+      "movement": [
+        [
+          15707,
+          0,
+          313
+        ],
+        [
+          0,
+          44811,
+          0
+        ],
+        [
+          1177,
+          0,
+          3528
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "balanced",
+      "peer": "guarded",
+      "without": 0.002602249849587679,
+      "with_checks": -0.0005011141765862703,
+      "effect": -0.0031033640261739492,
+      "low": -0.0032905727915931494,
+      "high": -0.002920033995178528,
+      "buyer_penalty": 0.01966447022277862,
+      "peer_penalty": 0.01656110619660467,
+      "different_programs": 14786,
+      "improved_gap": 5339,
+      "unchanged_gap": 50750,
+      "reduced_gap": 9447,
+      "movement": [
+        [
+          4529,
+          0,
+          5803
+        ],
+        [
+          0,
+          50750,
+          0
+        ],
+        [
+          0,
+          0,
+          4454
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "balanced",
+      "peer": "local",
+      "without": 0.00429948978126049,
+      "with_checks": 0.00027681607753038406,
+      "effect": -0.004022673703730106,
+      "low": -0.004173622198868543,
+      "high": -0.0038745514146285133,
+      "buyer_penalty": 0.01966447022277862,
+      "peer_penalty": 0.015641796519048512,
+      "different_programs": 11519,
+      "improved_gap": 1760,
+      "unchanged_gap": 54017,
+      "reduced_gap": 9759,
+      "movement": [
+        [
+          3948,
+          0,
+          6115
+        ],
+        [
+          0,
+          54017,
+          0
+        ],
+        [
+          0,
+          0,
+          1456
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "targeted",
+      "peer": "guarded",
+      "without": -0.0013504386879503727,
+      "with_checks": 0.0010484980884939432,
+      "effect": 0.002398936776444316,
+      "low": 0.0022424959286581727,
+      "high": 0.0025582271395251156,
+      "buyer_penalty": 0.01021304214373231,
+      "peer_penalty": 0.012611978920176625,
+      "different_programs": 7315,
+      "improved_gap": 6194,
+      "unchanged_gap": 58221,
+      "reduced_gap": 1121,
+      "movement": [
+        [
+          1121,
+          0,
+          0
+        ],
+        [
+          0,
+          58221,
+          0
+        ],
+        [
+          6194,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "targeted",
+      "peer": "local",
+      "without": 0.1247758895624429,
+      "with_checks": 0.12327105668373406,
+      "effect": -0.0015048328787088394,
+      "low": -0.0017231854231795295,
+      "high": -0.0012917778076371178,
+      "buyer_penalty": 0.01021304214373231,
+      "peer_penalty": 0.00870820926502347,
+      "different_programs": 14111,
+      "improved_gap": 8158,
+      "unchanged_gap": 51425,
+      "reduced_gap": 5953,
+      "movement": [
+        [
+          12098,
+          0,
+          2013
+        ],
+        [
+          0,
+          51425,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "pooled",
+      "peer": "guarded",
+      "without": 0.0002784975804388523,
+      "with_checks": 1.6970792785286903e-05,
+      "effect": -0.0002615267876535654,
+      "low": -0.0002940892212791368,
+      "high": -0.0002303927845787257,
+      "buyer_penalty": 0.01287350570783019,
+      "peer_penalty": 0.012611978920176625,
+      "different_programs": 917,
+      "improved_gap": 203,
+      "unchanged_gap": 64619,
+      "reduced_gap": 714,
+      "movement": [
+        [
+          348,
+          0,
+          366
+        ],
+        [
+          0,
+          64619,
+          0
+        ],
+        [
+          0,
+          0,
+          203
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "pooled",
+      "peer": "local",
+      "without": 0.12640482583083212,
+      "with_checks": 0.1222395293880254,
+      "effect": -0.004165296442806721,
+      "low": -0.004471747335628606,
+      "high": -0.0038581050524953754,
+      "buyer_penalty": 0.01287350570783019,
+      "peer_penalty": 0.00870820926502347,
+      "different_programs": 20221,
+      "improved_gap": 8188,
+      "unchanged_gap": 45315,
+      "reduced_gap": 12033,
+      "movement": [
+        [
+          11291,
+          0,
+          8900
+        ],
+        [
+          0,
+          45315,
+          0
+        ],
+        [
+          0,
+          0,
+          30
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "standard",
+      "peer": "guarded",
+      "without": 0.0003003233578056097,
+      "with_checks": 3.435136750340462e-05,
+      "effect": -0.0002659719903022051,
+      "low": -0.00029514498019125315,
+      "high": -0.0002381403319304809,
+      "buyer_penalty": 0.01287795091047883,
+      "peer_penalty": 0.012611978920176625,
+      "different_programs": 616,
+      "improved_gap": 0,
+      "unchanged_gap": 64920,
+      "reduced_gap": 616,
+      "movement": [
+        [
+          324,
+          0,
+          292
+        ],
+        [
+          0,
+          64920,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "standard",
+      "peer": "local",
+      "without": 0.12642665160819888,
+      "with_checks": 0.12225690996274352,
+      "effect": -0.00416974164545536,
+      "low": -0.00447799390531145,
+      "high": -0.0038627547153737398,
+      "buyer_penalty": 0.01287795091047883,
+      "peer_penalty": 0.00870820926502347,
+      "different_programs": 20051,
+      "improved_gap": 8158,
+      "unchanged_gap": 45485,
+      "reduced_gap": 11893,
+      "movement": [
+        [
+          11301,
+          0,
+          8750
+        ],
+        [
+          0,
+          45485,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "mean",
+      "peer": "guarded",
+      "without": -0.0020869337022304535,
+      "with_checks": 0.001332813873887062,
+      "effect": 0.0034197475761175156,
+      "low": 0.003222741367062554,
+      "high": 0.0036196452681906523,
+      "buyer_penalty": 0.00919223134405911,
+      "peer_penalty": 0.012611978920176625,
+      "different_programs": 9362,
+      "improved_gap": 8207,
+      "unchanged_gap": 56174,
+      "reduced_gap": 1155,
+      "movement": [
+        [
+          1155,
+          0,
+          0
+        ],
+        [
+          0,
+          56174,
+          0
+        ],
+        [
+          8207,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "mean",
+      "peer": "local",
+      "without": 0.12403939454816282,
+      "with_checks": 0.12355537246912718,
+      "effect": -0.00048402207903563976,
+      "low": -0.0006803610856877639,
+      "high": -0.0002928420843090862,
+      "buyer_penalty": 0.00919223134405911,
+      "peer_penalty": 0.00870820926502347,
+      "different_programs": 12132,
+      "improved_gap": 8158,
+      "unchanged_gap": 53404,
+      "reduced_gap": 3974,
+      "movement": [
+        [
+          12132,
+          0,
+          0
+        ],
+        [
+          0,
+          53404,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "balanced",
+      "peer": "guarded",
+      "without": -0.038628184353001416,
+      "with_checks": -0.040822292445227504,
+      "effect": -0.002194108092226088,
+      "low": -0.002291414773208089,
+      "high": -0.0020973190548829734,
+      "buyer_penalty": 0.014806087012402713,
+      "peer_penalty": 0.012611978920176625,
+      "different_programs": 2979,
+      "improved_gap": 293,
+      "unchanged_gap": 62557,
+      "reduced_gap": 2686,
+      "movement": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          62557,
+          0
+        ],
+        [
+          293,
+          0,
+          2686
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "balanced",
+      "peer": "local",
+      "without": 0.08749814389739186,
+      "with_checks": 0.08140026615001261,
+      "effect": -0.006097877747379243,
+      "low": -0.006422895003925078,
+      "high": -0.005772504952619784,
+      "buyer_penalty": 0.014806087012402713,
+      "peer_penalty": 0.00870820926502347,
+      "different_programs": 19184,
+      "improved_gap": 5472,
+      "unchanged_gap": 46352,
+      "reduced_gap": 13712,
+      "movement": [
+        [
+          8291,
+          0,
+          10893
+        ],
+        [
+          0,
+          46352,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "targeted",
+      "peer": "guarded",
+      "without": -0.0012995580909773707,
+      "with_checks": 0.000895910314284265,
+      "effect": 0.0021954684052616358,
+      "low": 0.0020411470613908023,
+      "high": 0.0023520960239693522,
+      "buyer_penalty": 0.013535705395042896,
+      "peer_penalty": 0.015731173800304532,
+      "different_programs": 12274,
+      "improved_gap": 7127,
+      "unchanged_gap": 53262,
+      "reduced_gap": 5147,
+      "movement": [
+        [
+          6046,
+          0,
+          0
+        ],
+        [
+          0,
+          53262,
+          0
+        ],
+        [
+          5730,
+          0,
+          498
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "targeted",
+      "peer": "local",
+      "without": 0.001852948684245348,
+      "with_checks": 0.0009628677507862449,
+      "effect": -0.0008900809334591031,
+      "low": -0.001035030698403716,
+      "high": -0.0007415411702822894,
+      "buyer_penalty": 0.013535705395042896,
+      "peer_penalty": 0.012645624461583793,
+      "different_programs": 15812,
+      "improved_gap": 5039,
+      "unchanged_gap": 49724,
+      "reduced_gap": 10773,
+      "movement": [
+        [
+          10270,
+          0,
+          696
+        ],
+        [
+          0,
+          49724,
+          0
+        ],
+        [
+          2983,
+          0,
+          1863
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "pooled",
+      "peer": "guarded",
+      "without": 0.0008985232561826706,
+      "with_checks": 5.9723854064941406e-05,
+      "effect": -0.0008387994021177292,
+      "low": -0.0009029803914017975,
+      "high": -0.0007760579232126474,
+      "buyer_penalty": 0.01656997320242226,
+      "peer_penalty": 0.015731173800304532,
+      "different_programs": 6836,
+      "improved_gap": 1868,
+      "unchanged_gap": 58700,
+      "reduced_gap": 4968,
+      "movement": [
+        [
+          3832,
+          0,
+          1720
+        ],
+        [
+          0,
+          58700,
+          0
+        ],
+        [
+          59,
+          0,
+          1225
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "pooled",
+      "peer": "local",
+      "without": 0.004051030031405389,
+      "with_checks": 0.00012668129056692123,
+      "effect": -0.003924348740838468,
+      "low": -0.004091381185571663,
+      "high": -0.003761985423625447,
+      "buyer_penalty": 0.01656997320242226,
+      "peer_penalty": 0.012645624461583793,
+      "different_programs": 14451,
+      "improved_gap": 1588,
+      "unchanged_gap": 51085,
+      "reduced_gap": 12863,
+      "movement": [
+        [
+          6885,
+          0,
+          6562
+        ],
+        [
+          0,
+          51085,
+          0
+        ],
+        [
+          59,
+          0,
+          945
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "standard",
+      "peer": "guarded",
+      "without": 0.0008152811788022518,
+      "with_checks": 4.2105792090296745e-05,
+      "effect": -0.0007731753867119551,
+      "low": -0.0008204198238672689,
+      "high": -0.0007266228349180892,
+      "buyer_penalty": 0.016504349187016487,
+      "peer_penalty": 0.015731173800304532,
+      "different_programs": 3329,
+      "improved_gap": 899,
+      "unchanged_gap": 62207,
+      "reduced_gap": 2430,
+      "movement": [
+        [
+          2251,
+          0,
+          1078
+        ],
+        [
+          0,
+          62207,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "standard",
+      "peer": "local",
+      "without": 0.0039677879540249705,
+      "with_checks": 0.00010906322859227657,
+      "effect": -0.003858724725432694,
+      "low": -0.0040225084230769426,
+      "high": -0.0036990827094996346,
+      "buyer_penalty": 0.016504349187016487,
+      "peer_penalty": 0.012645624461583793,
+      "different_programs": 12269,
+      "improved_gap": 899,
+      "unchanged_gap": 53267,
+      "reduced_gap": 11370,
+      "movement": [
+        [
+          6349,
+          0,
+          5214
+        ],
+        [
+          0,
+          53267,
+          0
+        ],
+        [
+          0,
+          0,
+          706
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "mean",
+      "peer": "guarded",
+      "without": -0.0028320448473095894,
+      "with_checks": 0.0008085025474429131,
+      "effect": 0.0036405473947525024,
+      "low": 0.003461445661378093,
+      "high": 0.0038210572878597305,
+      "buyer_penalty": 0.01209062640555203,
+      "peer_penalty": 0.015731173800304532,
+      "different_programs": 16083,
+      "improved_gap": 11868,
+      "unchanged_gap": 49453,
+      "reduced_gap": 4215,
+      "movement": [
+        [
+          5778,
+          0,
+          0
+        ],
+        [
+          0,
+          49453,
+          0
+        ],
+        [
+          6901,
+          0,
+          3404
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "mean",
+      "peer": "local",
+      "without": 0.00032046192791312933,
+      "with_checks": 0.0008754599839448929,
+      "effect": 0.0005549980560317636,
+      "low": 0.0004063042986672372,
+      "high": 0.0007060247095068917,
+      "buyer_penalty": 0.01209062640555203,
+      "peer_penalty": 0.012645624461583793,
+      "different_programs": 18822,
+      "improved_gap": 10486,
+      "unchanged_gap": 46714,
+      "reduced_gap": 8336,
+      "movement": [
+        [
+          9193,
+          0,
+          0
+        ],
+        [
+          0,
+          46714,
+          0
+        ],
+        [
+          4870,
+          0,
+          4759
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "balanced",
+      "peer": "guarded",
+      "without": 0.0008063864661380649,
+      "with_checks": -0.00027489103376865387,
+      "effect": -0.0010812774999067187,
+      "low": -0.0011524055502377451,
+      "high": -0.001010134699754417,
+      "buyer_penalty": 0.01681245130021125,
+      "peer_penalty": 0.015731173800304532,
+      "different_programs": 5811,
+      "improved_gap": 2033,
+      "unchanged_gap": 59725,
+      "reduced_gap": 3778,
+      "movement": [
+        [
+          2058,
+          0,
+          1720
+        ],
+        [
+          0,
+          59725,
+          0
+        ],
+        [
+          0,
+          0,
+          2033
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "balanced",
+      "peer": "local",
+      "without": 0.003958893241360784,
+      "with_checks": -0.00020793359726667404,
+      "effect": -0.004166826838627458,
+      "low": -0.004331699278554879,
+      "high": -0.004003344601369463,
+      "buyer_penalty": 0.01681245130021125,
+      "peer_penalty": 0.012645624461583793,
+      "different_programs": 9979,
+      "improved_gap": 0,
+      "unchanged_gap": 55557,
+      "reduced_gap": 9979,
+      "movement": [
+        [
+          3417,
+          0,
+          6562
+        ],
+        [
+          0,
+          55557,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "targeted",
+      "peer": "guarded",
+      "without": 0.02353495836723596,
+      "with_checks": 0.022258450742810965,
+      "effect": -0.001276507624424994,
+      "low": -0.001424696936737746,
+      "high": -0.0011267550522461533,
+      "buyer_penalty": 0.012123054824769497,
+      "peer_penalty": 0.010846547200344503,
+      "different_programs": 9011,
+      "improved_gap": 3630,
+      "unchanged_gap": 56525,
+      "reduced_gap": 5381,
+      "movement": [
+        [
+          8112,
+          0,
+          0
+        ],
+        [
+          0,
+          56525,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "targeted",
+      "peer": "local",
+      "without": 0.12694182805716991,
+      "with_checks": 0.12673840078059584,
+      "effect": -0.00020342727657407522,
+      "low": -0.0004039906751131639,
+      "high": -6.1612692661583425e-06,
+      "buyer_penalty": 0.012123054824769497,
+      "peer_penalty": 0.011919627548195422,
+      "different_programs": 15680,
+      "improved_gap": 9210,
+      "unchanged_gap": 49856,
+      "reduced_gap": 6470,
+      "movement": [
+        [
+          13401,
+          0,
+          1380
+        ],
+        [
+          0,
+          49856,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "pooled",
+      "peer": "guarded",
+      "without": 0.021048821043223143,
+      "with_checks": 0.02298304089345038,
+      "effect": 0.0019342198502272367,
+      "low": 0.0018324515229323878,
+      "high": 0.0020368374302051962,
+      "buyer_penalty": 0.008912327350117266,
+      "peer_penalty": 0.010846547200344503,
+      "different_programs": 6829,
+      "improved_gap": 4753,
+      "unchanged_gap": 58707,
+      "reduced_gap": 2076,
+      "movement": [
+        [
+          5530,
+          0,
+          73
+        ],
+        [
+          0,
+          58707,
+          0
+        ],
+        [
+          0,
+          0,
+          1226
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "pooled",
+      "peer": "local",
+      "without": 0.1244556907331571,
+      "with_checks": 0.12746299093123525,
+      "effect": 0.0030073001980781555,
+      "low": 0.0028787397634005172,
+      "high": 0.0031356823223177344,
+      "buyer_penalty": 0.008912327350117266,
+      "peer_penalty": 0.011919627548195422,
+      "different_programs": 12340,
+      "improved_gap": 8999,
+      "unchanged_gap": 53196,
+      "reduced_gap": 3341,
+      "movement": [
+        [
+          8758,
+          0,
+          2718
+        ],
+        [
+          0,
+          53196,
+          0
+        ],
+        [
+          0,
+          0,
+          864
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "standard",
+      "peer": "guarded",
+      "without": 0.01272035634610802,
+      "with_checks": 0.01402266533114016,
+      "effect": 0.0013023089850321412,
+      "low": 0.0012117572012357413,
+      "high": 0.0013923138991231098,
+      "buyer_penalty": 0.009544238215312362,
+      "peer_penalty": 0.010846547200344503,
+      "different_programs": 5827,
+      "improved_gap": 3794,
+      "unchanged_gap": 59709,
+      "reduced_gap": 2033,
+      "movement": [
+        [
+          4928,
+          0,
+          0
+        ],
+        [
+          0,
+          59709,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "standard",
+      "peer": "local",
+      "without": 0.11612722603604198,
+      "with_checks": 0.11850261536892503,
+      "effect": 0.00237538933288306,
+      "low": 0.002237637501093559,
+      "high": 0.002513433323474601,
+      "buyer_penalty": 0.009544238215312362,
+      "peer_penalty": 0.011919627548195422,
+      "different_programs": 12332,
+      "improved_gap": 8712,
+      "unchanged_gap": 53204,
+      "reduced_gap": 3620,
+      "movement": [
+        [
+          9400,
+          0,
+          2033
+        ],
+        [
+          0,
+          53204,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "mean",
+      "peer": "guarded",
+      "without": 0.03402278071735054,
+      "with_checks": 0.02994670858606696,
+      "effect": -0.004076072131283581,
+      "low": -0.004308517544995993,
+      "high": -0.003844779034261592,
+      "buyer_penalty": 0.014922619331628084,
+      "peer_penalty": 0.010846547200344503,
+      "different_programs": 12617,
+      "improved_gap": 4077,
+      "unchanged_gap": 52919,
+      "reduced_gap": 8540,
+      "movement": [
+        [
+          11718,
+          0,
+          0
+        ],
+        [
+          0,
+          52919,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "mean",
+      "peer": "local",
+      "without": 0.1374296504072845,
+      "with_checks": 0.13442665862385184,
+      "effect": -0.0030029917834326625,
+      "low": -0.0032820390566485,
+      "high": -0.002727034443523735,
+      "buyer_penalty": 0.014922619331628084,
+      "peer_penalty": 0.011919627548195422,
+      "different_programs": 18839,
+      "improved_gap": 9657,
+      "unchanged_gap": 46697,
+      "reduced_gap": 9182,
+      "movement": [
+        [
+          17940,
+          0,
+          0
+        ],
+        [
+          0,
+          46697,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "balanced",
+      "peer": "guarded",
+      "without": -0.00028588087297976017,
+      "with_checks": 0.0004247094038873911,
+      "effect": 0.0007105902768671513,
+      "low": 0.0006388495123246685,
+      "high": 0.0007807882415363565,
+      "buyer_penalty": 0.010135956923477352,
+      "peer_penalty": 0.010846547200344503,
+      "different_programs": 4664,
+      "improved_gap": 4664,
+      "unchanged_gap": 60872,
+      "reduced_gap": 0,
+      "movement": [
+        [
+          4022,
+          0,
+          0
+        ],
+        [
+          0,
+          60872,
+          0
+        ],
+        [
+          0,
+          0,
+          642
+        ]
+      ]
+    },
+    {
+      "original": "double",
+      "inspected": "long",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "balanced",
+      "peer": "local",
+      "without": 0.1031209888169542,
+      "with_checks": 0.10490465944167227,
+      "effect": 0.00178367062471807,
+      "low": 0.0016738603037083522,
+      "high": 0.001893386576557532,
+      "buyer_penalty": 0.010135956923477352,
+      "peer_penalty": 0.011919627548195422,
+      "different_programs": 8758,
+      "improved_gap": 6907,
+      "unchanged_gap": 56778,
+      "reduced_gap": 1851,
+      "movement": [
+        [
+          8758,
+          0,
+          0
+        ],
+        [
+          0,
+          56778,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "targeted",
+      "peer": "guarded",
+      "without": 0.002289892523549497,
+      "with_checks": 0.0016143553657457232,
+      "effect": -0.0006755371578037739,
+      "low": -0.0008089740760624409,
+      "high": -0.0005426985037047416,
+      "buyer_penalty": 0.07485439709853381,
+      "peer_penalty": 0.07417885994073004,
+      "different_programs": 7040,
+      "improved_gap": 4109,
+      "unchanged_gap": 58496,
+      "reduced_gap": 2931,
+      "movement": [
+        [
+          5023,
+          0,
+          0
+        ],
+        [
+          0,
+          58496,
+          0
+        ],
+        [
+          901,
+          0,
+          1116
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "targeted",
+      "peer": "local",
+      "without": 0.007039930671453476,
+      "with_checks": 0.004404967301525176,
+      "effect": -0.0026349633699283004,
+      "low": -0.0029619161156006157,
+      "high": -0.002303329255664721,
+      "buyer_penalty": 0.07485439709853381,
+      "peer_penalty": 0.07221943372860551,
+      "different_programs": 14929,
+      "improved_gap": 3528,
+      "unchanged_gap": 50607,
+      "reduced_gap": 11401,
+      "movement": [
+        [
+          12912,
+          0,
+          0
+        ],
+        [
+          0,
+          50607,
+          0
+        ],
+        [
+          901,
+          0,
+          1116
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "pooled",
+      "peer": "guarded",
+      "without": 0.006999891949817538,
+      "with_checks": -0.0014188240747898817,
+      "effect": -0.00841871602460742,
+      "low": -0.008739311710814945,
+      "high": -0.008099770441185683,
+      "buyer_penalty": 0.08259757596533746,
+      "peer_penalty": 0.07417885994073004,
+      "different_programs": 14736,
+      "improved_gap": 4144,
+      "unchanged_gap": 50800,
+      "reduced_gap": 10592,
+      "movement": [
+        [
+          6152,
+          0,
+          5949
+        ],
+        [
+          0,
+          50800,
+          0
+        ],
+        [
+          440,
+          0,
+          2195
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "pooled",
+      "peer": "local",
+      "without": 0.011749930097721517,
+      "with_checks": 0.0013717878609895706,
+      "effect": -0.010378142236731946,
+      "low": -0.01072508675570134,
+      "high": -0.010041427344549447,
+      "buyer_penalty": 0.08259757596533746,
+      "peer_penalty": 0.07221943372860551,
+      "different_programs": 16841,
+      "improved_gap": 3563,
+      "unchanged_gap": 48695,
+      "reduced_gap": 13278,
+      "movement": [
+        [
+          8257,
+          0,
+          6261
+        ],
+        [
+          0,
+          48695,
+          0
+        ],
+        [
+          440,
+          0,
+          1883
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "standard",
+      "peer": "guarded",
+      "without": 0.005345367011614144,
+      "with_checks": -0.0016303590964525938,
+      "effect": -0.006975726108066738,
+      "low": -0.007292238299851306,
+      "high": -0.006662395581952296,
+      "buyer_penalty": 0.08115458604879677,
+      "peer_penalty": 0.07417885994073004,
+      "different_programs": 12580,
+      "improved_gap": 3543,
+      "unchanged_gap": 52956,
+      "reduced_gap": 9037,
+      "movement": [
+        [
+          4341,
+          0,
+          6244
+        ],
+        [
+          0,
+          52956,
+          0
+        ],
+        [
+          297,
+          0,
+          1698
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "standard",
+      "peer": "local",
+      "without": 0.010095405159518123,
+      "with_checks": 0.0011602528393268585,
+      "effect": -0.008935152320191264,
+      "low": -0.009270043775904924,
+      "high": -0.008604771268437617,
+      "buyer_penalty": 0.08115458604879677,
+      "peer_penalty": 0.07221943372860551,
+      "different_programs": 14685,
+      "improved_gap": 2962,
+      "unchanged_gap": 50851,
+      "reduced_gap": 11723,
+      "movement": [
+        [
+          6446,
+          0,
+          6556
+        ],
+        [
+          0,
+          50851,
+          0
+        ],
+        [
+          297,
+          0,
+          1386
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "mean",
+      "peer": "guarded",
+      "without": 0.0034376922994852066,
+      "with_checks": 0.0017718063900247216,
+      "effect": -0.001665885909460485,
+      "low": -0.001879920216742903,
+      "high": -0.001449219262576662,
+      "buyer_penalty": 0.07584474585019052,
+      "peer_penalty": 0.07417885994073004,
+      "different_programs": 12836,
+      "improved_gap": 7183,
+      "unchanged_gap": 52700,
+      "reduced_gap": 5653,
+      "movement": [
+        [
+          7818,
+          0,
+          0
+        ],
+        [
+          0,
+          52700,
+          0
+        ],
+        [
+          1177,
+          0,
+          3841
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "mean",
+      "peer": "local",
+      "without": 0.008187730447389185,
+      "with_checks": 0.004562418325804174,
+      "effect": -0.0036253121215850115,
+      "low": -0.0040015775186475365,
+      "high": -0.003246913556358777,
+      "buyer_penalty": 0.07584474585019052,
+      "peer_penalty": 0.07221943372860551,
+      "different_programs": 20725,
+      "improved_gap": 6602,
+      "unchanged_gap": 44811,
+      "reduced_gap": 14123,
+      "movement": [
+        [
+          15707,
+          0,
+          0
+        ],
+        [
+          0,
+          44811,
+          0
+        ],
+        [
+          1177,
+          0,
+          3841
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "balanced",
+      "peer": "guarded",
+      "without": 0.00511565082706511,
+      "with_checks": -0.002838510903529823,
+      "effect": -0.007954161730594933,
+      "low": -0.00831455314764753,
+      "high": -0.00760056922736112,
+      "buyer_penalty": 0.08213302167132497,
+      "peer_penalty": 0.07417885994073004,
+      "different_programs": 14786,
+      "improved_gap": 5340,
+      "unchanged_gap": 50750,
+      "reduced_gap": 9446,
+      "movement": [
+        [
+          4529,
+          0,
+          5803
+        ],
+        [
+          0,
+          50750,
+          0
+        ],
+        [
+          0,
+          0,
+          4454
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 1,
+      "buyer": "balanced",
+      "peer": "local",
+      "without": 0.009865688974969089,
+      "with_checks": -4.78989677503705e-05,
+      "effect": -0.00991358794271946,
+      "low": -0.010216132638743148,
+      "high": -0.009622882897383533,
+      "buyer_penalty": 0.08213302167132497,
+      "peer_penalty": 0.07221943372860551,
+      "different_programs": 11519,
+      "improved_gap": 2073,
+      "unchanged_gap": 54017,
+      "reduced_gap": 9446,
+      "movement": [
+        [
+          3948,
+          0,
+          6115
+        ],
+        [
+          0,
+          54017,
+          0
+        ],
+        [
+          0,
+          0,
+          1456
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "targeted",
+      "peer": "guarded",
+      "without": -0.0032619802514091134,
+      "with_checks": 0.004632887546904385,
+      "effect": 0.007894867798313498,
+      "low": 0.007558977330336347,
+      "high": 0.00823519550904166,
+      "buyer_penalty": 0.035667739692144096,
+      "peer_penalty": 0.043562607490457594,
+      "different_programs": 7315,
+      "improved_gap": 6194,
+      "unchanged_gap": 58221,
+      "reduced_gap": 1121,
+      "movement": [
+        [
+          1121,
+          0,
+          0
+        ],
+        [
+          0,
+          58221,
+          0
+        ],
+        [
+          6194,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "targeted",
+      "peer": "local",
+      "without": 0.11464051133953035,
+      "with_checks": 0.11634816485457122,
+      "effect": 0.0017076535150408745,
+      "low": 0.001207592073478736,
+      "high": 0.0022094973304774613,
+      "buyer_penalty": 0.035667739692144096,
+      "peer_penalty": 0.03737539320718497,
+      "different_programs": 14111,
+      "improved_gap": 8158,
+      "unchanged_gap": 51425,
+      "reduced_gap": 5953,
+      "movement": [
+        [
+          12098,
+          0,
+          2013
+        ],
+        [
+          0,
+          51425,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "pooled",
+      "peer": "guarded",
+      "without": 0.0005879168165847659,
+      "with_checks": -9.818538092076778e-05,
+      "effect": -0.0006861021975055337,
+      "low": -0.0007583228027215228,
+      "high": -0.0006158838863484561,
+      "buyer_penalty": 0.04424870968796313,
+      "peer_penalty": 0.043562607490457594,
+      "different_programs": 917,
+      "improved_gap": 203,
+      "unchanged_gap": 64619,
+      "reduced_gap": 714,
+      "movement": [
+        [
+          348,
+          0,
+          366
+        ],
+        [
+          0,
+          64619,
+          0
+        ],
+        [
+          0,
+          0,
+          203
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "pooled",
+      "peer": "local",
+      "without": 0.11849040840752423,
+      "with_checks": 0.11161709192674607,
+      "effect": -0.006873316480778158,
+      "low": -0.00754949601541739,
+      "high": -0.006205181163386442,
+      "buyer_penalty": 0.04424870968796313,
+      "peer_penalty": 0.03737539320718497,
+      "different_programs": 20221,
+      "improved_gap": 8188,
+      "unchanged_gap": 45315,
+      "reduced_gap": 12033,
+      "movement": [
+        [
+          11291,
+          0,
+          8900
+        ],
+        [
+          0,
+          45315,
+          0
+        ],
+        [
+          0,
+          0,
+          30
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "standard",
+      "peer": "guarded",
+      "without": 0.0006285514682531357,
+      "with_checks": -3.205263055860996e-05,
+      "effect": -0.0006606040988117456,
+      "low": -0.0007248976296978071,
+      "high": -0.0005979869776638225,
+      "buyer_penalty": 0.04422321158926934,
+      "peer_penalty": 0.043562607490457594,
+      "different_programs": 616,
+      "improved_gap": 0,
+      "unchanged_gap": 64920,
+      "reduced_gap": 616,
+      "movement": [
+        [
+          324,
+          0,
+          292
+        ],
+        [
+          0,
+          64920,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "standard",
+      "peer": "local",
+      "without": 0.1185310430591926,
+      "with_checks": 0.11168322467710823,
+      "effect": -0.00684781838208437,
+      "low": -0.007522163991234265,
+      "high": -0.006182430332410149,
+      "buyer_penalty": 0.04422321158926934,
+      "peer_penalty": 0.03737539320718497,
+      "different_programs": 20051,
+      "improved_gap": 8158,
+      "unchanged_gap": 45485,
+      "reduced_gap": 11893,
+      "movement": [
+        [
+          11301,
+          0,
+          8750
+        ],
+        [
+          0,
+          45485,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "mean",
+      "peer": "guarded",
+      "without": -0.004928499809466302,
+      "with_checks": 0.006065904046408832,
+      "effect": 0.010994403855875134,
+      "low": 0.010586696947575547,
+      "high": 0.011409300286322832,
+      "buyer_penalty": 0.03256820363458246,
+      "peer_penalty": 0.043562607490457594,
+      "different_programs": 9362,
+      "improved_gap": 8207,
+      "unchanged_gap": 56174,
+      "reduced_gap": 1155,
+      "movement": [
+        [
+          1155,
+          0,
+          0
+        ],
+        [
+          0,
+          56174,
+          0
+        ],
+        [
+          8207,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "mean",
+      "peer": "local",
+      "without": 0.11297399178147316,
+      "with_checks": 0.11778118135407567,
+      "effect": 0.0048071895726025105,
+      "low": 0.004358227635384538,
+      "high": 0.00525187878520228,
+      "buyer_penalty": 0.03256820363458246,
+      "peer_penalty": 0.03737539320718497,
+      "different_programs": 12132,
+      "improved_gap": 8158,
+      "unchanged_gap": 53404,
+      "reduced_gap": 3974,
+      "movement": [
+        [
+          12132,
+          0,
+          0
+        ],
+        [
+          0,
+          53404,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "balanced",
+      "peer": "guarded",
+      "without": -0.03247429267503321,
+      "with_checks": -0.040373476105742157,
+      "effect": -0.007899183430708945,
+      "low": -0.008209377693128772,
+      "high": -0.007584756048163399,
+      "buyer_penalty": 0.05146179092116654,
+      "peer_penalty": 0.043562607490457594,
+      "different_programs": 2979,
+      "improved_gap": 293,
+      "unchanged_gap": 62557,
+      "reduced_gap": 2686,
+      "movement": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          62557,
+          0
+        ],
+        [
+          293,
+          0,
+          2686
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "pulse",
+      "budget": 2,
+      "buyer": "balanced",
+      "peer": "local",
+      "without": 0.08542819891590625,
+      "with_checks": 0.07134180120192468,
+      "effect": -0.014086397713981569,
+      "low": -0.014773271340527572,
+      "high": -0.013410511033725925,
+      "buyer_penalty": 0.05146179092116654,
+      "peer_penalty": 0.03737539320718497,
+      "different_programs": 19184,
+      "improved_gap": 5472,
+      "unchanged_gap": 46352,
+      "reduced_gap": 13712,
+      "movement": [
+        [
+          8291,
+          0,
+          10893
+        ],
+        [
+          0,
+          46352,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "targeted",
+      "peer": "guarded",
+      "without": -0.0025526477256789804,
+      "with_checks": 0.004095794982276857,
+      "effect": 0.006648442707955837,
+      "low": 0.006331832244177349,
+      "high": 0.006966490059858188,
+      "buyer_penalty": 0.059842538204975426,
+      "peer_penalty": 0.06649098091293126,
+      "different_programs": 12274,
+      "improved_gap": 7127,
+      "unchanged_gap": 53262,
+      "reduced_gap": 5147,
+      "movement": [
+        [
+          6046,
+          0,
+          0
+        ],
+        [
+          0,
+          53262,
+          0
+        ],
+        [
+          5730,
+          0,
+          498
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "targeted",
+      "peer": "local",
+      "without": 0.0053831348195672035,
+      "with_checks": 0.0038345075445249677,
+      "effect": -0.0015486272750422359,
+      "low": -0.0018424800131469966,
+      "high": -0.0012538538518128916,
+      "buyer_penalty": 0.059842538204975426,
+      "peer_penalty": 0.05829391092993319,
+      "different_programs": 15812,
+      "improved_gap": 5039,
+      "unchanged_gap": 49724,
+      "reduced_gap": 10773,
+      "movement": [
+        [
+          12925,
+          0,
+          696
+        ],
+        [
+          0,
+          49724,
+          0
+        ],
+        [
+          328,
+          0,
+          1863
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "pooled",
+      "peer": "guarded",
+      "without": 0.0024314579786732793,
+      "with_checks": 0.00012712494935840368,
+      "effect": -0.0023043330293148756,
+      "low": -0.0024587922904174774,
+      "high": -0.002149437688058242,
+      "buyer_penalty": 0.06879531394224614,
+      "peer_penalty": 0.06649098091293126,
+      "different_programs": 6836,
+      "improved_gap": 1868,
+      "unchanged_gap": 58700,
+      "reduced_gap": 4968,
+      "movement": [
+        [
+          3832,
+          0,
+          1720
+        ],
+        [
+          0,
+          58700,
+          0
+        ],
+        [
+          59,
+          0,
+          1225
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "pooled",
+      "peer": "local",
+      "without": 0.010367240523919463,
+      "with_checks": -0.00013416248839348555,
+      "effect": -0.010501403012312949,
+      "low": -0.010834675063961186,
+      "high": -0.010166561213554814,
+      "buyer_penalty": 0.06879531394224614,
+      "peer_penalty": 0.05829391092993319,
+      "different_programs": 14451,
+      "improved_gap": 1588,
+      "unchanged_gap": 51085,
+      "reduced_gap": 12863,
+      "movement": [
+        [
+          6944,
+          0,
+          6562
+        ],
+        [
+          0,
+          51085,
+          0
+        ],
+        [
+          0,
+          0,
+          945
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "standard",
+      "peer": "guarded",
+      "without": 0.00206628639716655,
+      "with_checks": 7.643317803740501e-05,
+      "effect": -0.001989853219129145,
+      "low": -0.002098942353040911,
+      "high": -0.0018812649766914546,
+      "buyer_penalty": 0.06848083413206041,
+      "peer_penalty": 0.06649098091293126,
+      "different_programs": 3329,
+      "improved_gap": 899,
+      "unchanged_gap": 62207,
+      "reduced_gap": 2430,
+      "movement": [
+        [
+          2251,
+          0,
+          1078
+        ],
+        [
+          0,
+          62207,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "standard",
+      "peer": "local",
+      "without": 0.010002068942412734,
+      "with_checks": -0.00018485425971448421,
+      "effect": -0.010186923202127218,
+      "low": -0.010504844225943088,
+      "high": -0.009872623821138404,
+      "buyer_penalty": 0.06848083413206041,
+      "peer_penalty": 0.05829391092993319,
+      "different_programs": 12269,
+      "improved_gap": 899,
+      "unchanged_gap": 53267,
+      "reduced_gap": 11370,
+      "movement": [
+        [
+          6349,
+          0,
+          5214
+        ],
+        [
+          0,
+          53267,
+          0
+        ],
+        [
+          0,
+          0,
+          706
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "mean",
+      "peer": "guarded",
+      "without": -0.00681781314779073,
+      "with_checks": 0.004058751510456204,
+      "effect": 0.010876564658246934,
+      "low": 0.010511513703386299,
+      "high": 0.011239884095266462,
+      "buyer_penalty": 0.05561441625468433,
+      "peer_penalty": 0.06649098091293126,
+      "different_programs": 16083,
+      "improved_gap": 11868,
+      "unchanged_gap": 49453,
+      "reduced_gap": 4215,
+      "movement": [
+        [
+          5778,
+          0,
+          0
+        ],
+        [
+          0,
+          49453,
+          0
+        ],
+        [
+          6901,
+          0,
+          3404
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "mean",
+      "peer": "local",
+      "without": 0.0011179693974554539,
+      "with_checks": 0.003797464072704315,
+      "effect": 0.0026794946752488613,
+      "low": 0.0023786893289070576,
+      "high": 0.002976841543568298,
+      "buyer_penalty": 0.05561441625468433,
+      "peer_penalty": 0.05829391092993319,
+      "different_programs": 18822,
+      "improved_gap": 10486,
+      "unchanged_gap": 46714,
+      "reduced_gap": 8336,
+      "movement": [
+        [
+          11951,
+          0,
+          0
+        ],
+        [
+          0,
+          46714,
+          0
+        ],
+        [
+          2112,
+          0,
+          4759
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "balanced",
+      "peer": "guarded",
+      "without": 0.0018990949029102921,
+      "with_checks": -0.0012593730352818966,
+      "effect": -0.0031584679381921887,
+      "low": -0.0033138503698864953,
+      "high": -0.003004504754790105,
+      "buyer_penalty": 0.06964944885112345,
+      "peer_penalty": 0.06649098091293126,
+      "different_programs": 5811,
+      "improved_gap": 2033,
+      "unchanged_gap": 59725,
+      "reduced_gap": 3778,
+      "movement": [
+        [
+          2058,
+          0,
+          1720
+        ],
+        [
+          0,
+          59725,
+          0
+        ],
+        [
+          0,
+          0,
+          2033
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 1,
+      "buyer": "balanced",
+      "peer": "local",
+      "without": 0.009834877448156476,
+      "with_checks": -0.0015206604730337858,
+      "effect": -0.011355537921190262,
+      "low": -0.011677287367638201,
+      "high": -0.011034757358720526,
+      "buyer_penalty": 0.06964944885112345,
+      "peer_penalty": 0.05829391092993319,
+      "different_programs": 9979,
+      "improved_gap": 0,
+      "unchanged_gap": 55557,
+      "reduced_gap": 9979,
+      "movement": [
+        [
+          3417,
+          0,
+          6562
+        ],
+        [
+          0,
+          55557,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "targeted",
+      "peer": "guarded",
+      "without": 0.024271024391055107,
+      "with_checks": 0.023371657473035157,
+      "effect": -0.0008993669180199504,
+      "low": -0.0012386768212309107,
+      "high": -0.0005505183042259886,
+      "buyer_penalty": 0.044394449796527624,
+      "peer_penalty": 0.043495082878507674,
+      "different_programs": 9011,
+      "improved_gap": 4292,
+      "unchanged_gap": 56525,
+      "reduced_gap": 4719,
+      "movement": [
+        [
+          8112,
+          0,
+          0
+        ],
+        [
+          0,
+          56525,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "targeted",
+      "peer": "local",
+      "without": 0.11706831341143698,
+      "with_checks": 0.12403149681631476,
+      "effect": 0.006963183404877782,
+      "low": 0.006464332842733711,
+      "high": 0.007459161791484803,
+      "buyer_penalty": 0.044394449796527624,
+      "peer_penalty": 0.051357633201405406,
+      "different_programs": 15680,
+      "improved_gap": 9210,
+      "unchanged_gap": 49856,
+      "reduced_gap": 6470,
+      "movement": [
+        [
+          13401,
+          0,
+          1380
+        ],
+        [
+          0,
+          49856,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "pooled",
+      "peer": "guarded",
+      "without": 0.01729416276793927,
+      "with_checks": 0.023491528816521168,
+      "effect": 0.006197366048581898,
+      "low": 0.005932357694837265,
+      "high": 0.006470446856110357,
+      "buyer_penalty": 0.037297716829925776,
+      "peer_penalty": 0.043495082878507674,
+      "different_programs": 6829,
+      "improved_gap": 5003,
+      "unchanged_gap": 58707,
+      "reduced_gap": 1826,
+      "movement": [
+        [
+          5530,
+          0,
+          73
+        ],
+        [
+          0,
+          58707,
+          0
+        ],
+        [
+          0,
+          0,
+          1226
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "pooled",
+      "peer": "local",
+      "without": 0.11009145178832114,
+      "with_checks": 0.12415136815980077,
+      "effect": 0.01405991637147963,
+      "low": 0.013682885593152606,
+      "high": 0.01443877446872648,
+      "buyer_penalty": 0.037297716829925776,
+      "peer_penalty": 0.051357633201405406,
+      "different_programs": 12340,
+      "improved_gap": 8999,
+      "unchanged_gap": 53196,
+      "reduced_gap": 3341,
+      "movement": [
+        [
+          8758,
+          0,
+          2076
+        ],
+        [
+          0,
+          53196,
+          0
+        ],
+        [
+          0,
+          0,
+          1506
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "standard",
+      "peer": "guarded",
+      "without": 0.010795913054607809,
+      "with_checks": 0.015122551005333662,
+      "effect": 0.0043266379507258534,
+      "low": 0.004104267992079258,
+      "high": 0.00455513387278188,
+      "buyer_penalty": 0.03916844492778182,
+      "peer_penalty": 0.043495082878507674,
+      "different_programs": 5827,
+      "improved_gap": 3794,
+      "unchanged_gap": 59709,
+      "reduced_gap": 2033,
+      "movement": [
+        [
+          4928,
+          0,
+          0
+        ],
+        [
+          0,
+          59709,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "standard",
+      "peer": "local",
+      "without": 0.10359320207498968,
+      "with_checks": 0.11578239034861326,
+      "effect": 0.012189188273623586,
+      "low": 0.011807358637452126,
+      "high": 0.012573462005821056,
+      "buyer_penalty": 0.03916844492778182,
+      "peer_penalty": 0.051357633201405406,
+      "different_programs": 12332,
+      "improved_gap": 8712,
+      "unchanged_gap": 53204,
+      "reduced_gap": 3620,
+      "movement": [
+        [
+          9400,
+          0,
+          2033
+        ],
+        [
+          0,
+          53204,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "mean",
+      "peer": "guarded",
+      "without": 0.03785161452833563,
+      "with_checks": 0.031659750966355205,
+      "effect": -0.006191863561980426,
+      "low": -0.006670269495225511,
+      "high": -0.005713159203878604,
+      "buyer_penalty": 0.0496869464404881,
+      "peer_penalty": 0.043495082878507674,
+      "different_programs": 12617,
+      "improved_gap": 4077,
+      "unchanged_gap": 52919,
+      "reduced_gap": 8540,
+      "movement": [
+        [
+          11718,
+          0,
+          0
+        ],
+        [
+          0,
+          52919,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "mean",
+      "peer": "local",
+      "without": 0.1306489035487175,
+      "with_checks": 0.1323195903096348,
+      "effect": 0.001670686760917306,
+      "low": 0.0010409802314825356,
+      "high": 0.002285182778723538,
+      "buyer_penalty": 0.0496869464404881,
+      "peer_penalty": 0.051357633201405406,
+      "different_programs": 18839,
+      "improved_gap": 9657,
+      "unchanged_gap": 46697,
+      "reduced_gap": 9182,
+      "movement": [
+        [
+          17940,
+          0,
+          0
+        ],
+        [
+          0,
+          46697,
+          0
+        ],
+        [
+          0,
+          0,
+          899
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "balanced",
+      "peer": "guarded",
+      "without": -0.00020594627130776644,
+      "with_checks": 0.0023221303708851337,
+      "effect": 0.0025280766421929,
+      "low": 0.0023749485437292604,
+      "high": 0.0026809592731297017,
+      "buyer_penalty": 0.040967006236314774,
+      "peer_penalty": 0.043495082878507674,
+      "different_programs": 4664,
+      "improved_gap": 4664,
+      "unchanged_gap": 60872,
+      "reduced_gap": 0,
+      "movement": [
+        [
+          4022,
+          0,
+          0
+        ],
+        [
+          0,
+          60872,
+          0
+        ],
+        [
+          0,
+          0,
+          642
+        ]
+      ]
+    },
+    {
+      "original": "single",
+      "inspected": "short",
+      "panel": "blackout",
+      "budget": 2,
+      "buyer": "balanced",
+      "peer": "local",
+      "without": 0.0925913427490741,
+      "with_checks": 0.10298196971416473,
+      "effect": 0.010390626965090632,
+      "low": 0.010064159956527874,
+      "high": 0.01071666793723125,
+      "buyer_penalty": 0.040967006236314774,
+      "peer_penalty": 0.051357633201405406,
+      "different_programs": 8758,
+      "improved_gap": 6907,
+      "unchanged_gap": 56778,
+      "reduced_gap": 1851,
+      "movement": [
+        [
+          8758,
+          0,
+          0
+        ],
+        [
+          0,
+          56778,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "viewer": "662bddc16e7237e17e6ddef3cef0995b45a11d331e4749e80b9928392f049432",
+  "files": {
+    "accuracy.csv": "70a88c730859b792fd643a1b42244afefdf494342f606cdf5113a3400f578da7",
+    "comparisons.csv": "210b84e2e7eaf6bed0084521cf776289e720263707a0e5082d94069e35f31cc7",
+    "effects.csv": "c356640dbbb5ee42f6caa5aaf431e3027f2a089af203f01e2bd05d8247b05c46"
+  }
+}

@@ -88,7 +88,50 @@ function pairedReader(data) {
     for (const r of data.effects) rows.push([...keys.map(k=>r[k]),...r.movement.flat()].join(","));
     return rows.join("\n")+"\n";
   }
-  return {sample,score,mix,seedCSV,effectCSV,ids};
+  // Each column uses the same device in all eight comparisons.
+  function profiles(buyer,peer) {
+    need(data.options.includes(buyer) && data.peers.includes(peer),"Unknown buyer or comparator");
+    const a=data.buyers.indexOf(buyer),z=data.buyers.indexOf(peer);
+    const fields=[];
+    for (const panel of data.panels) for (const budget of [1,2]) for (const length of ["double","single"]) {
+      fields.push({panel,budget,length,checked:length==="double"?"long":"short"});
+    }
+    const columns=Array.from({length:2},()=>({
+      bins:Array.from({length:6},()=>[]),group:new Uint8Array(data.seeds)
+    }));
+    const values=new Int32Array(16*data.seeds);
+    for (let i=0; i<data.seeds; ++i) {
+      for (let checked=0; checked<2; ++checked) {
+        const col=columns[checked];
+        let wins=0, losses=0;
+        for (let j=0; j<8; ++j) {
+          const v=sums[checked?fields[j].checked:fields[j].length];
+          const offset=28*i+7*(j>>1);
+          const gain=v[ids[offset+a]]-v[ids[offset+z]];
+          values[16*i+checked*8+j]=gain;
+          wins+=Number(gain>0);
+          losses+=Number(gain<0);
+        }
+        const group=(wins?1:0)+(losses?2:0);
+        col.group[i]=group;
+        col.bins[group].push(i);
+        if (wins===8) col.bins[4].push(i);
+        if (losses===8) col.bins[5].push(i);
+      }
+    }
+    function at(i) {
+      need(Number.isInteger(i) && i>=0 && i<data.seeds,"Invalid device");
+      return values.subarray(16*i,16*i+16);
+    }
+    function csv() {
+      const keys=["length","checked"].flatMap(k=>fields.map(f=>[f[k],f.panel,f.budget].join("_")));
+      const rows=[["seed","buyer","peer",...keys].join(",")];
+      for (let i=0; i<data.seeds; ++i) rows.push([i+data.first,buyer,peer,...at(i)].join(","));
+      return rows.join("\n")+"\n";
+    }
+    return {buyer,peer,fields,columns,at,csv};
+  }
+  return {sample,score,mix,seedCSV,effectCSV,profiles,ids};
 }
 
 function openPaired(data) {
@@ -180,6 +223,7 @@ function openPaired(data) {
     const q=new URLSearchParams({...current,seed:data.first+chosen});
     if ($("hold").checked) q.set("pin","1");
     if ($("mixture").open) q.set("rate",$("rate").value);
+    if ($("profiles").open) q.set("profile","1");
     if (lab) lab.save(q);
     const url=new URL(location.href);
     url.search=q.toString();
@@ -203,9 +247,52 @@ function openPaired(data) {
     $("seedScores").innerHTML=`<thead><tr><th>Buyer</th><th>No checks</th><th>Two checks</th></tr></thead>
       <tbody>${seedLine(buyer,row.x,row.b0,row.b1)}${seedLine(peer,row.y,row.g0,row.g1)}
       <tr><td>Gap</td><td>${f(row.b0-row.g0)}</td><td>${f(row.b1-row.g1)}</td></tr></tbody>`;
+    showProfile();
     if (lab) lab.refresh(current,row);
     updateLink();
   }
+  let profile=null;
+  const groups=["Always tied","Won, never lost","Lost, never won","Won and lost"];
+  function showProfile() {
+    if (!$("profiles").open || !current || chosen===null) return;
+    const {buyer,peer,panel,budget,length}=current;
+    if (!profile || profile.buyer!==buyer || profile.peer!==peer) profile=ui.profiles(buyer,peer);
+    const {columns,fields}=profile, gaps=profile.at(chosen);
+    $("profileHead").textContent=cap(buyer)+" vs "+cap(peer)+" · "+fmt(data.seeds)+" devices";
+    $("profileSeed").textContent="Device "+(chosen+data.first);
+    const tableHead=name=>`<thead><tr><th>${name}</th><th>No checks</th><th>Two checks</th></tr></thead>`;
+    $("profileTotals").innerHTML=tableHead("Outcome")+"<tbody>"+groups.map((label,j)=>
+      `<tr><th scope="row">${label}</th>`+columns.map(({bins,group},k)=>{
+        const n=bins[j].length;
+        return `<td><button type="button" data-side="${k}" data-group="${j}" aria-pressed="${group[chosen]===j}"
+          aria-label="${label}, ${k?"two checks":"no checks"}, ${fmt(n)} devices" ${n?"":"disabled"}>${fmt(n)}</button></td>`;
+      }).join("")+"</tr>").join("")+"</tbody>";
+    $("profileAll").textContent=`Of those with wins and no losses, ${fmt(columns[0].bins[4].length)} won all eight without inspections and ${fmt(columns[1].bins[4].length)} with both inspections. An 8/8 consistency result describes the group.`;
+    const gap=v=>`<td class="${v>0?"pass-text":v<0?"low-text":""}">${v<0?"−":v>0?"+":""}${fmt(Math.abs(v))}</td>`;
+    $("profileGaps").innerHTML=tableHead("Schedule · replays · jobs")+"<tbody>"+fields.map((f,j)=>{
+      const active=panel===f.panel && budget===f.budget && length===f.length;
+      return `<tr class="${active?"chosen":""}"><th scope="row"><button type="button" data-field="${j}" aria-pressed="${active}">${cap(f.panel)} · ${f.budget} · ${f.length==="double"?2:1}</button></th>${gap(gaps[j])}${gap(gaps[j+8])}</tr>`;
+    }).join("")+"</tbody>";
+  }
+  $("profiles").open=params.get("profile")==="1";
+  $("profiles").ontoggle=()=>{ if (current) { showProfile(); updateLink(); } };
+  $("profileTotals").onclick=e=>{
+    const b=e.target.closest("button");
+    if (!b || b.disabled) return;
+    const {side,group}=b.dataset;
+    const list=profile.columns[side].bins[group];
+    choose(list[(list.indexOf(chosen)+1)%list.length]);
+    $("profileTotals").querySelector(`[data-side="${side}"][data-group="${group}"]`).focus({preventScroll:true});
+  };
+  $("profileGaps").onclick=e=>{
+    const b=e.target.closest("button");
+    if (!b) return;
+    const j=b.dataset.field;
+    for (const k of ["panel","length","budget"]) $(k).value=profile.fields[j][k];
+    render(true);
+    $("profileGaps").querySelector(`[data-field="${j}"]`).focus({preventScroll:true});
+  };
+  $("profileCSV").onclick=()=>download(profile.csv(),"gaps-"+current.buyer+"-"+current.peer);
   function move(step) {
     const bucket=record.bins[record.at(chosen).id];
     choose(bucket[(bucket.indexOf(chosen)+step+bucket.length)%bucket.length]);

@@ -1,0 +1,1354 @@
+{
+  "format": "counterpoint.dual.v1",
+  "checker": "ce1336aba4ac3003f4515b1766f5a3777bd94321827b10144f4c57df05b7b2a1",
+  "main": {
+    "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+    "placements": "d5c990609df1854035a2b50157d68828b82834a3d8502ae26177a8628ed975a5",
+    "certificates": "0d05dda167097398845466c9d4df7a6675a42ce29e43338e23c41f19fe7da748",
+    "menus": 16384,
+    "orientations": 4,
+    "checks": {
+      "pulse": {
+        "contexts": 25,
+        "maps": 296,
+        "verified": 60,
+        "excluded": 26,
+        "limits": {
+          "inspected_guarded": 4,
+          "inspected_with_local": 4,
+          "original_guarded": 2,
+          "original_with_local": 1
+        }
+      },
+      "blackout": {
+        "contexts": 20,
+        "maps": 261,
+        "verified": 60,
+        "excluded": 0,
+        "limits": {
+          "inspected_guarded": 4,
+          "inspected_with_local": 4,
+          "original_guarded": 4,
+          "original_with_local": 4
+        }
+      }
+    },
+    "relaxed_pulse2": {
+      "double": {
+        "max_changed_at_80": [
+          6235,
+          196608
+        ],
+        "max_win_share_at_10": [
+          39003,
+          65536
+        ],
+        "tilt": [
+          85,
+          78
+        ],
+        "independent_tail_at_most_10_to_minus": 12
+      },
+      "single": {
+        "max_changed_at_80": [
+          6235,
+          196608
+        ],
+        "max_win_share_at_10": [
+          39003,
+          65536
+        ],
+        "tilt": [
+          85,
+          78
+        ],
+        "independent_tail_at_most_10_to_minus": 12
+      }
+    },
+    "projected": [
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 6086,
+        "ties": 58292,
+        "losses": 1158,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 1983383,
+          "interlock": 1643708,
+          "amend": 1357179,
+          "unfilled": 3368594
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 13949,
+        "ties": 50429,
+        "losses": 1158,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 2496732,
+          "interlock": 8289210,
+          "amend": 4901711,
+          "unfilled": 6072440
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 7371,
+        "ties": 58165,
+        "losses": 0,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 5133057,
+          "interlock": 2372349,
+          "amend": 608007,
+          "unfilled": 10386751
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 12230,
+        "ties": 51288,
+        "losses": 2018,
+        "recovered": 8192,
+        "gains": {
+          "dispatch": 530443060,
+          "interlock": 536616566,
+          "amend": 542386013,
+          "unfilled": 516763240
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 6086,
+        "ties": 58292,
+        "losses": 1158,
+        "recovered": 0,
+        "gains": {
+          "ticket": 6685617,
+          "release": 5779327,
+          "rewrite": 3986912,
+          "absent": 12275941
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 13949,
+        "ties": 50429,
+        "losses": 1158,
+        "recovered": 0,
+        "gains": {
+          "ticket": 6681992,
+          "release": 32937262,
+          "rewrite": 17853219,
+          "absent": 17920601
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 7371,
+        "ties": 58165,
+        "losses": 0,
+        "recovered": 0,
+        "gains": {
+          "ticket": 21273346,
+          "release": 10345259,
+          "rewrite": 1288540,
+          "absent": 47627621
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 12230,
+        "ties": 51288,
+        "losses": 2018,
+        "recovered": 8192,
+        "gains": {
+          "ticket": 499877113,
+          "release": 526134069,
+          "rewrite": 552826470,
+          "absent": 428868434
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "guarded",
+        "wins": 10552,
+        "ties": 53036,
+        "losses": 1948,
+        "recovered": 0,
+        "gains": {
+          "parcel": 3227589,
+          "switch": -959354,
+          "overwrite": 1867899,
+          "blank": 5891609
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "local",
+        "wins": 12932,
+        "ties": 50942,
+        "losses": 1662,
+        "recovered": 0,
+        "gains": {
+          "parcel": 2305032,
+          "switch": 6169412,
+          "overwrite": 5270108,
+          "blank": 4863513
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "guarded",
+        "wins": 698,
+        "ties": 64838,
+        "losses": 0,
+        "recovered": 0,
+        "gains": {
+          "parcel": 350500,
+          "switch": 349650,
+          "overwrite": 481843,
+          "blank": 358498
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "local",
+        "wins": 20184,
+        "ties": 45352,
+        "losses": 0,
+        "recovered": 8192,
+        "gains": {
+          "parcel": 133932075,
+          "switch": 137629071,
+          "overwrite": 143328068,
+          "blank": 131361227
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "guarded",
+        "wins": 10552,
+        "ties": 53036,
+        "losses": 1948,
+        "recovered": 0,
+        "gains": {
+          "curtain": 8724218,
+          "hinge": -5091783,
+          "fuse": 4442159,
+          "phantom": 16116192
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "local",
+        "wins": 12932,
+        "ties": 50942,
+        "losses": 1662,
+        "recovered": 0,
+        "gains": {
+          "curtain": 1765839,
+          "hinge": 22364282,
+          "fuse": 19064890,
+          "phantom": 1887285
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "guarded",
+        "wins": 698,
+        "ties": 64838,
+        "losses": 0,
+        "recovered": 0,
+        "gains": {
+          "curtain": 776732,
+          "hinge": 871525,
+          "fuse": 1383336,
+          "phantom": 313210
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "local",
+        "wins": 20184,
+        "ties": 45352,
+        "losses": 0,
+        "recovered": 8192,
+        "gains": {
+          "curtain": 119943578,
+          "hinge": 140171210,
+          "fuse": 164273095,
+          "phantom": 90728135
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 11766,
+        "ties": 53303,
+        "losses": 467,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 2738198,
+          "interlock": 3793608,
+          "amend": 1333227,
+          "unfilled": 7626778
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 13240,
+        "ties": 49728,
+        "losses": 2568,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 1726831,
+          "interlock": 6270535,
+          "amend": 3211430,
+          "unfilled": 5431873
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 8094,
+        "ties": 56547,
+        "losses": 895,
+        "recovered": 1362,
+        "gains": {
+          "dispatch": 92355530,
+          "interlock": 93068993,
+          "amend": 93464876,
+          "unfilled": 92270172
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 13348,
+        "ties": 49859,
+        "losses": 2329,
+        "recovered": 8254,
+        "gains": {
+          "dispatch": 539363291,
+          "interlock": 543542761,
+          "amend": 546522654,
+          "unfilled": 532680195
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 11766,
+        "ties": 53303,
+        "losses": 467,
+        "recovered": 0,
+        "gains": {
+          "ticket": 12738805,
+          "release": 16164837,
+          "rewrite": 5446823,
+          "absent": 34286580
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 13240,
+        "ties": 49728,
+        "losses": 2568,
+        "recovered": 0,
+        "gains": {
+          "ticket": 5937833,
+          "release": 25877427,
+          "rewrite": 12354054,
+          "absent": 20621852
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 8094,
+        "ties": 56547,
+        "losses": 895,
+        "recovered": 1362,
+        "gains": {
+          "ticket": 96586091,
+          "release": 100604622,
+          "rewrite": 101474151,
+          "absent": 92499145
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 13348,
+        "ties": 49859,
+        "losses": 2329,
+        "recovered": 8254,
+        "gains": {
+          "ticket": 525781683,
+          "release": 544339614,
+          "rewrite": 557677110,
+          "absent": 488703323
+        },
+        "denominator": 4294967296,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "guarded",
+        "wins": 3219,
+        "ties": 62317,
+        "losses": 0,
+        "recovered": 0,
+        "gains": {
+          "parcel": 984609,
+          "switch": 487602,
+          "overwrite": 354185,
+          "blank": 1644982
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "local",
+        "wins": 11505,
+        "ties": 53346,
+        "losses": 685,
+        "recovered": 0,
+        "gains": {
+          "parcel": 1982246,
+          "switch": 5638561,
+          "overwrite": 5004070,
+          "blank": 5281412
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "guarded",
+        "wins": 4918,
+        "ties": 59723,
+        "losses": 895,
+        "recovered": 895,
+        "gains": {
+          "parcel": 13808556,
+          "switch": 14627423,
+          "overwrite": 12987774,
+          "blank": 12799102
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "local",
+        "wins": 11450,
+        "ties": 53191,
+        "losses": 895,
+        "recovered": 7787,
+        "gains": {
+          "parcel": 123249527,
+          "switch": 128295661,
+          "overwrite": 128595668,
+          "blank": 117976514
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "guarded",
+        "wins": 3219,
+        "ties": 62317,
+        "losses": 0,
+        "recovered": 0,
+        "gains": {
+          "curtain": 3032669,
+          "hinge": 1346467,
+          "fuse": 789081,
+          "phantom": 3493059
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "local",
+        "wins": 12190,
+        "ties": 53346,
+        "losses": 0,
+        "recovered": 0,
+        "gains": {
+          "curtain": 1085523,
+          "hinge": 20590090,
+          "fuse": 18310003,
+          "phantom": 3999877
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "guarded",
+        "wins": 4918,
+        "ties": 59723,
+        "losses": 895,
+        "recovered": 895,
+        "gains": {
+          "curtain": 13281312,
+          "hinge": 14983174,
+          "fuse": 9056454,
+          "phantom": 7933469
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "local",
+        "wins": 11450,
+        "ties": 53191,
+        "losses": 895,
+        "recovered": 7787,
+        "gains": {
+          "curtain": 106044899,
+          "hinge": 129522892,
+          "fuse": 131965069,
+          "phantom": 76420038
+        },
+        "denominator": 1073741824,
+        "necessary_conditions": true
+      }
+    ]
+  },
+  "paired": {
+    "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+    "placements": "e562898d7247be8d3a42eff0a4566714dc851857ef3cef9ecd23ea0dde7a18f2",
+    "certificates": "94af2e56879c831fb6f481df640d7e0cd2d53a69a80b8578d44d9608f3c06531",
+    "menus": 65536,
+    "orientations": 4,
+    "checks": {
+      "pulse": {
+        "contexts": 25,
+        "maps": 296,
+        "verified": 66,
+        "excluded": 30,
+        "limits": {
+          "inspected_guarded": 4,
+          "inspected_with_local": 4,
+          "original_guarded": 2,
+          "original_with_local": 1
+        }
+      },
+      "blackout": {
+        "contexts": 20,
+        "maps": 261,
+        "verified": 66,
+        "excluded": 1,
+        "limits": {
+          "inspected_guarded": 4,
+          "inspected_with_local": 4,
+          "original_guarded": 4,
+          "original_with_local": 4
+        }
+      }
+    },
+    "relaxed_pulse2": {
+      "double": {
+        "max_changed_at_80": [
+          23785,
+          786432
+        ],
+        "max_win_share_at_10": [
+          154857,
+          262144
+        ],
+        "tilt": [
+          95,
+          87
+        ],
+        "independent_tail_at_most_10_to_minus": 52
+      },
+      "single": {
+        "max_changed_at_80": [
+          23785,
+          786432
+        ],
+        "max_win_share_at_10": [
+          154857,
+          262144
+        ],
+        "tilt": [
+          95,
+          87
+        ],
+        "independent_tail_at_most_10_to_minus": 52
+      }
+    },
+    "projected": [
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 24020,
+        "ties": 233464,
+        "losses": 4660,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 3878716,
+          "interlock": 3325092,
+          "amend": 2419093,
+          "unfilled": 6514807
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 55829,
+        "ties": 201655,
+        "losses": 4660,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 5401892,
+          "interlock": 17098969,
+          "amend": 9343382,
+          "unfilled": 11238897
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 29578,
+        "ties": 232566,
+        "losses": 0,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 10462122,
+          "interlock": 5121305,
+          "amend": 953457,
+          "unfilled": 19892322
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 48843,
+        "ties": 205396,
+        "losses": 7905,
+        "recovered": 32904,
+        "gains": {
+          "dispatch": 1065540276,
+          "interlock": 1077069855,
+          "amend": 1088286747,
+          "unfilled": 1040302680
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 24020,
+        "ties": 233464,
+        "losses": 4660,
+        "recovered": 0,
+        "gains": {
+          "ticket": 12858847,
+          "release": 11191666,
+          "rewrite": 7656629,
+          "absent": 22770814
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 55829,
+        "ties": 201655,
+        "losses": 4660,
+        "recovered": 0,
+        "gains": {
+          "ticket": 14261056,
+          "release": 66437255,
+          "rewrite": 36471803,
+          "absent": 33939969
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 29578,
+        "ties": 232566,
+        "losses": 0,
+        "recovered": 0,
+        "gains": {
+          "ticket": 43434302,
+          "release": 20289820,
+          "rewrite": 1950621,
+          "absent": 95036417
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 48843,
+        "ties": 205396,
+        "losses": 7905,
+        "recovered": 32904,
+        "gains": {
+          "ticket": 1000391490,
+          "release": 1057996482,
+          "rewrite": 1109094933,
+          "absent": 864956955
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "wins": 48499,
+        "ties": 202834,
+        "losses": 10811,
+        "recovered": 0,
+        "gains": {
+          "parcel": 32658280,
+          "switch": 475435,
+          "overwrite": 23176085,
+          "blank": 54990606
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "local",
+        "wins": 58366,
+        "ties": 194240,
+        "losses": 9538,
+        "recovered": 0,
+        "gains": {
+          "parcel": 23238897,
+          "switch": 55091242,
+          "overwrite": 50611879,
+          "blank": 41191468
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "wins": 2981,
+        "ties": 258371,
+        "losses": 792,
+        "recovered": 0,
+        "gains": {
+          "parcel": 2628919,
+          "switch": 2027999,
+          "overwrite": 2982942,
+          "blank": 2686582
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "local",
+        "wins": 81343,
+        "ties": 180692,
+        "losses": 109,
+        "recovered": 32904,
+        "gains": {
+          "parcel": 1072280691,
+          "switch": 1105053177,
+          "overwrite": 1149004362,
+          "blank": 1053060096
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "wins": 48499,
+        "ties": 202834,
+        "losses": 10811,
+        "recovered": 0,
+        "gains": {
+          "curtain": 93238167,
+          "hinge": -30600553,
+          "fuse": 59100455,
+          "phantom": 118997603
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "local",
+        "wins": 58366,
+        "ties": 194240,
+        "losses": 9538,
+        "recovered": 0,
+        "gains": {
+          "curtain": 30159057,
+          "hinge": 192259264,
+          "fuse": 176595458,
+          "phantom": 6365447
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "wins": 2981,
+        "ties": 258371,
+        "losses": 792,
+        "recovered": 0,
+        "gains": {
+          "curtain": 6018675,
+          "hinge": 4669629,
+          "fuse": 8227875,
+          "phantom": 2869591
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": false
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "local",
+        "wins": 81343,
+        "ties": 180692,
+        "losses": 109,
+        "recovered": 32904,
+        "gains": {
+          "curtain": 950452383,
+          "hinge": 1121799269,
+          "fuse": 1314371185,
+          "phantom": 718416747
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 47654,
+        "ties": 212619,
+        "losses": 1871,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 6394790,
+          "interlock": 8102563,
+          "amend": 2729064,
+          "unfilled": 13889961
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 53525,
+        "ties": 198626,
+        "losses": 9993,
+        "recovered": 0,
+        "gains": {
+          "dispatch": 3997292,
+          "interlock": 13084863,
+          "amend": 6150221,
+          "unfilled": 10312693
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 32844,
+        "ties": 225701,
+        "losses": 3599,
+        "recovered": 5470,
+        "gains": {
+          "dispatch": 186012915,
+          "interlock": 187313565,
+          "amend": 187013505,
+          "unfilled": 185715579
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 53388,
+        "ties": 199324,
+        "losses": 9432,
+        "recovered": 32868,
+        "gains": {
+          "dispatch": 1074171240,
+          "interlock": 1082241288,
+          "amend": 1087465155,
+          "unfilled": 1061956212
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 47654,
+        "ties": 212619,
+        "losses": 1871,
+        "recovered": 0,
+        "gains": {
+          "ticket": 27500015,
+          "release": 32873814,
+          "rewrite": 11512135,
+          "absent": 70166166
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 53525,
+        "ties": 198626,
+        "losses": 9993,
+        "recovered": 0,
+        "gains": {
+          "ticket": 13726790,
+          "release": 52191582,
+          "rewrite": 25386568,
+          "absent": 42320705
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "wins": 32844,
+        "ties": 225701,
+        "losses": 3599,
+        "recovered": 5470,
+        "gains": {
+          "ticket": 193529358,
+          "release": 202300447,
+          "rewrite": 203255268,
+          "absent": 185965521
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "wins": 53388,
+        "ties": 199324,
+        "losses": 9432,
+        "recovered": 32868,
+        "gains": {
+          "ticket": 1044490966,
+          "release": 1084830783,
+          "rewrite": 1110379396,
+          "absent": 973454373
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "wins": 22265,
+        "ties": 234719,
+        "losses": 5160,
+        "recovered": 0,
+        "gains": {
+          "parcel": 7635665,
+          "switch": 4188526,
+          "overwrite": 2731931,
+          "blank": 16622430
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "local",
+        "wins": 53647,
+        "ties": 204587,
+        "losses": 3910,
+        "recovered": 0,
+        "gains": {
+          "parcel": 12748525,
+          "switch": 45020744,
+          "overwrite": 39064763,
+          "blank": 42520729
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "wins": 22621,
+        "ties": 234534,
+        "losses": 4989,
+        "recovered": 5925,
+        "gains": {
+          "parcel": 182781460,
+          "switch": 185236489,
+          "overwrite": 175191416,
+          "blank": 166175665
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "local",
+        "wins": 45571,
+        "ties": 213024,
+        "losses": 3549,
+        "recovered": 33323,
+        "gains": {
+          "parcel": 1049974344,
+          "switch": 1089074970,
+          "overwrite": 1093728422,
+          "blank": 1000524645
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "wins": 22265,
+        "ties": 234719,
+        "losses": 5160,
+        "recovered": 0,
+        "gains": {
+          "curtain": 23119998,
+          "hinge": 12651530,
+          "fuse": 6215591,
+          "phantom": 42513352
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "local",
+        "wins": 53931,
+        "ties": 204587,
+        "losses": 3626,
+        "recovered": 0,
+        "gains": {
+          "curtain": 5848425,
+          "hinge": 165359766,
+          "fuse": 144945698,
+          "phantom": 40746652
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "wins": 22621,
+        "ties": 234534,
+        "losses": 4989,
+        "recovered": 5925,
+        "gains": {
+          "curtain": 169749311,
+          "hinge": 169888563,
+          "fuse": 128591863,
+          "phantom": 113544462
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "local",
+        "wins": 42881,
+        "ties": 213024,
+        "losses": 6239,
+        "recovered": 33323,
+        "gains": {
+          "curtain": 902275750,
+          "hinge": 1080954542,
+          "fuse": 1106057734,
+          "phantom": 654945144
+        },
+        "denominator": 8589934592,
+        "necessary_conditions": true
+      }
+    ]
+  }
+}

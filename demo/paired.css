@@ -86,3 +86,18 @@
   #pairTrace { table-layout:fixed; }
   #pairedLab .band { gap:6px; }
 }
+
+#profiles .band, .profileGrid { margin-top:16px; }
+#profiles table { margin-top:10px; table-layout:fixed; }
+#profiles td,#profiles th { padding:6px 4px; white-space:normal; font-size:.85rem; }
+#profiles th:first-child { width:43%; }
+#profiles tbody button { width:100%; padding:9px 4px; background:var(--bg); color:var(--ink); font-weight:620; }
+#profiles button[aria-pressed=true] { background:var(--green-bg); color:var(--teal); outline:2px solid var(--teal); }
+#profileTotals button,#profileGaps td { font-family:var(--mono); }
+#profileGaps button { text-align:left; }
+@media (max-width:920px) { .profileGrid { grid-template-columns:1fr; } }
+@media (max-width:520px) {
+  #profiles table th,#profiles table td,#profiles tbody button { font-size:.75rem; padding:6px 2px; }
+  #profiles tbody button { min-height:42px; overflow-wrap:anywhere; }
+  #profiles table td { overflow-wrap:anywhere; }
+}

@@ -234,6 +234,52 @@ class SharedWorkload(unittest.TestCase):
             self.assertNotIn("worst_original_gain_upper",rec["with_original_means"])
 
 
+class Certificates(unittest.TestCase):
+    def test_small_exact_envelope_and_moment_product(self):
+        from fractions import Fraction
+        from tools.pooled_certificates import rational_limits,integer_tail
+        # One possible win in a hundred menus plus an option in every
+        # remaining menu to win one placement while losing another.
+        p = {((0,0),(1,0)):1,((0,0),(1,1)):99}
+        coverage,share = rational_limits(p,100)
+        self.assertEqual(coverage,Fraction(1,240))
+        self.assertEqual(share,Fraction(41,80))
+        # For 1,000 certain ties and tilt 2 the bound is 2^-60.
+        self.assertEqual(integer_tail({((0,0),):1000},1000,Fraction(2)),18)
+        with self.assertRaises(ValueError):
+            integer_tail(p,99,Fraction(2))
+        with self.assertRaises(ValueError):
+            rational_limits({((1,0),):1},1)
+
+    def test_check_both_checkpoint_maps_and_tampered_dual(self):
+        from tools.pooled_certificates import (SCALE,ORDER,orientations,enumerate_plans,
+                                               verify_multiplier)
+        from tools.sentinel_frontier import ordering
+        self.assertEqual(ORDER,ordering())
+        plans = enumerate_plans((DEV/"tables.bin").read_bytes()[:476])
+        group = [(i,None,None,None,None) for i in orientations((4,5,6,8))]
+        for panel in ("pulse","blackout"):
+            options = plans(group,panel)
+            self.assertGreater(len(options),1)
+            self.assertTrue(all(len(plan)==4 for plan in options))
+            targets = min(options)
+            pinned = [(t,a,b,0,0) for (t,*_),(a,b) in zip(group,targets,strict=True)]
+            self.assertIn(targets,plans(pinned,panel))
+            for alt in plans(pinned,panel):
+                for row,saved in zip(alt,targets,strict=True):
+                    self.assertTrue(all(new==0 or old!=0 for new,old in zip(row,saved,strict=True)))
+        weights = {"guarded/double/2/share":SCALE}
+        key, = weights
+        record = dict(nonzero_weights=weights,lower=-12*SCALE,upper=-6*SCALE,
+                      denominator=80*3*50*SCALE,status="excluded")
+        blocks = [(3,[{key:-2},{key:-3}])]
+        self.assertTrue(verify_multiplier(record,blocks,set(weights),50))
+        for altered in (dict(upper=-5*SCALE),dict(status="open"),
+                        dict(nonzero_weights={key:SCALE-1})):
+            with self.assertRaises(ValueError):
+                verify_multiplier(dict(record,**altered),blocks,set(weights),50)
+
+
 class Compact(unittest.TestCase):
     def test_progress_ignores_scores_and_truncation(self):
         from tools.pooled_summary import progress
@@ -249,6 +295,40 @@ class Compact(unittest.TestCase):
             self.assertFalse(record["sealed"])
             self.assertFalse(record["bound"])
             self.assertEqual(record["extra_blocks"],1)
+
+    def test_overlapping_outcomes_and_correlated_budgets(self):
+        from tools.pooled_summary import summarize,lines,overlap,outcome_counts,SUITES
+        cases = {(1,1):2,(1,0):3,(0,0):5,(1,-1):7,(0,-1):11,(-1,-1):13}
+        self.assertEqual(outcome_counts(cases),dict(win_only=5,loss_only=24,all_tied=5,
+                                                    mixed=7,won_every=2,lost_every=13))
+        summary = summarize(DEV,with_overlap=True)
+        self.assertEqual(len(summary["overlap"]),20)
+        self.assertIn("Unique devices"," ".join(lines(summary,"local")))
+        raw = (DEV/"ids.bin").read_bytes()
+        ids = np.frombuffer(raw,dtype="u1").reshape(512,2,2,7)
+        scores = json.loads(gzip.decompress((DEV/"scores.json.gz").read_bytes()))
+        for record in summary["overlap"]:
+            x,y = (audit.BUYERS.index(record[k]) for k in ("buyer","peer"))
+            ss = ("long","short") if record["workload"]=="inspected" else ("double","single")
+            gap = []
+            for s in ss:
+                totals = sum(np.array([a["complete"] for a in scores[c]]) for c in SUITES[s])
+                gap.append(totals[ids[...,x]]-totals[ids[...,y]])
+            matrix = np.stack(gap,axis=-1)
+            def check(view,stats):
+                lo = view.reshape(512,-1).min(axis=1)
+                hi = view.reshape(512,-1).max(axis=1)
+                self.assertEqual(stats,dict(all_tied=sum((lo==0)&(hi==0)),mixed=sum((lo<0)&(hi>0)),
+                                            win_only=sum((lo>=0)&(hi>0)),loss_only=sum((lo<0)&(hi<=0)),
+                                            won_every=sum(lo>0),lost_every=sum(hi<0)))
+            check(matrix,record["all_eight"])
+            for i,p in enumerate(("pulse","blackout")):
+                check(matrix[:,i],record["panels"][p]["both_lengths"])
+                for j,s in enumerate(ss):
+                    check(matrix[:,i,:,j],record["panels"][p][s])
+        summary["rows"][0]["wins"] += 1
+        with self.assertRaisesRegex(ValueError,"overlap margin"):
+            overlap(raw,scores,summary["rows"])
 
     def test_compact_coverage_and_receipt(self):
         from tools.pooled_summary import summarize,lines,check_gate

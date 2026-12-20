@@ -7,6 +7,7 @@ from argparse import ArgumentParser
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
+import gzip
 from hashlib import sha256
 from pathlib import Path
 from time import perf_counter
@@ -147,9 +148,17 @@ def bounds(rows,model,identity,raw,panel):
                 shared_workload_plan=joint_workloads(protected,raw))
 
 
-def audit(run,workers):
+def audit(run,workers,placements=None):
     cfg,ids,_ = registration(run)
     mounts = population(cfg,ids,workers)
+    if placements is not None:
+        check(not placements.resolve().is_relative_to(run.resolve()),"protect sealed study")
+        if placements.exists():
+            check(gzip.decompress(placements.read_bytes())==mounts.tobytes(),"different orientations")
+        else:
+            placements.parent.mkdir(exist_ok=True,parents=True)
+            with placements.open("xb") as f:
+                f.write(gzip.compress(mounts.tobytes(),compresslevel=6,mtime=0))
     model,identity = worker()
     records = read(run/"scores.json.gz")
     raw = [{c:values[i] for c,values in records.items()} for i in range(24)]
@@ -163,7 +172,7 @@ def audit(run,workers):
     return dict(analysis="exploratory conditional ceilings",receipt=digest(run/"receipt.json"),
                 checker=digest(Path(__file__)),dependencies={k:digest(ROOT/f"tools/{k}.py") for k in deps},
                 seeds=len(ids),orientations=4,order=list(ORDER),placements=sha256(mounts).hexdigest(),
-                scale=joint.SCALE,panels=results)
+                leaders=list(frontier.ordering()),scale=joint.SCALE,panels=results)
 
 
 if __name__=="__main__":
@@ -171,8 +180,9 @@ if __name__=="__main__":
     parser.add_argument("--run",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--workers",type=int,choices=(1,2,3,4),default=1)
+    parser.add_argument("--placements",type=Path,help="write or check a separate public placement archive")
     args = parser.parse_args()
     start = perf_counter()
-    report = audit(args.run.resolve(),args.workers)
+    report = audit(args.run.resolve(),args.workers,args.placements)
     save_audit(args.out,args.run,report)
     print("Matched independent placement bounds in",round(perf_counter()-start,2),"s")

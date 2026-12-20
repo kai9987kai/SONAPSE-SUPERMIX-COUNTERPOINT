@@ -96,7 +96,62 @@ for (const a of d.options) for (const z of d.peers) {
 }
 assert.equal(views,80);
 assert.equal(csv.length,81);
-const summary={format:"counterpoint.paired.browser.v1",receipt:d.receipt,deployments:ids.length,
+// Reconstruct per-device signs across all settings from the original
+// scores in a different order, including overlapping wins and losses.
+const joint={}, sizes=["double","single","long","short"];
+const totals=Object.fromEntries(sizes.map(name=>[name,Array.from({length:24},(_,k)=>
+  archive[name].cells.reduce((n,c)=>n+actual[c][k].complete,0))]));
+let deviceGaps=0,profileRows=0;
+assert.throws(()=>ui.profiles("invalid","local"));
+for (const a of d.options) for (const z of d.peers) {
+  const profile=ui.profiles(a,z), key=a+"-"+z;
+  assert.throws(()=>profile.at(d.seeds));
+  assert.throws(()=>profile.at(-1));
+  const x=d.buyers.indexOf(a),y=d.buyers.indexOf(z);
+  const rows=a==="targeted" && z==="guarded"?profile.csv().trim().split("\n"):null;
+  const labels=[];
+  const count=joint[key]=[Array(6).fill(0),Array(6).fill(0)];
+  for (let i=0; i<d.seeds; ++i) {
+    const values=profile.at(i);
+    assert.equal(values.length,16);
+    for (let checked=0; checked<2; ++checked) {
+      let lo=Infinity,hi=-Infinity;
+      for (let n=0; n<8; ++n) {
+        const j=n+8*checked, name=sizes[2*checked+n%2];
+        const p=Math.floor(n/4),b=Math.floor(n/2)%2;
+        if (i===0) {
+          const f=profile.fields[n];
+          assert.equal(f.panel,d.panels[p]);
+          assert.equal(f.budget,b+1);
+          assert.equal(checked?f.checked:f.length,name);
+          labels.push([name,f.panel,b+1].join("_"));
+        }
+        const addr=28*i+14*p+7*b;
+        const gap=totals[name][ids[addr+x]]-totals[name][ids[addr+y]];
+        assert.equal(values[j],gap);
+        lo=Math.min(lo,gap); hi=Math.max(hi,gap);
+        deviceGaps++;
+      }
+      const id=hi>0?(lo<0?3:1):(lo<0?2:0);
+      const {group,bins}=profile.columns[checked];
+      assert.equal(group[i],id);
+      assert.equal(bins[id][count[checked][id]++],i);
+      if (lo>0) assert.equal(bins[4][count[checked][4]++],i);
+      if (hi<0) assert.equal(bins[5][count[checked][5]++],i);
+    }
+    if (rows) {
+      assert.equal(rows[1+i],[i+d.first,a,z,...values].join(","));
+      profileRows++;
+    }
+  }
+  if (rows) {
+    assert.equal(rows.length,d.seeds+1);
+    assert.equal(rows[0],["seed","buyer","peer",...labels].join(","));
+  }
+  assert.deepEqual(count,profile.columns.map(c=>c.bins.map(v=>v.length)));
+}
+const summary={format:"counterpoint.paired.browser.v2",receipt:d.receipt,deployments:ids.length,
+  device_gaps:deviceGaps,profile_rows:profileRows,joint,
   seed_comparisons:checks,views,mixtures,seed_csv_rows:lines,reader:hash(read(root,"demo/paired.js")),
   checker:hash(fs.readFileSync(__filename)),data:hash(data)};
 if (fs.existsSync(out)) assert.deepEqual(JSON.parse(fs.readFileSync(out)),summary);

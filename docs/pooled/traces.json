@@ -1,0 +1,17 @@
+{
+  "format": "counterpoint.paired.playback.v1",
+  "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+  "examples": 949,
+  "matrices": 4608,
+  "filled": 26372,
+  "projected": 150994944,
+  "replayed": 91104,
+  "deployments": 1835008,
+  "questions": 3670016,
+  "checker": "4618cfa87bbf5032077c21a3a3e12eb452d9d2f47b80e344d8aca41cd6783ad4",
+  "reader": "4a50d4eea40a8291f2fb8e68fb2239722c09b9aeda7b65478ccae052a51f7c83",
+  "engine": "b57a28498ad1e9dce6bacd297d255f2d79105e5555bd8f758684f63e949513f8",
+  "export": "6872abe8d2f333ff163f0a2096adc5d456203d74b0e3e3374efc3d081822f156",
+  "data": "009355548913bfaea0ba81dccd01332d718d464f589b5a16ef74c2384b451ab1",
+  "study": "662bddc16e7237e17e6ddef3cef0995b45a11d331e4749e80b9928392f049432"
+}

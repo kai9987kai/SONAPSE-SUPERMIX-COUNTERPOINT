@@ -1,0 +1,50 @@
+{
+  "format": "counterpoint.pooled.audit.v1",
+  "mode": "intervals",
+  "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+  "checker": "b7cffb8bc52317a498f9afea52a47143540a17394d5b1c6b34b72b51b9050f68",
+  "extra": "e5c2c93f6d84a0de30c636ae3ad0271cc705ba314247a5b957f6999f3dcc898e",
+  "comparisons": 256,
+  "replicates": 20000,
+  "profiles": 178,
+  "distinct_joint_outcomes": [
+    1955,
+    311,
+    85,
+    5284,
+    3807,
+    347,
+    109,
+    17097
+  ],
+  "decisions": {
+    "inspected": {
+      "guarded": {
+        "passed": 8,
+        "strict": 0,
+        "positive": 8,
+        "required": 8
+      },
+      "local": {
+        "passed": 8,
+        "strict": 0,
+        "positive": 8,
+        "required": 8
+      }
+    },
+    "original": {
+      "guarded": {
+        "passed": 5,
+        "strict": 0,
+        "positive": 8,
+        "required": 8
+      },
+      "local": {
+        "passed": 8,
+        "strict": 0,
+        "positive": 8,
+        "required": 8
+      }
+    }
+  }
+}

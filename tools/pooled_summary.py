@@ -40,7 +40,64 @@ def check_gate(doc,n):
             "different gate")
 
 
-def summarize(run,wanted_digest=None):
+def outcome_counts(series):
+    """Classify devices once across a set of comparisons. Preserve ties."""
+    bins = Counter()
+    for signs,n in series.items():
+        win,loss = max(signs)>0,min(signs)<0
+        bins["mixed" if win and loss else "win_only" if win else "loss_only" if loss else "all_tied"] += n
+        bins["won_every"] += n*(min(signs)>0)
+        bins["lost_every"] += n*(max(signs)<0)
+    return {k:bins[k] for k in ("all_tied","win_only","loss_only","mixed","won_every","lost_every")}
+
+
+def overlap(ids,scores,rows):
+    """Count complete device profiles, preserving correlations across budgets and jobs."""
+    profiles = Counter(ids[i:i+28] for i in range(0,len(ids),28))
+    sums = {s:[sum(scores[c][i]["complete"] for c in cs) for i in range(24)]
+            for s,cs in SUITES.items()}
+    table = {(r["buyer"],r["peer"],r["suite"],r["panel"],r["budget"]):r for r in rows}
+    result = []
+    for kind,lengths in (("inspected",("long","short")),("original",("double","single"))):
+        for buyer in BUYERS:
+            if buyer in PEERS:
+                continue
+            for peer in PEERS:
+                a,b = BUYERS.index(buyer),BUYERS.index(peer)
+                joint = Counter()
+                for profile,n in profiles.items():
+                    outcome = []
+                    for ix in range(0,28,7):
+                        for suite in lengths:
+                            v = sums[suite]
+                            delta = v[profile[ix+a]]-v[profile[ix+b]]
+                            outcome.append((delta>0)-(delta<0))
+                    joint[tuple(outcome)] += n
+                for i,p in enumerate(PRIMARY):
+                    for j,s in enumerate(lengths):
+                        for k in (1,2):
+                            slot = 4*i+2*(k-1)+j
+                            r = table[buyer,peer,s,p,k]
+                            for sign,field in ((1,"wins"),(0,"ties"),(-1,"losses")):
+                                require(sum(n for y,n in joint.items() if y[slot]==sign)==r[field],
+                                        "different overlap margin")
+                def report(ix):
+                    counts = Counter()
+                    for y,n in joint.items():
+                        counts[tuple(y[i] for i in ix)] += n
+                    return outcome_counts(counts)
+                panels = {}
+                for i,p in enumerate(PRIMARY):
+                    offset = i*4
+                    panels[p] = dict(both_lengths=report(range(offset,offset+4)))
+                    for j,s in enumerate(lengths):
+                        panels[p][s] = report((offset+j,offset+j+2))
+                result.append(dict(workload=kind,buyer=buyer,peer=peer,
+                                   all_eight=outcome_counts(joint),panels=panels))
+    return result
+
+
+def summarize(run,wanted_digest=None,with_overlap=False):
     record = (run/"receipt.json").read_bytes()
     stamp = sha256(record).hexdigest()
     require(not wanted_digest or stamp==wanted_digest,"unexpected paired receipt")
@@ -118,8 +175,11 @@ def summarize(run,wanted_digest=None):
                                      wins=w,ties=n-w-l,losses=l,gain=gain,crossed=doc["crossed95"],
                                      passed=outcome["consistent"],failed=doc["failed"]))
     require(decisions==json.loads(blob("decisions.json")) and len(rows)==256,"different decisions")
-    return dict(receipt=stamp,mode=start["mode"],seeds=n,pairs=m*8,variants=m*16,checks=decisions,
-                comparisons=len(rows),rows=rows)
+    result = dict(receipt=stamp,mode=start["mode"],seeds=n,pairs=m*8,variants=m*16,checks=decisions,
+                  comparisons=len(rows),rows=rows)
+    if with_overlap:
+        result["overlap"] = overlap(ids,scores,rows)
+    return result
 
 
 def lines(data,peer,buyer=None):
@@ -135,6 +195,20 @@ def lines(data,peer,buyer=None):
         lo,hi = row["crossed"]
         yield (f"{row['suite']:9} {row['panel']:8} {row['budget']} {row['buyer']:9} {100*row['gain']:+7.3f} "
                f"{100*lo:8.3f} to {100*hi:7.3f} {values:>19}  {row['failed'] or 'passed'}")
+    if "overlap" in data:
+        yield "Unique devices. Counts partition the seeds. Won every is a subset of only wins."
+        yield "Workload    Buyer     Checks            Tied all  Only wins  Only losses  Both  Won every"
+        for r in data["overlap"]:
+            if r["peer"]!=peer or r["buyer"]!=(buyer or ("targeted" if r["workload"]=="inspected" else "pooled")):
+                continue
+            def line(label,v):
+                return (f"{r['workload']:11} {r['buyer']:9} {label:18} {v['all_tied']:8} "
+                        f"{v['win_only']:10} {v['loss_only']:12} {v['mixed']:5} {v['won_every']:10}")
+            yield line("all 8",r["all_eight"])
+            for name,checks in r["panels"].items():
+                for suite,value in checks.items():
+                    label = "both" if suite=="both_lengths" else suite
+                    yield line(name+" "+label,value)
     yield "Receipt SHA-256 "+data["receipt"]
 
 
@@ -144,13 +218,14 @@ if __name__=="__main__":
     parser.add_argument("--peer",choices=PEERS,default="guarded")
     parser.add_argument("--buyer",choices=[a for a in BUYERS if a not in PEERS])
     parser.add_argument("--json",action="store_true")
+    parser.add_argument("--overlap",action="store_true",help="unique devices across both budgets and lengths")
     parser.add_argument("--sha256")
     parser.add_argument("--progress",action="store_true",help="counts only, without scores")
     args = parser.parse_args()
     if args.progress:
-        if args.sha256 or args.buyer:
-            parser.error("buyer and receipt require a results summary")
+        if args.sha256 or args.buyer or args.overlap:
+            parser.error("buyer, receipt and overlap require a results summary")
         print(json.dumps(progress(args.run)))
     else:
-        data = summarize(args.run,args.sha256)
+        data = summarize(args.run,args.sha256,args.overlap)
         print(json.dumps(data) if args.json else "\n".join(lines(data,args.peer,args.buyer)))

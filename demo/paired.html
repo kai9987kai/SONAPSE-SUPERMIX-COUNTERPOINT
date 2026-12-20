@@ -96,6 +96,25 @@
           <label class="pin"><input type="checkbox" id="hold">Keep this seed when comparing</label>
         </div>
       </div>
+      <details id="profiles">
+        <summary>Did the same devices improve at both budgets?</summary>
+        <div class="band">
+          <h3 id="profileHead"></h3>
+          <button type="button" class="outline" id="profileCSV">Device gaps CSV ↓</button>
+        </div>
+        <p class="note">Each column counts each device once across eight conditions. Both schedules, both lengths and both budgets are included. Tap a count to cycle through matching devices. The highlighted group contains the selected device.</p>
+        <div class="twin profileGrid">
+          <div>
+            <table id="profileTotals" aria-label="Unique devices across eight conditions"></table>
+            <p class="note" id="profileAll"></p>
+          </div>
+          <div>
+            <h3 id="profileSeed" aria-live="polite"></h3>
+            <p class="note">The signed gap counts extra complete pairs. Choose a row to set the comparison above while keeping this device.</p>
+            <table id="profileGaps" aria-label="Complete-pair gaps for the selected device"></table>
+          </div>
+        </div>
+      </details>
       <details id="pairedLab">
         <summary>Inspect the paid questions and replay a matched job</summary>
         <p id="labStatus" role="status"></p>
