@@ -132,6 +132,29 @@ class Analysis(unittest.TestCase):
                 self.assertLessEqual(interval["bonferroni_lower"],interval["crossed_lower"])
                 self.assertEqual(bool(failures(summary,test,SUITES[s],len(chosen))),not test["consistent"])
 
+    def test_progress_ignores_partial_files_and_never_reads_scores(self):
+        from tools.sentinel_summary import progress, progress_lines
+        with TemporaryDirectory() as folder:
+            run = Path(folder)
+            (run/"start.json").write_bytes((DEV/"start.json").read_bytes())
+            for d in ("seeds","inputs","cases"):
+                (run/d).mkdir()
+            for f in ("seeds/27001.json.gz","seeds/27002.json.gz.partial","seeds/999999.json.gz",
+                      "inputs/pilot-history.audit.json","cases/pilot-history.bin.json","selection.json"):
+                (run/f).write_bytes(b"unreadable")
+            before = progress(run)
+            self.assertEqual((before["completed_seeds"],before["extra_seeds"]),(1,1))
+            self.assertEqual(before["next_shard"],"pilot-history")
+            self.assertEqual(before["scored_pairs"],0)
+            self.assertFalse(before["sealed"])
+            (run/"cases/pilot-history.bin.gz").write_bytes(b"unreadable")
+            after = progress(run)
+            self.assertEqual(after["scored_pairs"],before["input_pairs"])
+            self.assertEqual(after["scored_pairs"]*42,after["pairs"]*34)
+            self.assertEqual(after["completed_shards"],1)
+            self.assertEqual(after["next_shard"],"pilot-dispatch")
+            self.assertIn("Unexpected seed checkpoint files"," ".join(progress_lines(after)))
+
     def test_standard_library_summary_and_receipt_pin(self):
         from tools.sentinel_summary import summarize
         rows = summarize(DEV,"guarded",True,digest(DEV/"receipt.json"))

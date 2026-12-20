@@ -22,6 +22,64 @@ def require(value,message):
         raise ValueError(message)
 
 
+def progress(run):
+    """Read checkpoint names and the public design. Never open unsealed scores."""
+    start = json.loads((run/"start.json").read_bytes())
+    cfg = start["config"]
+    mode = start["mode"]
+    require(cfg["version"]==11 and mode in ("locked","development"),"unexpected run")
+    seeds = {f"{s}.json.gz" for s in cfg["seeds"]}
+    present = {x.name for x in (run/"seeds").glob("*.json.gz")}
+    if mode=="development":
+        n = cfg["development"]["n"]
+        blocks = {"pilot-history":34*n}
+        blocks.update({"pilot-"+c:n for s in ("long","short") for c in SUITES[s]})
+    else:
+        policy = cfg["locked"]
+        blocks = {"prior-"+str(i):34*policy["history_n"] for i in range(policy["history_blocks"])}
+        blocks.update({f"{c}-{i}":32**3 for s in ("long","short") for c in SUITES[s]
+                       for i in range(policy["crossings"])})
+    ready = {key for key in blocks if (run/"inputs"/(key+".audit.json")).is_file()}
+    scored = {key for key in ready if (run/"cases"/(key+".bin.json")).is_file()
+              and (run/"cases"/(key+".bin.gz")).is_file()}
+    reports = sum((run/(s+"-decision.json")).is_file() for s in SUITES)
+    sealed = (run/"receipt.json").is_file()
+    if sealed:
+        stage = "receipt written"
+    elif reports==len(SUITES):
+        stage = "building receipt"
+    elif (run/"scores.json.gz").is_file():
+        stage = "paired inference"
+    elif len(scored)==len(blocks):
+        stage = "checking history separation"
+    elif (run/"selection.json").is_file():
+        stage = "generating or scoring cases"
+    elif (run/"training.json.gz").is_file():
+        stage = "history indexing and validation"
+    elif seeds<=present:
+        stage = "consolidating seed checkpoints"
+    else:
+        stage = "training"
+    return dict(mode=mode,stage=stage,completed_seeds=len(seeds & present),seeds=len(seeds),
+                extra_seeds=len(present-seeds),input_pairs=sum(blocks[s] for s in ready),
+                scored_pairs=sum(blocks[s] for s in scored),pairs=sum(blocks.values()),
+                completed_shards=len(scored),shards=len(blocks),reports=reports,
+                next_shard=next((s for s in blocks if s not in scored),None),sealed=sealed)
+
+
+def progress_lines(data):
+    yield f"V11 {data['mode']} / {data['stage']}"
+    yield (f"Seed checkpoints {data['completed_seeds']:,}/{data['seeds']:,}   "
+           f"Pair blocks {data['completed_shards']}/{data['shards']}   Suite reports {data['reports']}/4")
+    yield (f"Inputs {data['input_pairs']:,}   Scored {data['scored_pairs']:,}/{data['pairs']:,} "
+           f"({data['scored_pairs']/data['pairs']:.1%} of pairs)")
+    if data["next_shard"]:
+        yield "First unfinished block   "+data["next_shard"]
+    if data["extra_seeds"]:
+        yield "Unexpected seed checkpoint files   "+str(data["extra_seeds"])
+    yield "File counts only. This does not check the process, verify the seal or expose scores."
+
+
 def summarize(run, peer="guarded", all_panels=False, wanted_digest=None):
     raw = (run/"receipt.json").read_bytes()
     stamp = sha256(raw).hexdigest()
@@ -129,6 +187,10 @@ if __name__=="__main__":
     parser.add_argument("--all",action="store_true",help="show all 17 schedules")
     parser.add_argument("--sha256",help="check a trusted run receipt digest")
     parser.add_argument("--json",action="store_true")
+    parser.add_argument("--progress",action="store_true",help="Show counts without reading any results")
     args = parser.parse_args()
-    evidence = summarize(args.run,args.peer,args.all,args.sha256)
-    print(json.dumps(evidence,indent=2) if args.json else "\n".join(lines(evidence)))
+    if args.progress and (args.all or args.sha256):
+        parser.error("Use --all or --sha256 with a results summary")
+    evidence = progress(args.run) if args.progress else summarize(args.run,args.peer,args.all,args.sha256)
+    show = progress_lines if args.progress else lines
+    print(json.dumps(evidence,indent=2) if args.json else "\n".join(show(evidence)))

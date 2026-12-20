@@ -1,0 +1,56 @@
+{
+  "prior": "be6dae7ef716dffb3c84a0ac9e843b8f1ae203c1",
+  "source": "8285cf51e65b1c801350c8ebbfe4cad6597d51e5b93e0c775d751d4858a0b4bd",
+  "current": "b57a28498ad1e9dce6bacd297d255f2d79105e5555bd8f758684f63e949513f8",
+  "checker": "bfb73356bc62125e8f807c6faeb32b810ca8b9556bb49c2ad23b3bbb0d5ee34d",
+  "editions": {
+    "2": {
+      "library": "56fea041d43bd12a9d8f58bad33bd4050d42cecf5aad7285f0d4f6dc28b2a77f",
+      "panels": 1,
+      "cases": 0
+    },
+    "3": {
+      "library": "44c7a6d386b83ef7d9e9b1dab0ebf9a27cf6a2e225c159aaf4171abca901cab9",
+      "panels": 1,
+      "cases": 0
+    },
+    "4": {
+      "library": "243c8b988d18c0cd51db9d9854cedf211bb1d5f4f8650dd2543074c66a0f00e9",
+      "panels": 1,
+      "cases": 3
+    },
+    "5": {
+      "library": "1571ddb1f1acd97504478e9610d10e8a944eab82d2a2553d5669fc6e1846d802",
+      "panels": 2,
+      "cases": 1473
+    },
+    "6": {
+      "library": "4a4949aafe69471bd6330d4a7dff40a962c0cd2f1950295d67b1c4e2879b5424",
+      "panels": 5,
+      "cases": 1874
+    },
+    "7": {
+      "library": "348776876ffd569fea389492c036b9441b0f232d48b8a420c026c3054c74465a",
+      "panels": 7,
+      "cases": 2227
+    },
+    "8": {
+      "library": "9199ea2815a476f4d6c7be467a57de89118cfed1a045a650453338ba33ecbdfa",
+      "panels": 11,
+      "cases": 5029
+    },
+    "9": {
+      "library": "2d704d28c8bbcf30aa9f4e773c90e1f5c651398421bf7e8b639dd1757bdb24ba",
+      "panels": 15,
+      "cases": 11046
+    },
+    "10": {
+      "library": "4169dcaeffc05339238eb7352a8be5a833bde02315859a6a81a97e58574eec32",
+      "panels": 15,
+      "cases": 33492
+    }
+  },
+  "cases": 55144,
+  "generated": 1416,
+  "pairTicks": 8901048
+}

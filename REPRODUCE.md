@@ -5,12 +5,13 @@
 Use the project root, CPython 3.12.10 and LF endings. Keep every earlier sealed run. NumPy 2.4.3 is needed for campaign replay and the offline audits. The public policy refit also uses SciPy 1.17.1. See [environment pins](requirements-v11.txt), the [registration](configs/freeze-v11.json), [test design](PROTOCOL-v11.md) and [additional checks](docs/v11-diagnostic-plan.md). For a compact summary with the standard library alone, run the following.
 
 ~~~sh
+python -B -S -m tools.sentinel_summary --progress
 python -B -S -m tools.sentinel_summary
 python -B -S -m tools.sentinel_summary --peer local
 python -B -S -m tools.sentinel_summary --all --json
 ~~~
 
-The summary checks selected file digests, paired means, seed counts and family differences. It reads the archived intervals. Use `--sha256` with the expected digest of `runs/v11/receipt.json` to pin the run. Full verification reconstructs the question plans from the public setup, consumes the recorded answers in order, regenerates all validation and held-out cases and repeats the paired analysis.
+During a running experiment, use only the progress command. It reports saved checkpoint and pair counts without opening scores. It cannot tell if a process is currently active. For a sealed study the ordinary summary checks selected file digests, paired means, seed counts and family differences. It reads the archived intervals. Use `--sha256` with the expected digest of `runs/v11/receipt.json` to pin the run. Full verification reconstructs the question plans from the public setup, consumes the recorded answers in order, regenerates all validation and held-out cases and repeats the paired analysis.
 
 ~~~sh
 python -B -u -m tools.train_sentinel --verify
@@ -59,6 +60,21 @@ python -B -m tools.sentinel_case --seed 401001 --suite long --panel pulse --peer
 To regenerate the first examples on a fresh path, run `python -B -m tools.sentinel_examples --out build/check-v11/examples`. Check the supplied exports with `python -B -m tools.sentinel_examples --out examples/v11/replays --verify`.
 
 The first inspected pair follows 557,056 pairs on the existing families. To check an export round trip, append its output directory to the Node command. See [interactive playback](docs/v11-viewer.md), [device plans](READ-PLANS.md) and [planning assumptions](docs/v11-planning.md) for the difference between canonical scoring and a field installation.
+
+For a regression check on Live, compare the extended engine with the original file from commit `be6dae7`. The archived fixture is pinned to the Git blob. The checker visits every stored case and 24 deterministic practice cases per panel, including V2 and V3 practice. It compares events, states, outputs, first errors and summaries.
+
+~~~sh
+node tools/sentinel_legacy.cjs tests/fixtures/live-engine-v10.js docs/v11/legacy.json
+~~~
+
+### Offline copies
+
+From a Git checkout, run the following commands with a new output directory. The packager reads a committed tree and rejects modified, missing, extra or duplicate entries. It checks all local HTML links in the demo, and exercises both field readers in isolation on 15 answer prefixes. Use `--part reader`, `--part demo` or `--part full` for one archive. Use `--revision` to name the original commit when verifying from a later checkout. The ZIP comment gives the source revision. Compare each ZIP with the accompanying SHA-256 file before extracting.
+
+~~~sh
+python -B -S -m tools.package_sentinel --out build/check-v11/zips
+python -B -S -m tools.package_sentinel --out build/check-v11/zips --verify
+~~~
 
 ## V10 · Two-job and V9 consistency tests against Local
 
