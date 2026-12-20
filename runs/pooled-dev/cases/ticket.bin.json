@@ -1,0 +1,337 @@
+{
+  "sha256": "c2204499c08bc1f3464c4fa66836220ddb11c86691c2eabe364fd4bc41648d47",
+  "inputs": "65dd63a8fa3f4e2f9c8b75d3e60eafe62ab6a482f064ec8960a087a43106544d",
+  "scores": [
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 512,
+        "complete": 512,
+        "correct": 1024,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 0,
+        "tick_correct": 148602,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 141,
+        "complete": 15,
+        "correct": 382,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 406,
+        "tick_correct": 144286,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 220,
+        "complete": 8,
+        "correct": 440,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 438,
+        "tick_correct": 143150,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 182,
+        "complete": 3,
+        "correct": 364,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 438,
+        "tick_correct": 143672,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 182,
+        "complete": 6,
+        "correct": 364,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 486,
+        "tick_correct": 143574,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 215,
+        "complete": 35,
+        "correct": 430,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 370,
+        "tick_correct": 145096,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 207,
+        "complete": 0,
+        "correct": 414,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 376,
+        "tick_correct": 143300,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 218,
+        "complete": 2,
+        "correct": 436,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 312,
+        "tick_correct": 143746,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 212,
+        "complete": 22,
+        "correct": 424,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 312,
+        "tick_correct": 144978,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 214,
+        "complete": 21,
+        "correct": 428,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 312,
+        "tick_correct": 144370,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 160,
+        "complete": 19,
+        "correct": 432,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 258,
+        "tick_correct": 144812,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 187,
+        "complete": 23,
+        "correct": 374,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 404,
+        "tick_correct": 144660,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 218,
+        "complete": 6,
+        "correct": 436,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 312,
+        "tick_correct": 144488,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 207,
+        "complete": 5,
+        "correct": 414,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 376,
+        "tick_correct": 144582,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 178,
+        "complete": 20,
+        "correct": 356,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 436,
+        "tick_correct": 144622,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 150,
+        "complete": 9,
+        "correct": 300,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 518,
+        "tick_correct": 144250,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 193,
+        "complete": 21,
+        "correct": 386,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 394,
+        "tick_correct": 144692,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 160,
+        "complete": 8,
+        "correct": 320,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 516,
+        "tick_correct": 144168,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 218,
+        "complete": 2,
+        "correct": 436,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 312,
+        "tick_correct": 143746,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 207,
+        "complete": 1,
+        "correct": 414,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 376,
+        "tick_correct": 144042,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 163,
+        "complete": 22,
+        "correct": 438,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 282,
+        "tick_correct": 144766,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 178,
+        "complete": 25,
+        "correct": 356,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 398,
+        "tick_correct": 145048,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 217,
+        "complete": 21,
+        "correct": 434,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 342,
+        "tick_correct": 144858,
+        "ticks": 148602
+      }
+    },
+    {
+      "ticket": {
+        "groups": 512,
+        "successes": 184,
+        "complete": 16,
+        "correct": 368,
+        "unknown_correct": 0,
+        "unknown_total": 0,
+        "false_abstain": 402,
+        "tick_correct": 144148,
+        "ticks": 148602
+      }
+    }
+  ],
+  "controls": {
+    "ticket": {
+      "groups": 512,
+      "successes": 512,
+      "complete": 512,
+      "correct": 1024,
+      "unknown_correct": 0,
+      "unknown_total": 0,
+      "false_abstain": 0,
+      "tick_correct": 148602,
+      "ticks": 148602
+    }
+  },
+  "shape": [
+    24,
+    512,
+    2,
+    2
+  ]
+}

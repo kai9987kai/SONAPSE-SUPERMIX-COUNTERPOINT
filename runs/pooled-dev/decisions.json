@@ -1,0 +1,30 @@
+{
+  "inspected": {
+    "guarded": {
+      "passed": 5,
+      "strict": 0,
+      "positive": 8,
+      "required": 8
+    },
+    "local": {
+      "passed": 2,
+      "strict": 0,
+      "positive": 8,
+      "required": 8
+    }
+  },
+  "original": {
+    "guarded": {
+      "passed": 0,
+      "strict": 0,
+      "positive": 8,
+      "required": 8
+    },
+    "local": {
+      "passed": 4,
+      "strict": 0,
+      "positive": 8,
+      "required": 8
+    }
+  }
+}

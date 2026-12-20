@@ -1,0 +1,11 @@
+{
+  "study": "pooled-v1",
+  "development": {"first": 31001, "seeds": 512, "key": 20241377, "pairs_per_family": 512, "draws": 256, "bootstrap_seed": 83900241},
+  "locked": {"first": 801001, "seeds": 65536, "key": 1749058091, "pairs_per_family": 32768, "draws": 20000, "bootstrap_seed": 174024385},
+  "panels": ["pulse", "blackout"],
+  "arms": ["pooled", "targeted", "standard", "guarded", "local", "mean", "balanced"],
+  "budgets": [1, 2],
+  "setup": 72,
+  "answers_per_replay": 2,
+  "controller_bytes": 476
+}
