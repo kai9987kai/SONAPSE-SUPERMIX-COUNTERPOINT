@@ -136,6 +136,8 @@ function pairedReader(data) {
 
 function openPaired(data) {
   const ui=pairedReader(data);
+  const ranges=typeof pairedRanges==="function" && globalThis.PairedRates ?
+    pairedRanges(data,globalThis.PairedRates,ui.ids) : null;
   const $=id=>document.getElementById(id);
   const fmt=v=>v.toLocaleString("en-US");
   const cap=k=>k[0].toUpperCase()+k.slice(1);
@@ -301,6 +303,10 @@ function openPaired(data) {
     const {length,panel,budget,buyer,peer}=current;
     const percent=Number($("rate").value);
     $("mixOutput").textContent=percent+"%";
+    if (ranges) {
+      ranges.render(current,percent);
+      $("allRates").hidden=false;
+    }
     $("mixContext").textContent=`Gains against ${cap(peer)} in percentage points for ${title[length].toLowerCase()} on ${cap(panel)} at ${budget} ${budget===1?"replay":"replays"}. The remaining ${100-percent}% of jobs have no checks.`;
     const range=r=>{
       if (!r.possible) return "No rate";
@@ -346,6 +352,20 @@ function openPaired(data) {
     const a=document.createElement("a");
     a.href=url; a.download="paired-"+name+".csv"; a.click();
     setTimeout(()=>URL.revokeObjectURL(url),30000);
+  }
+  if (ranges) {
+    $("rateCSV").onclick=()=>download(ranges.csv(),"inspection-rates");
+    $("rateRowsCSV").onclick=()=>{
+      const percent=Number($("rate").value);
+      download(ranges.tableCSV(current,percent),current.buyer+"-"+current.peer+"-"+percent+"pct");
+    };
+    $("rangeRows").onclick=e=>{
+      const b=e.target.closest("button");
+      if (!b) return;
+      for (const k of ["length","panel","budget"]) $(k).value=b.dataset[k];
+      render(true);
+      $("rangeRows").querySelector('[aria-pressed="true"]').focus({preventScroll:true});
+    };
   }
   $("export").onclick=()=>download(ui.effectCSV(),"conditions");
   $("download").onclick=()=>download(ui.seedCSV(record),controls.map(k=>current[k]).join("-"));

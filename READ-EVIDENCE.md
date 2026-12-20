@@ -20,8 +20,31 @@ python -B -S -m tools.pooled_summary
 python -B -S -m tools.pooled_summary --peer local
 python -B -S -m tools.pooled_summary --buyer targeted
 python -B -S -m tools.pooled_summary --buyer pooled
+python -B -S -m tools.pooled_summary --overlap
 python -B -S -m tools.pooled_summary --json
+python -B -S -m tools.pooled_certificates
+python -B -S -m tools.pooled_sensitivity
 ~~~
+
+[Follow-up results](docs/pooled/results.md) show which conditions passed. The optional `--overlap` groups all scores of one device before counting it. *Only wins* allows ties and requires at least one win, *Only losses* is the converse and *Both* means at least one win and one loss. *Won every* is already included under *Only wins*. Each schedule has two tests per job length or four when combined. `--json --overlap` includes all five buyers against both comparators.
+
+## How much could the buyer change?
+
+The [standalone certificate checker](tools/pooled_certificates.py) takes the archived controls and all four public placements per menu as inputs. It checks the public orientation order using the menu seeds and derives each probe response from the saved reference controller. It then enumerates nested deployment maps, verifies the integer upper bounds for both studies and checks the two original Pulse limits without exact or earlier-checkpoint restrictions. No optimization software is needed. The full audits separately reconstruct Guarded and Local and verify their inputs. These conditional calculations assume equally likely placements. They do not replace any experimental result.
+
+The [installation check](docs/pooled-sensitivity.md) counts the fewest permitted orientation changes that can reverse a family gain, a frequency requirement or an overall mean. Both methods receive the new answers. The job sample and number of devices stay fixed. It does not rerun the confidence interval.
+
+## How much inspection is needed?
+
+Use the same fraction of jobs with two checks in every family. The remaining jobs have none. These commands read a report, compare a second buyer and recalculate the whole [sensitivity analysis](docs/pooled-mixture-plan.md) from the stored joint draws, respectively.
+
+~~~sh
+python -B -S -m tools.pooled_mixture --rate 85 --peer both
+python -B -S -m tools.pooled_mixture --rate 0 --buyer pooled --peer guarded
+python -B -S -m tools.pooled_mixture --verify
+~~~
+
+In this output *met* means that five family and device thresholds hold and the lower edge of the shared empirical band for the mean is positive. A round bracket excludes the displayed endpoint. A square bracket includes it. For exact rational boundaries use [mixtures.json](docs/pooled/mixtures.json). This additional check leaves all registered verdicts in place.
 
 ## What the reader checks
 

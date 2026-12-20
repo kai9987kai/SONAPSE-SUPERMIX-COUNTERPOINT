@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="sentinel.css">
   <link rel="stylesheet" href="paired.css">
   <script defer src="paired-data.js"></script>
+  <script defer src="paired-rates.js"></script>
+  <script defer src="paired-rateview.js"></script>
   <script defer src="live-engine.js"></script>
   <script defer src="paired-replay.js"></script>
   <script defer src="paired.js"></script>
@@ -66,6 +68,30 @@
         <summary>What if only some jobs are inspected?</summary>
         <label for="rate">Jobs with both checks <output id="mixOutput" for="rate"></output></label>
         <input id="rate" type="range" min="0" max="100" step="1" value="50">
+        <article id="allRates" hidden>
+          <div class="band"><h3 id="rangeHead"></h3>
+            <button type="button" class="outline" id="rateCSV">All rates CSV ↓</button>
+          </div>
+          <p id="rangeTally" aria-live="polite"></p>
+          <p class="rateKey"><span id="familyOnly">Family and device thresholds only</span><span>Thresholds met and positive lower band</span></p>
+          <div id="rangePlot"></div>
+          <p id="rangeSpan"></p>
+          <p id="rangeDetail" class="note"></p>
+          <details id="rateTable">
+            <summary>See all eight conditions and reasons for misses</summary>
+            <div class="band">
+              <p class="note">Choose a row to inspect it. Win share uses changed devices only.</p>
+              <button type="button" class="outline" id="rateRowsCSV">Eight rows CSV ↓</button>
+            </div>
+            <table aria-label="Conditions at the selected inspection rate">
+              <thead><tr><th>Condition</th><th>Gain / lower edge</th><th>Smallest family gain</th>
+                <th>Wins / ties / losses</th><th>At this rate</th></tr></thead>
+              <tbody id="rangeRows"></tbody>
+            </table>
+            <p class="note">A positive gain is required in every family. At least 10% of devices must change, with wins on at least 80% of changes. Together those rates ensure the one-sided win bound on this sample. The loss bound and lower edge are checked separately.</p>
+          </details>
+          <p class="note" id="rateExplain"></p>
+        </article>
         <p id="mixContext"></p>
         <div class="tableWrap"><table id="mixtureTable" aria-label="Buyer gains at the chosen inspection rate"></table></div>
         <p class="note">The range in the last column gives the inspection rates where all four family gains are positive. Endpoints are rounded. This calculation weights jobs equally within each version and leaves the buyer fixed. It gives no new confidence interval or consistency verdict.</p>

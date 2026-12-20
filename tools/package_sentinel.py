@@ -27,7 +27,8 @@ COMPACT = ("READ-EVIDENCE.md","VERDICT-v11.md","PROTOCOL-v11.md","configs/freeze
            "docs/v11-diagnostic-plan.md","docs/v11-transfer-plan.md","docs/v11-planning.md","docs/v11-audit.md",
            "tools/__init__.py","tools/sentinel_summary.py","runs/v11/receipt.json",
            "tools/pooled_summary.py","tools/pooled_certificates.py","tools/pooled_sensitivity.py",
-           "docs/pooled-sensitivity.md","runs/v11-placements.bin.gz",
+           "docs/pooled-sensitivity.md","runs/v11-placements.bin.gz","docs/pooled-mixture-plan.md",
+           "tools/pooled_mixture.py","tools/pooled_draws.py","runs/pooled-mixture.bin.gz","demo/paired-rates.js",
            "runs/pooled-placements.bin.gz","PROTOCOL-pooled.md","docs/pooled-diagnostics.md",
            "docs/pooled-stability-plan.md",
            "configs/pooled.json","configs/pooled-policy.json","configs/freeze-pooled.json",
@@ -84,6 +85,7 @@ def check_demo(archive,prefix,files):
     required = {"demo/sentinel-"+name+".js" for name in ("models","data","traces","library")}
     required.update({"demo/sentinel.html","demo/live.html","demo/index.html","demo/paired.html",
                      "demo/paired-data.js","demo/paired.js","demo/paired.css",
+                     "demo/paired-rateview.js","demo/paired-rates.js",
                      "demo/paired-replay.js","demo/paired-examples.js","demo/live-engine.js"})
     check(required<=files.keys(),"missing viewer files")
     count = 0
@@ -156,7 +158,8 @@ def check_evidence(archive,prefix,files):
     with TemporaryDirectory() as tmp:
         parent = Path(tmp)/prefix
         certificate_data = ("docs/v11/ceiling.json","docs/v11/frontier.json","docs/v11/joint.json",
-                            "docs/pooled/bounds.json","docs/pooled/certificates.json","docs/pooled/sensitivity.json")
+                            "docs/pooled/bounds.json","docs/pooled/certificates.json","docs/pooled/sensitivity.json",
+                            "docs/pooled/mixtures.json")
         for name in (*COMPACT,*certificate_data):
             path = parent/name
             path.parent.mkdir(exist_ok=True,parents=True)
@@ -177,6 +180,8 @@ def check_evidence(archive,prefix,files):
         for name in ("pooled_certificates","pooled_sensitivity"):
             cmd = [sys.executable,"-B","-S","-m","tools."+name]
             subprocess.run(cmd,cwd=parent,env=env,check=True)
+        cmd = [sys.executable,"-B","-S","-m","tools.pooled_mixture","--verify"]
+        subprocess.run(cmd,cwd=parent,env=env,check=True,stdout=subprocess.DEVNULL)
     return verified
 
 

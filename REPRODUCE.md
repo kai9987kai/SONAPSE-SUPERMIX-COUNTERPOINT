@@ -93,7 +93,16 @@ python -B -u -m tools.audit_pooled jobs --run runs/pooled --out build/check-pair
 python -B -u -m tools.audit_pooled intervals --run runs/pooled --out build/check-paired/intervals.json
 python -B -u -m tools.audit_pooled native --run runs/pooled --native runs/v2-arm64 --out build/check-paired/arm64.json
 python -B -u -m tools.audit_pooled native --run runs/pooled --native runs/v2-x64 --out build/check-paired/x64.json
-python -B -u -m tools.pooled_opportunity --run runs/pooled --out build/check-paired/bounds.json
+python -B -u -m tools.pooled_opportunity --run runs/pooled --out build/check-paired/bounds.json --placements build/check-paired/placements.bin.gz
+python -B -S -m tools.pooled_certificates
+python -B -S -m tools.pooled_summary --overlap
+python -B -S -m tools.pooled_sensitivity
+python -B -m tools.pooled_reorientation
+python -B -m tools.pooled_adapter
+python -B -u -m tools.pooled_draws
+python -B -S -m tools.pooled_mixture --verify
+python -B -S -m tools.pooled_mixture --rate 85 --peer both
+node tools/paired_rates_check.cjs runs/pooled docs/pooled demo runs/pooled-mixture.bin.gz docs/pooled/rates.json
 python -B -u -m tools.pooled_stability --run runs/pooled --out build/check-paired/stability.json
 python -B -u -m tools.pooled_field --run runs/pooled --out build/check-paired/field.json --workers 2
 python -B -u -m tools.pooled_report --run runs/pooled --out build/check-paired --demo build/check-paired/demo
@@ -104,9 +113,11 @@ python -B -u -m tools.pooled_examples --run runs/pooled --out demo/paired-exampl
 node tools/paired_traces_check.cjs runs/pooled build/check-paired/demo build/check-paired/traces.json
 ~~~
 
-The [paired diagnostics](docs/pooled-diagnostics.md) use the same joint draws for both inspection settings. The [additional sensitivity analysis](docs/pooled-stability-plan.md) recalculates wins, ties and losses in each of those draws before checking the five device and family criteria. The sensitivity, placement and binomial checks use the pinned SciPy version. The buyer checker recalculates charges and decisions from packed purchase records. The interval checker uses sorted byte vectors and an independent binomial inversion. Both native builds must reproduce the aggregate scores, individual action decisions and error offsets, with identical trace digests. The paired playback check reads every deployment and paid question. It verifies all 4,608 outcome tables against individual archived outcomes and reruns all 24 controllers on every example with and without checks. The field reader follows every recorded answer and every supported hypothetical branch. The [compact reader](READ-EVIDENCE.md) only checks archived counts and decisions. For offline use, see the [Pooled plan](READ-PLANS.md).
+The [paired diagnostics](docs/pooled-diagnostics.md) use the same joint draws for both inspection settings. The [additional sensitivity analysis](docs/pooled-stability-plan.md) recalculates wins, ties and losses in each of those draws before checking the five device and family criteria. The sensitivity, placement and binomial checks use the pinned SciPy version. The buyer checker recalculates charges and decisions from packed purchase records. The interval checker uses sorted byte vectors and an independent binomial inversion. Both native builds must reproduce the aggregate scores, individual action decisions and error offsets, with identical trace digests. The paired playback check reads every deployment and paid question. It verifies all 4,608 outcome tables against individual archived outcomes and reruns all 24 controllers on every example with and without checks. The field reader follows every recorded answer and every supported hypothetical branch. The adapter check uses both schedules on the entire pilot and the two endpoint devices of every held-out block. The draw checker rebuilds the complete joint draw matrix and checks all 256 intervals. The [compact reader](READ-EVIDENCE.md) reconstructs archived counts and decisions, checks the placement bounds and can recompute the [inspection-rate analysis](docs/pooled-mixture-plan.md) from the saved matrix. For offline use, see the [Pooled plan](READ-PLANS.md).
 
 ### Evidence integrity
+
+The standalone certificate command checks both supplied archives. It replays every conditional upper bound using integer arithmetic, including the rational coverage and win-share limits on the original Pulse jobs. It reads the aggregate count and placement files. It needs no solver and no new evaluation. The [installation sensitivity](docs/pooled-sensitivity.md) reader takes the same files plus the installed IDs. The second orientation checker needs NumPy and SciPy. It matches the installed branches from the controller bytes assigned by ID, then checks the smallest change and the previous step separately.
 
 Use `python -B -S -m tools.check_sentinel_release` on the supplied files. This checks the index against the registered sources, summaries, audits, native traces, examples, viewer and field reader. Include `--full` to rehash every member of the two V11 and two follow-up archives, or `--sha256` with a trusted copy of the index digest. File integrity and the recalculation of the results are separate checks. For recalculation use the commands above.
 

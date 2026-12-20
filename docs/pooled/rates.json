@@ -1,0 +1,15 @@
+{
+  "format": "counterpoint.mixture.browser.v1",
+  "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+  "axes": 160,
+  "conditions": 8080,
+  "devices": 529530880,
+  "draws": 20000,
+  "covered": 19000,
+  "csv_rows": 1515,
+  "detail_rows": 8080,
+  "checker": "be74d92d8eb622164acf44b86e388beb1618e7631ba7df01885144d38be89be3",
+  "proof": "c7a03029d448966107a936f4c08698ede2c8843a28559302bb013159cf6a9acf",
+  "reader": "4a2cbd786b6d5cd6c8a7749d14270b36b69d50b2438e10cda34c2bda6d6e09d1",
+  "data": "5a9fd42c490aeab92f68feabdc4de54371031a0a5ff3d872298158d5adb1e15e"
+}

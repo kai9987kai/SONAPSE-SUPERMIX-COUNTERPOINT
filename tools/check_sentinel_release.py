@@ -134,6 +134,10 @@ def check_readers(development):
     pin(ROOT/"examples/v11/prepared-pulse-27058.json",plans["example"])
     pin(ROOT/"prepared_sentinel.py",plans["reader"])
     pin(ROOT/"targeted_replay.py",plans["adapter"])
+    history = read(DOCS/"prepared-before-pooled.json")
+    volatile = {"adapter","cold_prepare_ms","warm_prepare_ms","load_ms","five_lookups_us"}
+    require(plans.keys()==history.keys() and all(plans[k]==history[k] for k in plans.keys()-volatile),
+            "changed plans after adapter integration")
     old = read(DOCS/"legacy.json")
     pin(ROOT/"tests/fixtures/live-engine-v10.js",old["source"])
     pin(ROOT/"demo/live-engine.js",old["current"])
@@ -172,6 +176,15 @@ def check_followup():
             pin(ROOT/("tools/"+source.get(name,"native_sentinel")+".py"),doc["extra"])
         return doc
     buyers = report("buyers")
+    adapter = read(reports/"adapter.json")
+    pin(ROOT/"targeted_replay.py",adapter["adapter"])
+    pin(ROOT/"tools/pooled_adapter.py",adapter["checker"])
+    for name,lock,blocks in (("pilot",freeze["pilot"],2),("followup",stamp,256)):
+        sample = adapter[name]
+        require(sample["receipt"]==lock and sample["blocks"]==blocks and sample["devices"]==512 and
+                sample["panels"]==1024 and sample["assignments"]==14336 and
+                sample["questions"]==28672 and sample["standalone_first_arms"]==1024 and
+                sample["standalone_questions"]==2048,"incomplete connected check on "+name)
     jobs = report("jobs")
     test = report("intervals")
     effects = report("effects","pooled_report","tool")
@@ -245,6 +258,19 @@ def check_followup():
         counts = js["joint"][record["buyer"]+"-"+record["peer"]][int(record["workload"]=="inspected")]
         fields = ("all_tied","win_only","loss_only","mixed","won_every","lost_every")
         require([record["all_eight"][key] for key in fields]==counts,"device profile mismatch")
+    from tools.pooled_mixture import browser as rates_data,report as rates_summary
+    mixes = read(reports/"mixtures.json")
+    require(mixes==rates_summary(run,ROOT/"runs/pooled-mixture.bin.gz") and
+            len(mixes["conditions"])==80 and len(mixes["groups"])==15,"rate bands differ")
+    rates = read(reports/"rates.json")
+    pin(ROOT/"tools/paired_rates_check.cjs",rates["checker"])
+    pin(ROOT/"demo/paired-rateview.js",rates["reader"])
+    pin(ROOT/"demo/paired-rates.js",rates["data"])
+    pin(reports/"mixtures.json",rates["proof"])
+    require((ROOT/"demo/paired-rates.js").read_bytes()==rates_data(mixes) and
+            rates["axes"]==160 and rates["conditions"]==8080 and rates["receipt"]==stamp and
+            rates["devices"]==8080*65536 and rates["csv_rows"]==1515 and rates["detail_rows"]==8080 and
+            rates["draws"]==20000 and rates["covered"]==mixes["covered"]>=19000,"rate viewer mismatch")
     playback = read(reports/"traces.json")
     pin(ROOT/"tools/paired_traces_check.cjs",playback["checker"])
     pin(ROOT/"demo/paired-replay.js",playback["reader"])
@@ -296,7 +322,8 @@ def index():
     paired = check_followup()
     paths = set()
     for pattern in ("docs/pooled*","docs/pooled/*","tools/*pooled*.py",
-                    "tools/paired_browser_check.cjs","tools/paired_traces_check.cjs","tests/test_pooled*.py","prepared_pooled.py",
+                    "tools/paired_browser_check.cjs","tools/paired_traces_check.cjs","tools/paired_rates_check.cjs",
+                    "tests/test_pooled*.py","prepared_pooled.py","targeted_replay.py","runs/pooled-mixture.bin.gz",
                     "configs/freeze-pooled.json","configs/pooled*.json","PROTOCOL-pooled.md",
                     "demo/paired*","REPRODUCE.md","README.md","docs/v11-*","docs/v11/*","examples/v11/**/*","tools/*sentinel*.py",
                     "tools/*sentinel*.cjs","tools/publish_local_v11.py","demo/sentinel*",

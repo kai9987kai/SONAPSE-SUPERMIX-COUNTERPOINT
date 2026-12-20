@@ -1,5 +1,21 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V11 · Does Targeted beat Guarded at one and two replays?
+
+**Targeted passed all eight consistency checks against Guarded and Local on jobs with two write inspections.** The result repeated on 65,536 additional devices. With inspections removed, Pooled passed **5/8** against Guarded and **8/8** against Local. It raised all eight averages over Guarded. Most devices tied. No strict or promotion result passed.
+
+[Compare matched jobs](demo/paired.html) · [Vary the inspection rate](demo/paired.html?buyer=targeted&peer=guarded&panel=pulse&length=single&budget=2&seed=801013&rate=97#mixture) · [Follow-up results](docs/pooled/results.md) · [Main study](demo/sentinel.html) · [Inspect a win](demo/live.html?workload=inspected&suite=long&archive=long-win-21-19#v11=401005,1,guarded,pulse) · [Inspect a loss](demo/live.html?workload=inspected&suite=long&archive=long-loss-17-11#v11=401229,1,guarded,pulse) · [Verdict](VERDICT-v11.md) · [Verify](docs/v11-audit.md) · [Reproduce](REPRODUCE.md)
+
+| Main study · added accuracy against Guarded in percentage points | Pulse 1 | Pulse 2 | Blackout 1 | Blackout 2 |
+|---|---:|---:|---:|---:|
+| Two jobs with inspections | +0.050 | +0.103 | +0.089 | +2.253 |
+| One job with inspections | +0.176 | +0.442 | +0.390 | +2.376 |
+
+* The [new planner](docs/v11-planning.md) estimates which incomplete programs can finish the expected jobs. It chooses questions while keeping each exact Guarded and Local success at the original checkpoint under a trusted drawing. The same V5 predictor uses 840 weighted hypotheses and the first surviving maximum. Each replay still buys two new terminal answers. Each deployed program remains 476 bytes. Offline planning costs differ.
+* The [registered benchmark](PROTOCOL-v11.md) covered 16,384 fresh seeds, 1,081,344 held-out pairs across 42 families, 17 schedules, ten buyers and four budgets. The [case viewer](docs/v11-viewer.md) includes matched seed selection, the paid questions, both disjoint repetitions, inspection-frequency controls and Live playback. Changing the inspection scripts reduced consistency against Guarded to 0/8 on Retry and 1/8 on Parity in an [exploratory transfer test](docs/v11-transfer-plan.md).
+* The [paired replication](PROTOCOL-pooled.md) held the assignments fixed across 262,144 new pairs, each scored with and without checks. It used 20,000 paired resamples. With checks, Targeted's gains over Guarded ran from +0.0476 to +2.3372 points. Without them the new Pooled strategy passed five original conditions where Standard passed zero. [Follow one device](demo/paired.html?buyer=targeted&peer=guarded&panel=pulse&length=single&budget=2&seed=801013&profile=1#profiles) across the eight comparisons.
+* For a known device and workload, see the [offline plans](READ-PLANS.md). The connected adapter accepts `fit(..., trusted_layout=True, workload="inspected")` or `workload="standard"` for the two main forecasts. Choose `workload="pooled"` for the zero-check follow-up on Pulse and Blackout at one and two replays. All older options and defaults remain available. [Compact evidence](READ-EVIDENCE.md) needs only Python 3.12.
+
 ## V10 · Does Targeted now pass the Local consistency test?
 
 **Yes on Pulse and Blackout at one and two replays. All eight registered checks passed**, covering the new two-job benchmark and a separate replication on fresh V9 cases. On two jobs the clean-pair gains over Local were **+0.43 / +8.67 percentage points on Pulse** and **+0.40 / +10.32 on Blackout**. On these same samples [the earlier Guarded selector](docs/v10/guarded.csv) passed 3 of 8 against Local. Most seeds tied. The strict test and promotion criteria failed.

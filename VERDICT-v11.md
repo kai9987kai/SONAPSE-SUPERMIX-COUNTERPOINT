@@ -1,8 +1,10 @@
 # V11 · When Targeted beats Guarded
 
-**Targeted passed all eight consistency checks against Guarded on the jobs with write inspections.** It also passed all eight against Local. On separate fresh samples of the older jobs, Standard raised average accuracy in every comparison but passed **0/8** against Guarded and **8/8** against Local. **Most seeds tied.** The stricter test and the promotion gate failed. Keep the workload explicit when choosing a buyer.
+**Targeted passed all eight consistency checks against Guarded and Local on jobs with two write inspections.** The result repeated on 65,536 additional devices. With inspections removed, Pooled passed **5/8** against Guarded and **8/8** against Local. It raised all eight averages over Guarded. Most devices tied. No strict or promotion result passed. In the first study the zero-check buyer Standard had improved all eight means on separate fresh samples of the original jobs, passing 0/8 against Guarded and 8/8 against Local.
 
-[Main comparison](demo/sentinel.html) · [Registration](PROTOCOL-v11.md) · [Results by schedule](docs/v11/results.md) · [Evidence checks](docs/v11-audit.md) · [Reproduce](REPRODUCE.md)
+In the [mixed-workload analysis](demo/paired.html?buyer=targeted&peer=guarded&panel=pulse&length=single&budget=2&seed=801013&rate=97#mixture), Targeted needed more than 97.6147% of jobs to include both inspections to clear the family and device requirements across all eight against Guarded. This is a post-study diagnostic.
+
+[Matched jobs](demo/paired.html) · [Follow-up results](docs/pooled/results.md) · [Main comparison](demo/sentinel.html) · [Registration](PROTOCOL-v11.md) · [Results by schedule](docs/v11/results.md) · [Evidence checks](docs/v11-audit.md) · [Reproduce](REPRODUCE.md)
 
 ## What changed
 
@@ -56,6 +58,39 @@ Standard used the same planner with the zero-check forecast. Its average rose in
 The problem is especially sharp on **Pulse at two replays**. Given equally likely placements and these public menus, even a buyer told the workload scores in advance could change at most **3.171%** of the population while winning 80% of differences on either original suite. Requiring 10% to change instead caps the win share at **59.514%**. Both calculations even allow repeated questions. [Rational bounds](docs/v11/ceiling.json) · [Independent calculation](docs/v11/frontier.json)
 
 The [joint analysis](docs/v11/joint.json) additionally requires preserving every exact Guarded success and using one tree across budgets and job lengths. Under the same uniform-placement assumption at most six of eight original conditions could jointly meet the necessary population requirements against Guarded. Keeping all eight Local comparisons reduces that upper bound to **five**. These post-study bounds apply in expectation for these menus and scores. They cannot rule out good luck on a fixed sample or different results with other menus, workloads or predictors. [Assumptions and method](docs/v11-planning.md#which-tests-are-compatible)
+
+## Repeating the comparison on 65,536 new devices
+
+We [froze a second experiment](PROTOCOL-pooled.md) after the first one. It used seven buyers, 262,144 fresh pairs, two schedules and one or two replays. We ran each underlying job with and without inspections while keeping the deployed controllers fixed. Those 524,288 scored variants are paired. This design measures what adding the checks does to the gap.
+
+| Workload | Focal buyer | Pulse 1 | Pulse 2 | Blackout 1 | Blackout 2 | Consistency vs Guarded |
+|---|---|---:|---:|---:|---:|---:|
+| Two jobs, both checks | Targeted | +0.0476 | +0.1048 | +0.0896 | +2.2258 | 4/4 |
+| One job, both checks | Targeted | +0.1614 | +0.4633 | +0.4096 | +2.3372 | 4/4 |
+| Two jobs, no checks | Pooled | +0.3231 | +0.0278 | +0.0899 | +2.1049 | 3/4 |
+| One job, no checks | Pooled | +0.7000 | +0.0588 | +0.2431 | +1.7294 | 2/4 |
+
+Gains are percentage points over Guarded. Both focal buyers passed 8/8 against Local in their intended workloads. Targeted won 84.15% to 100% of changed devices with inspections. Of all 65,536, [41,822 tied throughout](demo/paired.html?buyer=targeted&peer=guarded&panel=pulse&length=single&budget=2&seed=801013&profile=1#profiles), 21,201 won without losing, 510 lost without winning and 2,003 did both. None won all eight. In [20,000 joint resamples](docs/pooled/stability.json), the five conditions other than the interval held across all eight inspected tests against Guarded in 19,978 draws. The intervals themselves were checked once over the draws.
+
+The new **Pooled** strategy can trade expected accuracy across public menus while keeping exact Guarded and Local recoveries on every supported branch. It passed five of eight original comparisons against Guarded where Standard passed zero. It missed the Hinge family on Single Pulse 1. Only 917 devices changed in each Pulse 2 comparison, with 714 wins and 203 losses. Even an informed buyer is [limited to 3.024% expected changes](docs/v11-planning.md#checking-the-bounds-from-controller-bytes) at 80% wins for these Pulse 2 jobs under uniform orientations. Retaining all eight Local comparisons and the exact protections limits the joint expected necessary conditions to five original Guarded comparisons. This is a conditional diagnostic.
+
+**The intended workload matters.** Keeping Targeted on the same short Pulse 2 jobs, its gap to Guarded goes from −0.3262 to +0.4633 points when the two checks are required. Both buyers lose complete pairs. Guarded loses more. Across the eight original comparisons Targeted passes only two against Guarded. Pooled also passes only two against Guarded when used for the inspected jobs. The [full follow-up results](docs/pooled/results.md) include all mismatches and [installation sensitivity](docs/pooled-sensitivity.md).
+
+## What happened against the other buyers?
+
+These are [direct comparisons](docs/v11/comparisons.csv) on the same eight inspected conditions. The range uses the lowest and highest mean gain of Targeted against each alternative. A large gain can miss the gate when too many individual devices lose. Older studies used different schedules and jobs and retain their original decisions.
+
+| Comparator | Higher mean | Consistency | Mean gain range in pp |
+|---|---:|---:|---:|
+| Guarded | 8/8 | 8/8 | +0.050 to +2.376 |
+| Local | 8/8 | 8/8 | +0.097 to +12.569 |
+| Balanced | 8/8 | 6/8 | +0.098 to +4.607 |
+| Myopic | 8/8 | 2/8 | +20.543 to +33.479 |
+| Peak | 8/8 | 2/8 | +20.543 to +33.479 |
+| Entropy | 8/8 | 4/8 | +20.441 to +45.998 |
+| Random | 8/8 | 4/8 | +29.637 to +62.948 |
+| Mean | 2/8 | 0/8 | −0.819 to +0.008 |
+| Standard | 8/8 | 6/8 | +0.078 to +0.837 |
 
 ## Where the advantage disappears
 

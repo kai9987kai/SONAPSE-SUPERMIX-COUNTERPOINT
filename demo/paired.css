@@ -101,3 +101,38 @@
   #profiles tbody button { min-height:42px; overflow-wrap:anywhere; }
   #profiles table td { overflow-wrap:anywhere; }
 }
+
+#allRates { margin:18px 0; padding:16px 18px; background:#f6f8f7; border:1px solid var(--line); border-radius:12px; }
+#allRates h3 { font-size:1rem; margin:0; }
+#allRates p { margin:10px 0 0; }
+#rangePlot { max-width:840px; margin-top:10px; }
+#rangePlot svg { display:block; width:100%; }
+#rangeTally { font-weight:660; }
+.rateKey { display:flex; gap:6px 22px; flex-wrap:wrap; color:var(--muted); font-size:.84rem; }
+.rateKey span::before { content:""; display:inline-block; width:10px; height:10px; border-radius:2px; background:#b5acdb; margin-right:6px; }
+.rateKey span+span::before { background:#087669; }
+@media (max-width:560px) {
+  #allRates { padding:12px 8px; }
+  #allRates p, #allRates h3 { font-size:.84rem; }
+  #rangePlot svg text { font-size:15px; }
+}
+
+#rateTable { margin:12px 0; }
+#rateTable summary { font-size:.94rem; color:var(--teal); }
+#rateTable .band { margin:10px 0; gap:8px; }
+#rateTable th,#rateTable td { white-space:normal; padding:7px; font-size:.86rem; }
+#rateTable small { display:block; color:var(--muted); margin-top:2px; }
+#rangeRows button { width:100%; font-weight:620; padding:9px 7px; background:white; color:var(--ink); }
+#rangeRows button[aria-pressed=true] { background:var(--green-bg); outline:2px solid var(--teal); }
+#rangeRows .rateGood { color:var(--teal); font-weight:620; }
+#rangeRows .rateMiss { color:var(--rust); font-weight:620; max-width:156px; }
+#allRates #rangeDetail { font-weight:550; color:var(--ink); }
+@media (max-width:850px) {
+  #rateTable table, #rangeRows, #rangeRows tr, #rangeRows th { display:block; }
+  #rateTable thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  #rangeRows tr { border:1px solid var(--line); margin-top:10px; background:var(--bg); border-radius:10px; }
+  #rateTable #rangeRows td { display:block; border:0; text-align:right; padding:4px 9px; max-width:none; }
+  #rangeRows td::before { float:left; content:attr(data-field); color:var(--muted); font-size:.82rem; font-weight:500; margin-right:6px; }
+  #rangeRows td::after { content:""; display:block; clear:both; }
+  #rangeRows button small { display:inline; margin-left:8px; }
+}
