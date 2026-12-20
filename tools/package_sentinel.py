@@ -23,7 +23,7 @@ READERS = ("READ-PLANS.md","prepared_replay.py","prepared_sentinel.py",
            "counterpoint/events.py","counterpoint/export.py",*PLANS)
 COMPACT = ("READ-EVIDENCE.md","VERDICT-v11.md","PROTOCOL-v11.md","configs/freeze-v11.json",
            "configs/sentinel-v11.json","configs/sentinel-policy.json","docs/v11-cohort.md",
-           "docs/v11-diagnostic-plan.md","docs/v11-transfer-plan.md","docs/v11-planning.md",
+           "docs/v11-diagnostic-plan.md","docs/v11-transfer-plan.md","docs/v11-planning.md","docs/v11-audit.md",
            "tools/__init__.py","tools/sentinel_summary.py","runs/v11/receipt.json",
            "runs/v11-arm64.json","runs/v11-x64.json","runs/v11/start.json","runs/v11/ids.bin",
            "runs/v11/reference.cpt","runs/v11/tables.bin","runs/v11/selection.json",

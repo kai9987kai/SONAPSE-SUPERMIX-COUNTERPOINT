@@ -265,3 +265,14 @@ class Supplemental(unittest.TestCase):
         self.assertAlmostEqual(report["max_changed_at_80"],(1/32)/.6)
         self.assertAlmostEqual(report["max_win_share_at_10"],.5+(1/32)/.2)
         self.assertIsNone(tradeoff({((0,0),):1})["max_win_share_at_10"])
+
+    def test_joint_coverage_certificate_separates_two_incompatible_tests(self):
+        from tools.sentinel_joint import optimize
+        names = [("guarded","short",1,"ticket"),("local","short",1,"ticket")]
+        for d,verdict in ((-8,"excluded"),(-4,"excluded"),(-3,"open")):
+            # Mixtures can trade one test against the other. Their optimum
+            # worst gain is at equal mass. The zero case fails strict gains.
+            r = optimize([(7,np.array([[4,d],[d,4]],np.int64))],80,names)
+            self.assertEqual(r["status"],verdict)
+            self.assertAlmostEqual(r["upper"]/r["denominator"],(4+d)/160)
+            self.assertEqual(r["lower"],r["upper"])

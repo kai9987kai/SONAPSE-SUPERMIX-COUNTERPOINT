@@ -36,6 +36,7 @@ python -B -u -m tools.sentinel_field --run runs/v11 --placements build/check-v11
 python -B -u -m tools.sentinel_transfer --run runs/v11 --parts build/check-v11/parts.json --out build/check-v11
 python -B -u -m tools.sentinel_limit --run runs/v11 --placements build/check-v11/placements.bin.gz --out build/check-v11/ceiling.json
 python -B -u -m tools.sentinel_frontier --run runs/v11 --placements build/check-v11/placements.bin.gz --ceiling build/check-v11/ceiling.json --out build/check-v11/frontier.json
+python -B -u -m tools.sentinel_joint --run runs/v11 --placements build/check-v11/placements.bin.gz --out build/check-v11/joint.json
 python -B -u -m tools.sentinel_robustness --run runs/v11 --out build/check-v11
 python -B -u -m tools.report_sentinel --run runs/v11 --out build/check-v11
 python -B -u -m tools.check_sentinel_plans --out build/check-v11/prepared.json

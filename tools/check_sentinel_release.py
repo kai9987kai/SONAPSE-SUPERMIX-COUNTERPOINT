@@ -104,6 +104,9 @@ def check_reports(stamp,examples):
     require(field["installed_tables"]==589824 and field["plans"]==147456
             and field["hypothetical_tables"]==1572864,"field deployment totals")
     ceiling = report("ceiling","sentinel_limit")
+    joint = report("joint","sentinel_joint")
+    require(joint["seeds"]==16384 and joint["orientations"]==4
+            and joint["placements"]==ceiling["placements"],"joint certificate inputs")
     bounds = report("frontier","sentinel_frontier")
     pin(DOCS/"ceiling.json",bounds["ceiling"])
     require(bounds["placements"]==ceiling["placements"],"wrong frontier inputs")
