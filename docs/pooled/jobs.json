@@ -1,0 +1,64 @@
+{
+  "format": "counterpoint.pooled.audit.v1",
+  "mode": "jobs",
+  "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+  "checker": "b7cffb8bc52317a498f9afea52a47143540a17394d5b1c6b34b72b51b9050f68",
+  "extra": "e5c2c93f6d84a0de30c636ae3ad0271cc705ba314247a5b957f6999f3dcc898e",
+  "history": {
+    "fresh_distinct": 1441792,
+    "prior_entries": 6274816,
+    "sha256": "018b89a32ccbb806d9199d4bdc1673cbc00e665c3a40b4280f7636336823a19f"
+  },
+  "files": {
+    "dispatch": {
+      "paired": "parcel",
+      "crossings": 32768,
+      "checked_ticks": 17695308,
+      "original_ticks": 16286284
+    },
+    "interlock": {
+      "paired": "switch",
+      "crossings": 32768,
+      "checked_ticks": 17717598,
+      "original_ticks": 16308574
+    },
+    "amend": {
+      "paired": "overwrite",
+      "crossings": 32768,
+      "checked_ticks": 17715386,
+      "original_ticks": 16306362
+    },
+    "unfilled": {
+      "paired": "blank",
+      "crossings": 32768,
+      "checked_ticks": 17698146,
+      "original_ticks": 16289122
+    },
+    "ticket": {
+      "paired": "curtain",
+      "crossings": 32768,
+      "checked_ticks": 9515298,
+      "original_ticks": 8106274
+    },
+    "release": {
+      "paired": "hinge",
+      "crossings": 32768,
+      "checked_ticks": 9535058,
+      "original_ticks": 8126034
+    },
+    "rewrite": {
+      "paired": "fuse",
+      "crossings": 32768,
+      "checked_ticks": 9535254,
+      "original_ticks": 8126230
+    },
+    "absent": {
+      "paired": "phantom",
+      "crossings": 32768,
+      "checked_ticks": 9513992,
+      "original_ticks": 8104968
+    }
+  },
+  "matched": 262144,
+  "scored": 524288
+}
