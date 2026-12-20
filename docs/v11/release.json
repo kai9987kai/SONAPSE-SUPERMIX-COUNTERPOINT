@@ -1,0 +1,1793 @@
+{
+  "format": "counterpoint-v11-evidence",
+  "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+  "registered": 106,
+  "members": 16485,
+  "seeds": 16384,
+  "pairs": 1081344,
+  "paired": {
+    "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+    "registered": 124,
+    "members": 314,
+    "seeds": 65536,
+    "pairs": 262144,
+    "variants": 524288,
+    "checks": {
+      "inspected": {
+        "guarded": {
+          "passed": 8,
+          "strict": 0,
+          "positive": 8,
+          "required": 8
+        },
+        "local": {
+          "passed": 8,
+          "strict": 0,
+          "positive": 8,
+          "required": 8
+        }
+      },
+      "original": {
+        "guarded": {
+          "passed": 5,
+          "strict": 0,
+          "positive": 8,
+          "required": 8
+        },
+        "local": {
+          "passed": 8,
+          "strict": 0,
+          "positive": 8,
+          "required": 8
+        }
+      }
+    },
+    "exports": 2,
+    "rate_checks": 8,
+    "deployments": 1835008,
+    "steps_per_build": 9966166272,
+    "overlap": [
+      {
+        "workload": "inspected",
+        "buyer": "pooled",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 44995,
+          "win_only": 8677,
+          "loss_only": 5757,
+          "mixed": 6107,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 50444,
+              "win_only": 6518,
+              "loss_only": 8500,
+              "mixed": 74,
+              "won_every": 348,
+              "lost_every": 139
+            },
+            "long": {
+              "all_tied": 50444,
+              "win_only": 6518,
+              "loss_only": 8500,
+              "mixed": 74,
+              "won_every": 348,
+              "lost_every": 139
+            },
+            "short": {
+              "all_tied": 50444,
+              "win_only": 6518,
+              "loss_only": 8500,
+              "mixed": 74,
+              "won_every": 348,
+              "lost_every": 139
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 54645,
+              "win_only": 7289,
+              "loss_only": 1720,
+              "mixed": 1882,
+              "won_every": 250,
+              "lost_every": 642
+            },
+            "long": {
+              "all_tied": 54645,
+              "win_only": 7289,
+              "loss_only": 1720,
+              "mixed": 1882,
+              "won_every": 250,
+              "lost_every": 642
+            },
+            "short": {
+              "all_tied": 54645,
+              "win_only": 7289,
+              "loss_only": 1720,
+              "mixed": 1882,
+              "won_every": 250,
+              "lost_every": 642
+            }
+          }
+        }
+      },
+      {
+        "workload": "inspected",
+        "buyer": "pooled",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 36386,
+          "win_only": 10645,
+          "loss_only": 4924,
+          "mixed": 13581,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 38265,
+              "win_only": 10336,
+              "loss_only": 11389,
+              "mixed": 5546,
+              "won_every": 4106,
+              "lost_every": 139
+            },
+            "long": {
+              "all_tied": 38265,
+              "win_only": 10336,
+              "loss_only": 11389,
+              "mixed": 5546,
+              "won_every": 4106,
+              "lost_every": 139
+            },
+            "short": {
+              "all_tied": 38265,
+              "win_only": 10336,
+              "loss_only": 11389,
+              "mixed": 5546,
+              "won_every": 4106,
+              "lost_every": 139
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 49899,
+              "win_only": 5190,
+              "loss_only": 2000,
+              "mixed": 8447,
+              "won_every": 2065,
+              "lost_every": 642
+            },
+            "long": {
+              "all_tied": 49899,
+              "win_only": 5190,
+              "loss_only": 2000,
+              "mixed": 8447,
+              "won_every": 2065,
+              "lost_every": 642
+            },
+            "short": {
+              "all_tied": 49899,
+              "win_only": 5190,
+              "loss_only": 2000,
+              "mixed": 8447,
+              "won_every": 2065,
+              "lost_every": 642
+            }
+          }
+        }
+      },
+      {
+        "workload": "inspected",
+        "buyer": "targeted",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 41822,
+          "win_only": 21201,
+          "loss_only": 510,
+          "mixed": 2003,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 52302,
+              "win_only": 12118,
+              "loss_only": 565,
+              "mixed": 551,
+              "won_every": 570,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 52302,
+              "win_only": 12118,
+              "loss_only": 565,
+              "mixed": 551,
+              "won_every": 570,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 52302,
+              "win_only": 12118,
+              "loss_only": 565,
+              "mixed": 551,
+              "won_every": 570,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 48996,
+              "win_only": 15143,
+              "loss_only": 0,
+              "mixed": 1397,
+              "won_every": 3348,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 48996,
+              "win_only": 15143,
+              "loss_only": 0,
+              "mixed": 1397,
+              "won_every": 3348,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 48996,
+              "win_only": 15143,
+              "loss_only": 0,
+              "mixed": 1397,
+              "won_every": 3348,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "inspected",
+        "buyer": "targeted",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 38700,
+          "win_only": 18869,
+          "loss_only": 1290,
+          "mixed": 6677,
+          "won_every": 4707,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 46663,
+              "win_only": 15744,
+              "loss_only": 2578,
+              "mixed": 551,
+              "won_every": 9616,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 46663,
+              "win_only": 15744,
+              "loss_only": 2578,
+              "mixed": 551,
+              "won_every": 9616,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 46663,
+              "win_only": 15744,
+              "loss_only": 2578,
+              "mixed": 551,
+              "won_every": 9616,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 47729,
+              "win_only": 12969,
+              "loss_only": 0,
+              "mixed": 4838,
+              "won_every": 8847,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 47729,
+              "win_only": 12969,
+              "loss_only": 0,
+              "mixed": 4838,
+              "won_every": 8847,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 47729,
+              "win_only": 12969,
+              "loss_only": 0,
+              "mixed": 4838,
+              "won_every": 8847,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "inspected",
+        "buyer": "standard",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 48379,
+          "win_only": 6946,
+          "loss_only": 5630,
+          "mixed": 4581,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 52664,
+              "win_only": 4638,
+              "loss_only": 8192,
+              "mixed": 42,
+              "won_every": 282,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 52664,
+              "win_only": 4638,
+              "loss_only": 8192,
+              "mixed": 42,
+              "won_every": 282,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 52664,
+              "win_only": 4638,
+              "loss_only": 8192,
+              "mixed": 42,
+              "won_every": 282,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 57279,
+              "win_only": 6280,
+              "loss_only": 1078,
+              "mixed": 899,
+              "won_every": 0,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 57279,
+              "win_only": 6280,
+              "loss_only": 1078,
+              "mixed": 899,
+              "won_every": 0,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 57279,
+              "win_only": 6280,
+              "loss_only": 1078,
+              "mixed": 899,
+              "won_every": 0,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "inspected",
+        "buyer": "standard",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 38259,
+          "win_only": 9686,
+          "loss_only": 4211,
+          "mixed": 13380,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 40074,
+              "win_only": 8770,
+              "loss_only": 11012,
+              "mixed": 5680,
+              "won_every": 3594,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 40074,
+              "win_only": 8770,
+              "loss_only": 11012,
+              "mixed": 5680,
+              "won_every": 3594,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 40074,
+              "win_only": 8770,
+              "loss_only": 11012,
+              "mixed": 5680,
+              "won_every": 3594,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 50774,
+              "win_only": 5910,
+              "loss_only": 1078,
+              "mixed": 7774,
+              "won_every": 2065,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 50774,
+              "win_only": 5910,
+              "loss_only": 1078,
+              "mixed": 7774,
+              "won_every": 2065,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 50774,
+              "win_only": 5910,
+              "loss_only": 1078,
+              "mixed": 7774,
+              "won_every": 2065,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "inspected",
+        "buyer": "mean",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 35248,
+          "win_only": 22144,
+          "loss_only": 3519,
+          "mixed": 4625,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 44493,
+              "win_only": 17202,
+              "loss_only": 3256,
+              "mixed": 585,
+              "won_every": 570,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 44493,
+              "win_only": 17202,
+              "loss_only": 3256,
+              "mixed": 585,
+              "won_every": 570,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 44493,
+              "win_only": 17202,
+              "loss_only": 3256,
+              "mixed": 585,
+              "won_every": 570,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 45187,
+              "win_only": 16046,
+              "loss_only": 706,
+              "mixed": 3597,
+              "won_every": 4754,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 45187,
+              "win_only": 16046,
+              "loss_only": 706,
+              "mixed": 3597,
+              "won_every": 4754,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 45187,
+              "win_only": 16046,
+              "loss_only": 706,
+              "mixed": 3597,
+              "won_every": 4754,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "inspected",
+        "buyer": "mean",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 32735,
+          "win_only": 23302,
+          "loss_only": 2813,
+          "mixed": 6686,
+          "won_every": 6087,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 43331,
+              "win_only": 18364,
+              "loss_only": 3256,
+              "mixed": 585,
+              "won_every": 10067,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 43331,
+              "win_only": 18364,
+              "loss_only": 3256,
+              "mixed": 585,
+              "won_every": 10067,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 43331,
+              "win_only": 18364,
+              "loss_only": 3256,
+              "mixed": 585,
+              "won_every": 10067,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 45166,
+              "win_only": 14712,
+              "loss_only": 0,
+              "mixed": 5658,
+              "won_every": 11633,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 45166,
+              "win_only": 14712,
+              "loss_only": 0,
+              "mixed": 5658,
+              "won_every": 11633,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 45166,
+              "win_only": 14712,
+              "loss_only": 0,
+              "mixed": 5658,
+              "won_every": 11633,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "inspected",
+        "buyer": "balanced",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 46883,
+          "win_only": 6676,
+          "loss_only": 7888,
+          "mixed": 4089,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 50457,
+              "win_only": 4822,
+              "loss_only": 10257,
+              "mixed": 0,
+              "won_every": 0,
+              "lost_every": 2686
+            },
+            "long": {
+              "all_tied": 50457,
+              "win_only": 4822,
+              "loss_only": 10257,
+              "mixed": 0,
+              "won_every": 0,
+              "lost_every": 2686
+            },
+            "short": {
+              "all_tied": 50457,
+              "win_only": 4822,
+              "loss_only": 10257,
+              "mixed": 0,
+              "won_every": 0,
+              "lost_every": 2686
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 57736,
+              "win_only": 4047,
+              "loss_only": 1720,
+              "mixed": 2033,
+              "won_every": 0,
+              "lost_every": 642
+            },
+            "long": {
+              "all_tied": 57736,
+              "win_only": 4047,
+              "loss_only": 1720,
+              "mixed": 2033,
+              "won_every": 0,
+              "lost_every": 642
+            },
+            "short": {
+              "all_tied": 57736,
+              "win_only": 4047,
+              "loss_only": 1720,
+              "mixed": 2033,
+              "won_every": 0,
+              "lost_every": 642
+            }
+          }
+        }
+      },
+      {
+        "workload": "inspected",
+        "buyer": "balanced",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 39841,
+          "win_only": 7231,
+          "loss_only": 6833,
+          "mixed": 11631,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 41377,
+              "win_only": 5695,
+              "loss_only": 12992,
+              "mixed": 5472,
+              "won_every": 1072,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 41377,
+              "win_only": 5695,
+              "loss_only": 12992,
+              "mixed": 5472,
+              "won_every": 1072,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 41377,
+              "win_only": 5695,
+              "loss_only": 12992,
+              "mixed": 5472,
+              "won_every": 1072,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 53706,
+              "win_only": 5268,
+              "loss_only": 1720,
+              "mixed": 4842,
+              "won_every": 2065,
+              "lost_every": 0
+            },
+            "long": {
+              "all_tied": 53706,
+              "win_only": 5268,
+              "loss_only": 1720,
+              "mixed": 4842,
+              "won_every": 2065,
+              "lost_every": 0
+            },
+            "short": {
+              "all_tied": 53706,
+              "win_only": 5268,
+              "loss_only": 1720,
+              "mixed": 4842,
+              "won_every": 2065,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "pooled",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 44995,
+          "win_only": 15634,
+          "loss_only": 2087,
+          "mixed": 2820,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 50444,
+              "win_only": 12393,
+              "loss_only": 2699,
+              "mixed": 0,
+              "won_every": 422,
+              "lost_every": 139
+            },
+            "double": {
+              "all_tied": 50444,
+              "win_only": 12393,
+              "loss_only": 2699,
+              "mixed": 0,
+              "won_every": 422,
+              "lost_every": 139
+            },
+            "single": {
+              "all_tied": 50444,
+              "win_only": 12393,
+              "loss_only": 2699,
+              "mixed": 0,
+              "won_every": 422,
+              "lost_every": 139
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 54645,
+              "win_only": 8381,
+              "loss_only": 59,
+              "mixed": 2451,
+              "won_every": 323,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 54645,
+              "win_only": 8381,
+              "loss_only": 59,
+              "mixed": 2451,
+              "won_every": 323,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 54645,
+              "win_only": 8381,
+              "loss_only": 59,
+              "mixed": 2451,
+              "won_every": 323,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "pooled",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 36386,
+          "win_only": 24584,
+          "loss_only": 1616,
+          "mixed": 2950,
+          "won_every": 3488,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 38265,
+              "win_only": 24918,
+              "loss_only": 2214,
+              "mixed": 139,
+              "won_every": 9652,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 38265,
+              "win_only": 24918,
+              "loss_only": 2214,
+              "mixed": 139,
+              "won_every": 9652,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 38265,
+              "win_only": 24918,
+              "loss_only": 2214,
+              "mixed": 139,
+              "won_every": 9652,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 49899,
+              "win_only": 13127,
+              "loss_only": 280,
+              "mixed": 2230,
+              "won_every": 8924,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 49899,
+              "win_only": 13769,
+              "loss_only": 280,
+              "mixed": 1588,
+              "won_every": 9566,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 49899,
+              "win_only": 13186,
+              "loss_only": 280,
+              "mixed": 2171,
+              "won_every": 8983,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "targeted",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 41822,
+          "win_only": 12804,
+          "loss_only": 7976,
+          "mixed": 2934,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 52302,
+              "win_only": 5023,
+              "loss_only": 7660,
+              "mixed": 551,
+              "won_every": 570,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 52302,
+              "win_only": 5023,
+              "loss_only": 7660,
+              "mixed": 551,
+              "won_every": 570,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 52302,
+              "win_only": 5023,
+              "loss_only": 7660,
+              "mixed": 551,
+              "won_every": 570,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 48996,
+              "win_only": 9413,
+              "loss_only": 5730,
+              "mixed": 1397,
+              "won_every": 3348,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 48996,
+              "win_only": 9413,
+              "loss_only": 5730,
+              "mixed": 1397,
+              "won_every": 3348,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 48996,
+              "win_only": 9413,
+              "loss_only": 5730,
+              "mixed": 1397,
+              "won_every": 3348,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "targeted",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 38700,
+          "win_only": 19239,
+          "loss_only": 920,
+          "mixed": 6677,
+          "won_every": 6087,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 46663,
+              "win_only": 16856,
+              "loss_only": 1199,
+              "mixed": 818,
+              "won_every": 9349,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 46663,
+              "win_only": 16856,
+              "loss_only": 1199,
+              "mixed": 818,
+              "won_every": 9349,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 46663,
+              "win_only": 16856,
+              "loss_only": 1199,
+              "mixed": 818,
+              "won_every": 9349,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 47729,
+              "win_only": 12062,
+              "loss_only": 328,
+              "mixed": 5417,
+              "won_every": 8268,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 47729,
+              "win_only": 12062,
+              "loss_only": 328,
+              "mixed": 5417,
+              "won_every": 8268,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 47729,
+              "win_only": 14717,
+              "loss_only": 328,
+              "mixed": 2762,
+              "won_every": 10923,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "standard",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 48379,
+          "win_only": 14263,
+          "loss_only": 1953,
+          "mixed": 941,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 52664,
+              "win_only": 10877,
+              "loss_only": 1953,
+              "mixed": 42,
+              "won_every": 282,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 52664,
+              "win_only": 10877,
+              "loss_only": 1953,
+              "mixed": 42,
+              "won_every": 282,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 52664,
+              "win_only": 10877,
+              "loss_only": 1953,
+              "mixed": 42,
+              "won_every": 282,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 57279,
+              "win_only": 7358,
+              "loss_only": 0,
+              "mixed": 899,
+              "won_every": 0,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 57279,
+              "win_only": 7358,
+              "loss_only": 0,
+              "mixed": 899,
+              "won_every": 0,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 57279,
+              "win_only": 7358,
+              "loss_only": 0,
+              "mixed": 899,
+              "won_every": 0,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "standard",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 38259,
+          "win_only": 23989,
+          "loss_only": 1344,
+          "mixed": 1944,
+          "won_every": 2739,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 40074,
+              "win_only": 23779,
+              "loss_only": 1641,
+              "mixed": 42,
+              "won_every": 9232,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 40074,
+              "win_only": 23779,
+              "loss_only": 1641,
+              "mixed": 42,
+              "won_every": 9232,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 40074,
+              "win_only": 23779,
+              "loss_only": 1641,
+              "mixed": 42,
+              "won_every": 9232,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 50774,
+              "win_only": 13157,
+              "loss_only": 0,
+              "mixed": 1605,
+              "won_every": 8234,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 50774,
+              "win_only": 13157,
+              "loss_only": 0,
+              "mixed": 1605,
+              "won_every": 8234,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 50774,
+              "win_only": 13157,
+              "loss_only": 0,
+              "mixed": 1605,
+              "won_every": 8234,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "mean",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 35248,
+          "win_only": 13057,
+          "loss_only": 9956,
+          "mixed": 7275,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 44493,
+              "win_only": 7818,
+              "loss_only": 12327,
+              "mixed": 898,
+              "won_every": 570,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 44493,
+              "win_only": 8131,
+              "loss_only": 12327,
+              "mixed": 585,
+              "won_every": 570,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 44493,
+              "win_only": 7818,
+              "loss_only": 12640,
+              "mixed": 585,
+              "won_every": 570,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 45187,
+              "win_only": 9145,
+              "loss_only": 6201,
+              "mixed": 5003,
+              "won_every": 3348,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 45187,
+              "win_only": 9145,
+              "loss_only": 6201,
+              "mixed": 5003,
+              "won_every": 3348,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 45187,
+              "win_only": 9145,
+              "loss_only": 6201,
+              "mixed": 5003,
+              "won_every": 3348,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "mean",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 32735,
+          "win_only": 17552,
+          "loss_only": 3113,
+          "mixed": 12136,
+          "won_every": 5381,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 43331,
+              "win_only": 17187,
+              "loss_only": 3853,
+              "mixed": 1165,
+              "won_every": 9800,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 43331,
+              "win_only": 17500,
+              "loss_only": 3853,
+              "mixed": 852,
+              "won_every": 9800,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 43331,
+              "win_only": 17187,
+              "loss_only": 4166,
+              "mixed": 852,
+              "won_every": 9800,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 45166,
+              "win_only": 9842,
+              "loss_only": 0,
+              "mixed": 10528,
+              "won_every": 6763,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 45166,
+              "win_only": 9842,
+              "loss_only": 0,
+              "mixed": 10528,
+              "won_every": 6763,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 45166,
+              "win_only": 12600,
+              "loss_only": 0,
+              "mixed": 7770,
+              "won_every": 9521,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "balanced",
+        "peer": "guarded",
+        "all_eight": {
+          "all_tied": 46883,
+          "win_only": 11231,
+          "loss_only": 4610,
+          "mixed": 2812,
+          "won_every": 0,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 50457,
+              "win_only": 10332,
+              "loss_only": 4747,
+              "mixed": 0,
+              "won_every": 0,
+              "lost_every": 2686
+            },
+            "double": {
+              "all_tied": 50457,
+              "win_only": 10332,
+              "loss_only": 4747,
+              "mixed": 0,
+              "won_every": 0,
+              "lost_every": 2686
+            },
+            "single": {
+              "all_tied": 50457,
+              "win_only": 10332,
+              "loss_only": 4747,
+              "mixed": 0,
+              "won_every": 0,
+              "lost_every": 2686
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 57736,
+              "win_only": 5125,
+              "loss_only": 0,
+              "mixed": 2675,
+              "won_every": 0,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 57736,
+              "win_only": 5125,
+              "loss_only": 0,
+              "mixed": 2675,
+              "won_every": 0,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 57736,
+              "win_only": 5125,
+              "loss_only": 0,
+              "mixed": 2675,
+              "won_every": 0,
+              "lost_every": 0
+            }
+          }
+        }
+      },
+      {
+        "workload": "original",
+        "buyer": "balanced",
+        "peer": "local",
+        "all_eight": {
+          "all_tied": 39841,
+          "win_only": 24239,
+          "loss_only": 1456,
+          "mixed": 0,
+          "won_every": 1412,
+          "lost_every": 0
+        },
+        "panels": {
+          "pulse": {
+            "both_lengths": {
+              "all_tied": 41377,
+              "win_only": 22703,
+              "loss_only": 1456,
+              "mixed": 0,
+              "won_every": 6544,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 41377,
+              "win_only": 22703,
+              "loss_only": 1456,
+              "mixed": 0,
+              "won_every": 6544,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 41377,
+              "win_only": 22703,
+              "loss_only": 1456,
+              "mixed": 0,
+              "won_every": 6544,
+              "lost_every": 0
+            }
+          },
+          "blackout": {
+            "both_lengths": {
+              "all_tied": 53706,
+              "win_only": 11830,
+              "loss_only": 0,
+              "mixed": 0,
+              "won_every": 6907,
+              "lost_every": 0
+            },
+            "double": {
+              "all_tied": 53706,
+              "win_only": 11830,
+              "loss_only": 0,
+              "mixed": 0,
+              "won_every": 6907,
+              "lost_every": 0
+            },
+            "single": {
+              "all_tied": 53706,
+              "win_only": 11830,
+              "loss_only": 0,
+              "mixed": 0,
+              "won_every": 6907,
+              "lost_every": 0
+            }
+          }
+        }
+      }
+    ]
+  },
+  "deployments": 11141120,
+  "examples": 26,
+  "steps_per_build": 17221675968,
+  "guarded": {
+    "inspected": {
+      "passed": 8,
+      "required": 8,
+      "strict": 0,
+      "promoted": false
+    },
+    "original": {
+      "passed": 0,
+      "required": 8,
+      "strict": 0,
+      "promoted": false
+    }
+  },
+  "local": {
+    "inspected": {
+      "passed": 8,
+      "required": 8,
+      "strict": 0,
+      "promoted": false
+    },
+    "original": {
+      "passed": 8,
+      "required": 8,
+      "strict": 0,
+      "promoted": false
+    }
+  },
+  "sha256": {
+    "PROTOCOL-pooled.md": "e9764873ddb14ecf11585cd8f083c46e3e1b982a2f2e010291d9db8b68e0b68c",
+    "READ-EVIDENCE.md": "327c7b027dbd8ee148873d6cfe569e2767abae2482073e0139467160057786ae",
+    "READ-PLANS.md": "2530ea8fe8078eb3312db1d5eef8eec518fd2f046733f60f3b7a034f5ab76cc2",
+    "README.md": "3af0104ed0a48bc67e327acfcac83914d1808327f68ae9050d567c120f9b4a2e",
+    "REPRODUCE.md": "dbcbf70a3695c051c6c2d11854164a73ee9a27727b241cd0060b1dd1f19b50a2",
+    "VERDICT-v11.md": "d37189197a96b4df1730653e51cacc095d0fc5f1bf7671b63663e3a95fa4921d",
+    "configs/freeze-pooled.json": "6a87a8b14e15dc3ccf8c0e2d5b892529d54d332d0314e9b803d20936e005a89f",
+    "configs/freeze-v11.json": "28ca2a6c5051c0a9b8cdcea468df2367a61f9b62ffcc96e1a6bb0cd5d0a738ad",
+    "configs/pooled-policy.json": "ee30fadb67a1f2aa1c48f86d91a0c616a0633f85c7c45e0e8516f796f12d167a",
+    "configs/pooled.json": "3aa633979d02d80e695eaa9759b8c0ea95a729f8dc01ebf8b0f99565a82de70d",
+    "demo/apex.html": "39ce650080ebd7d7636ac328727a54380b3c7cd670112f33aef5273f33b381ab",
+    "demo/balance.html": "117489be1aa706bc4d51fe4e8160ec30c7868c11baf26b49aeec3763adf1aaf7",
+    "demo/challenge.html": "042b9f37e9fcacd363721168be7cc3ad5dc910d0733c938a20528a9fbc75ae55",
+    "demo/decisions.html": "18511d5249ed29a12561ba789a48f4c850f29c548a62c41827a03f064f9d1b96",
+    "demo/delta.html": "4eeb6380a908a9ffbb55ee10b14462ae30c4ef6b34ec8a9103cbccf3d8944aab",
+    "demo/focus.html": "28728fd8bd390dea364e3d3b419646a97a2bef689d906f632e22b7192f0ce165",
+    "demo/frontier.html": "d4c054face69a0f929e9cf5c60cf715c7b1ae43815611e6021821655c8f4c94d",
+    "demo/horizon.html": "2c65933087bb0c35a07071e4930607d2654f50c5bde7eb30c6b82f244bb55938",
+    "demo/index.html": "97a9aee6d23aab0640576708d8b48cefa8325bd64a9cc62fa2bfa1e3242397af",
+    "demo/live-data.js": "56fea041d43bd12a9d8f58bad33bd4050d42cecf5aad7285f0d4f6dc28b2a77f",
+    "demo/live-engine.js": "b57a28498ad1e9dce6bacd297d255f2d79105e5555bd8f758684f63e949513f8",
+    "demo/live.css": "7bd8feceb6d128c55c14523aefc71f0325e703fc40d5bf1e62ca28a104285c3c",
+    "demo/live.html": "d9ca37f42f4e700426e206cbad5e773573b7636576df22708990dcac23debaf9",
+    "demo/live.js": "8e747418540dc204b5fc1bde55fc64d16a0e1fe8892e9d0f949fb8d06b426718",
+    "demo/paired-data.js": "662bddc16e7237e17e6ddef3cef0995b45a11d331e4749e80b9928392f049432",
+    "demo/paired-examples.js": "009355548913bfaea0ba81dccd01332d718d464f589b5a16ef74c2384b451ab1",
+    "demo/paired-live.js": "9865af0ca9e07d6a231cac110ceb42306852385b9166c5e4bf93cf96a97e8be1",
+    "demo/paired-rates.js": "5a9fd42c490aeab92f68feabdc4de54371031a0a5ff3d872298158d5adb1e15e",
+    "demo/paired-rateview.js": "4a2cbd786b6d5cd6c8a7749d14270b36b69d50b2438e10cda34c2bda6d6e09d1",
+    "demo/paired-replay.js": "4a50d4eea40a8291f2fb8e68fb2239722c09b9aeda7b65478ccae052a51f7c83",
+    "demo/paired.css": "ee447fa69f64df58c42e328ed7d29d946227dc2975e41254ca8c184815208b4f",
+    "demo/paired.html": "b5fad5fc66a588ade72481dc35493fdb3597f55cedc6ede04d0fcd47797422c5",
+    "demo/paired.js": "e0de44d8adad28e7ae1f954cf4ff040a0039094374442f2880eb2616a9eead64",
+    "demo/pinpoint.html": "42a51e109ac0ca64ac4fe59042430d69bb3d97181d823864da23e6baaddf82d9",
+    "demo/prism.html": "b38be98cdcaf8e20441fa7d80fe006962f1df94b3adf54805b08a44722412357",
+    "demo/results.html": "b0278a41312ddf04e2a2dcd39b8f76887678adbb11288336bbaa9c2b009e2a82",
+    "demo/sentinel-data.js": "dc1c3e171dc222d970264a9d2f44de1e15167e463687df14ef1ef6c2aa8faa5e",
+    "demo/sentinel-library.js": "8da21fc414162ae02aafbc0d93a3d80c4581f19c0672d73d41f724fd16937791",
+    "demo/sentinel-models.js": "bc24109b96c99b4d5dc461c9b39bd10b655f5cfed45dadf62c81211ee1482ca6",
+    "demo/sentinel-traces.js": "410de96980f210184b4a0307c2911514060b59ed10cbabcf1f2429b1bf7ad30d",
+    "demo/sentinel.css": "9855018d43cd091944ecaa8f3b6bc52193cdc3c8b4899d49b81b7221691e75cd",
+    "demo/sentinel.html": "31a4a8209e0cf27ca6e86a8cbe42d1bf2ba4066c1edac0802126ef25821e0964",
+    "demo/sentinel.js": "9cb81a403835d7e6cfc637c8fbcbddb9c078b0993800f42ef08846055e3e8666",
+    "docs/pooled-diagnostics.md": "1c304dcb7dff790a2b287921781a26ff491d32a76af5349c8ed1926912c4215f",
+    "docs/pooled-mixture-plan.md": "2675ea4bdc84a32ec973712e4ee7c4c5601d827df37ac397b116ccdcec5b8bbc",
+    "docs/pooled-rate-bound-plan.md": "4e00a02990c1a76dd16a0ae7ee4823d706e382a2b225ab2ea7571c7a21da132a",
+    "docs/pooled-sensitivity.md": "0c34ebe0c5705f8e5094eced80aa73547d41e8beba5992c3f20c2126a6d52d1f",
+    "docs/pooled-stability-plan.md": "9ef78e9d4ba00ee5721302754762634754951a01dea05fcb045219f520e1b802",
+    "docs/pooled/accuracy.csv": "70a88c730859b792fd643a1b42244afefdf494342f606cdf5113a3400f578da7",
+    "docs/pooled/adapter.json": "e552dd79dd667b411df38a34d8956c326455b3ee204bc93daa3affa60e66eff1",
+    "docs/pooled/arm64.json": "6cb61b9e60f2ea65a9b708b5364661f92f48cc34727b09e589793984189f489f",
+    "docs/pooled/bounds.json": "94af2e56879c831fb6f481df640d7e0cd2d53a69a80b8578d44d9608f3c06531",
+    "docs/pooled/browser.json": "49356df25b6b3d7bc77f8e5b661115875c2b79766cc34a5d1f5b110dbaa4a90f",
+    "docs/pooled/buyers.json": "bb613cbc84d48ddf051f6217a0542b6dc23406379f16eda3475bad2cf54c6b4b",
+    "docs/pooled/certificates.json": "c2f72c75aefe23c3481a3584ed709b9bf72d41b1a2b97e31fbcfc7c920fd9ba2",
+    "docs/pooled/comparisons.csv": "210b84e2e7eaf6bed0084521cf776289e720263707a0e5082d94069e35f31cc7",
+    "docs/pooled/effects.csv": "c356640dbbb5ee42f6caa5aaf431e3027f2a089af203f01e2bd05d8247b05c46",
+    "docs/pooled/effects.json": "3c69a86f582ceda8b395d355417a26c20e2024022079e084c28b8f4a3dde2f87",
+    "docs/pooled/field.json": "4b6278d5f9403857ca3c4e0a67c7e0f09313f7bc3ec719e1f7e69bbdd690f2c3",
+    "docs/pooled/intervals.json": "f8a3e3621d25960a33782a9063079c3201f881b1c22c795813a206694e59d690",
+    "docs/pooled/jobs.json": "7de24ddce2ffe72d429bdea6155c4aff68fe68bbd6a94b10226ef9306d3a7583",
+    "docs/pooled/live.json": "22e981f64a302c533caa09c1adacf0e46f163820c198a7538e5545f1d8619a31",
+    "docs/pooled/mixtures.json": "c7a03029d448966107a936f4c08698ede2c8843a28559302bb013159cf6a9acf",
+    "docs/pooled/rate-bound.json": "19f2e44718bf1a20b15ab54137d011394e57b194dd540d1a42689c95d8c14c1f",
+    "docs/pooled/rates.json": "73008ca0d6da4f69b9944bf2f98a3ff170783f334e9deb973d870844d4b2ce52",
+    "docs/pooled/reorientation.json": "37840837f8b74172d5856dc358f5433f43ac92e1f15aec51c6d09b6993f80c73",
+    "docs/pooled/results.md": "a71ef31cd83557b7541403eb611f9e78461462aed4505881287b5f30f9e243fe",
+    "docs/pooled/sensitivity.json": "8fa800affc0ff7c0baa06f23c93bfd7a6d1dffa7c866ea52eebe7b6634d49998",
+    "docs/pooled/stability.json": "11809e5a0da840cde21701b85c89f28013e15bcef53e461d3f0db6b449edbef5",
+    "docs/pooled/traces.json": "72d09ac1d80087b7b332489fb6aec2c5138cc27ad34d073e90a81a24f838441b",
+    "docs/pooled/verification.txt": "f19d0e48e68b77ba8fd0ad3a1d491a13c05462301848dd37533582dee64a2a36",
+    "docs/pooled/x64.json": "2d077307021b35797baf2655ab9add8d117dd9e066a9f78326cc2a479c67220c",
+    "docs/v11-audit.md": "b036935b07fc4defd94eacce14a10129dbec2822f0fba9960c6fc3a8bfcbe23a",
+    "docs/v11-cohort.md": "3e055576b00ba4e37b9f76ff70f9380bee822ad70cced3e67028ef08fe961904",
+    "docs/v11-diagnostic-plan.md": "12328c32e3c76ba6046d01ce793ebcca2a44a6eadb95281ab7b7712ef04a2ecc",
+    "docs/v11-planning.md": "42b08517c756c57d66915ecb6332e7604572f88554c182916489a53c4de540fa",
+    "docs/v11-transfer-plan.md": "4425022bd3f2003835c8b6540fd364d83569c93147f4d55c4c0bd317d5d6fade",
+    "docs/v11-viewer.md": "3126b2fb79348c80ca8b1b0a6bcb150be06e871e4c067c00fa6e05d111db6c78",
+    "docs/v11/audit.json": "971fe6b364ecb2c4c9e685dad49102bd5f7c46b9a192f60d8d3411e87fb41962",
+    "docs/v11/browser.json": "66e78bc69c49cae7e8e57c8f255d56e024dcbda2d891ae2d90a1bc012532f05c",
+    "docs/v11/ceiling.json": "3f94c4b3166ff5371432af2c5a8bff33b76b823933b75cabb7092736426083d0",
+    "docs/v11/comparisons.csv": "a5e74b93138421d3bf4e4587901370bd74ef17d589f087482ff037e74e1ffd4a",
+    "docs/v11/continuity.json": "ad20b1dc25e8a19941889b21fa83b7b1ea6c183b7ae8606745215b4faa906ba3",
+    "docs/v11/curve.csv": "c90ad47153b626f7314734932a25eded19258194361e53e09ef81ac61e8d51a3",
+    "docs/v11/decisions.csv": "c7909cdcd26b08572707d6790908d6dbaff54460e47b7069cb82f2a313d84457",
+    "docs/v11/family.csv": "d6ebc909b89075ea9a371821870c589b5f3c5309d95e17823b8099a2e9b0a091",
+    "docs/v11/field.json": "e93a22b7a67c92785d372d9715bfee49f8bf3c96e4a772316a578e1a8c83de14",
+    "docs/v11/frontier.json": "d08b5a55adb611c167f9f047da52c1986d1def2cb36ea7319631ff1b7eb83d76",
+    "docs/v11/inputs.json": "2e87fd8435bf173860415c04f36cfcf2aea573a7970e633016845a4645cab6ec",
+    "docs/v11/joint.json": "0d05dda167097398845466c9d4df7a6675a42ce29e43338e23c41f19fe7da748",
+    "docs/v11/legacy.json": "7ff710a99d3b4c11f66e9f5c8d159addce054f94ad0906ff97642dca85ab372e",
+    "docs/v11/overlap.csv": "30e6a31622703cb2e4493227480e19c6c628191321085776164e538f41145c6e",
+    "docs/v11/parts.csv": "a995a0a779d746932fb0c9fded7a59f698d3635ed8260a841c2305ef59804da0",
+    "docs/v11/parts.json": "83a45fc866df9fe4ee8eefb0a06462db8d03c9436eed659e00108c1d7ca1baa0",
+    "docs/v11/prepared-before-pooled.json": "5291fddbdc3769a78fc53dd2f7b0df902dad27436e3a64fc7c521b54677973b0",
+    "docs/v11/prepared.json": "4edd6af4de18f981399ae81008c8f902a95aa014dae0e2708ef2650543e987eb",
+    "docs/v11/replication.csv": "99d356861f69358dd06dfbea4ef1adf7ee75355fb4ded12403e97ff2a3bd2559",
+    "docs/v11/replication.json": "ebf1c54f4a6362b89f5d9a929be0ee3d588bdd607ca9066d37371ad0efb93138",
+    "docs/v11/report.json": "7e5df844959d725b3e815874259cd03b73e307489a4e2c6968e1b65640969010",
+    "docs/v11/results.md": "656cc11e46fc2f7e9f4d5fa430b9624c07bc2b5db991398551a1f02034b8df0d",
+    "docs/v11/transfer.csv": "a38f5fa0cba91d41c69e2f8abd2b87b8fc7dd6fa2e097ce1c69c2338fe09b4b6",
+    "docs/v11/transfer.json": "7d86339b9a655fd69fb7b60de0b5d58e681069f031b623611e7051425424cd04",
+    "docs/v11/verification.txt": "e9cda2c3c885abab0807902abbcd9517ce67e0a906732dd5e7e0dc528efbb9f6",
+    "examples/v11/paired/parcel-129/guarded.cpt": "e0eb123fb83e99a4a4bc1238a0b9b5d73f9778d60ac50761e3b7eb0f1ebd52f9",
+    "examples/v11/paired/parcel-129/inspected.json": "c19d64e3afcda1926b7056ab6f86256cf1e8d772758e5a37793152ba77ce5104",
+    "examples/v11/paired/parcel-129/original.json": "38872b2ba73d13c75cc1398c24e2e69e5316495608f86631fd5594e379c332d6",
+    "examples/v11/paired/parcel-129/record.json": "6fe889d7c27281b7ded699614c23c5c89708d551b95ba010694a8f87db9d4d88",
+    "examples/v11/paired/parcel-129/reference.cpt": "b806ea5c62f0a0ec99959a78a62cccf562bdcb5e7e2ed1c26e2fb09c0f1d8e8a",
+    "examples/v11/paired/parcel-129/setup.json": "26a6e87dc52a91991d7faaaad678df63fca6c071d24a1de4079b770f080216e6",
+    "examples/v11/paired/parcel-129/steps.csv": "b56dd7ff25b1e30037dff2289f6b2c80fcd3123cd368df4b3f4b828d1a3ac031",
+    "examples/v11/paired/parcel-129/targeted.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "examples/v11/paired/phantom-32768/inspected.json": "46d1717e6f577dc9a5b9b8748f357bb32eeb4df545e278ae1cfed88961f8ccb5",
+    "examples/v11/paired/phantom-32768/local.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/paired/phantom-32768/original.json": "cae58aecebfa9a53c4ae4422b02cc4d17d64b230991f0c95800f9dbb9f207c70",
+    "examples/v11/paired/phantom-32768/pooled.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/paired/phantom-32768/record.json": "f4f52d512d6c252fd3da5b0c7e19223f1d149e9993de009342fd57f306a18327",
+    "examples/v11/paired/phantom-32768/reference.cpt": "b806ea5c62f0a0ec99959a78a62cccf562bdcb5e7e2ed1c26e2fb09c0f1d8e8a",
+    "examples/v11/paired/phantom-32768/setup.json": "26a6e87dc52a91991d7faaaad678df63fca6c071d24a1de4079b770f080216e6",
+    "examples/v11/paired/phantom-32768/steps.csv": "ad857c553947010e09ef07d3cd7541a3b2d4550f32e6836fedaa903d5d48cff4",
+    "examples/v11/pooled-blackout-31019.json": "ee20c1ee273e98ec379819b62da8acec697cbaec299b6ca23351c2eb8b57dd00",
+    "examples/v11/prepared-pulse-27058.json": "daedb7bd159a9debea55822a108f30c11418a79e59803e14ac5b343283423f62",
+    "examples/v11/replays/README.md": "4006fcb950d5177329d79dcc1b0db7ad93e77871228ab07f973fea041b9df6b4",
+    "examples/v11/replays/double-blackout-1-win/guarded.cpt": "3c33789a2661f1e9f83f8219c175bb996f72155ac817f246fa8a7bb7b0ddf975",
+    "examples/v11/replays/double-blackout-1-win/inspection.json": "8f8ca33884e314e2df2bf4242275c03495bd316bbdaa019e0ac8e6dedd508e7d",
+    "examples/v11/replays/double-blackout-1-win/pair.json": "50f7eced16ddb383da9f8d632995d6c98d19c90aa10c1e3508de0efc0f285371",
+    "examples/v11/replays/double-blackout-1-win/questions.csv": "d72e7e0441e1c732215d517a38ae5f664aa5c170ad548ba419faf5bb34949c3c",
+    "examples/v11/replays/double-blackout-1-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/double-blackout-1-win/standard.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/replays/double-blackout-1-win/trace.csv": "2c52866873506044a6d5a91a39c39484228ec0ec47eec84faec9621b230a9713",
+    "examples/v11/replays/double-blackout-2-loss/guarded.cpt": "1d1141ac802007bfd13e775e7b3622c79aa31a75b82764cf29417bb38b1d5484",
+    "examples/v11/replays/double-blackout-2-loss/inspection.json": "56f08ecb9373cbc17cdbaee2a756d48c2fb1e5c985b97e94e59053e0f5c260f0",
+    "examples/v11/replays/double-blackout-2-loss/pair.json": "56107db72e95de0f6edb557ce3867616560b6b24e9a77e1b1c1ecfcb5bbff058",
+    "examples/v11/replays/double-blackout-2-loss/questions.csv": "ae5b11cab45fe66586250dbd355604075368ae42864654469747f07383149199",
+    "examples/v11/replays/double-blackout-2-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/double-blackout-2-loss/standard.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/replays/double-blackout-2-loss/trace.csv": "604148e1dbf9522871b5cd3019f0f756fd0af5965bd8f623fda6c2a81d7be55d",
+    "examples/v11/replays/double-blackout-2-win/guarded.cpt": "3c33789a2661f1e9f83f8219c175bb996f72155ac817f246fa8a7bb7b0ddf975",
+    "examples/v11/replays/double-blackout-2-win/inspection.json": "28e8fc85b02dd719570f58a5890b714d98fd2b121ef49fe2bbd1f75dbdce1620",
+    "examples/v11/replays/double-blackout-2-win/pair.json": "479ce7c9da257d82ef251c7a9bd6df84bad23ec40003fb67e9f79b808806b4bd",
+    "examples/v11/replays/double-blackout-2-win/questions.csv": "5dfa4f9d33019fb325e96d2a7c9997a9e8dfb51431ce89041d5099718c178aa4",
+    "examples/v11/replays/double-blackout-2-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/double-blackout-2-win/standard.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "examples/v11/replays/double-blackout-2-win/trace.csv": "c3a9855858da16992a66670d63a41a4bff9674c4b39ee04d6957e5284e2288d3",
+    "examples/v11/replays/double-pulse-1-loss/guarded.cpt": "aa89228b145831d1e4c4dc0668e03bdfb2b7b18f46a5adb90e15bb55b80e2d89",
+    "examples/v11/replays/double-pulse-1-loss/inspection.json": "1c572a8ce0a9d0ac2b84bf577f77189560423bc331e5c966ca255c6266b7eda7",
+    "examples/v11/replays/double-pulse-1-loss/pair.json": "cb3d9c0b0967796616e95504e415120a5047a9d5038282a56cd823f980e52867",
+    "examples/v11/replays/double-pulse-1-loss/questions.csv": "ad084a803fb4732af3d6647aa29d110707e29065dcfabbc418f5859049b9811c",
+    "examples/v11/replays/double-pulse-1-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/double-pulse-1-loss/standard.cpt": "3c33789a2661f1e9f83f8219c175bb996f72155ac817f246fa8a7bb7b0ddf975",
+    "examples/v11/replays/double-pulse-1-loss/trace.csv": "caeff74e737837c09c0316fabc3b13f6761685cf5f286dfca514dd9efec9b38b",
+    "examples/v11/replays/double-pulse-1-win/guarded.cpt": "aa89228b145831d1e4c4dc0668e03bdfb2b7b18f46a5adb90e15bb55b80e2d89",
+    "examples/v11/replays/double-pulse-1-win/inspection.json": "03524700ff4945bb9b7793cbe02584fbc83a7c0e614147407e8df071ed5e9659",
+    "examples/v11/replays/double-pulse-1-win/pair.json": "7036bb85fab88f9686230f3f39ce83b7518bbede35ce87e9d87a5752891c17bf",
+    "examples/v11/replays/double-pulse-1-win/questions.csv": "73d1cb9cee79af2cdd4089754d9f6912a5dfc2da16aaa90e1168e32016f357f2",
+    "examples/v11/replays/double-pulse-1-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/double-pulse-1-win/standard.cpt": "e0eb123fb83e99a4a4bc1238a0b9b5d73f9778d60ac50761e3b7eb0f1ebd52f9",
+    "examples/v11/replays/double-pulse-1-win/trace.csv": "7ba1efa628181b2437869d9027017d420891032817f2ab3f7349f56680c23296",
+    "examples/v11/replays/double-pulse-2-win/guarded.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "examples/v11/replays/double-pulse-2-win/inspection.json": "868c85fc81784a0051512ce0009860ccdda2ce445ff59ea746510fc75385204a",
+    "examples/v11/replays/double-pulse-2-win/pair.json": "17382f37e747f2cbe953a510e0239bb7d4118a686b87296c25f8e557ed44f2ed",
+    "examples/v11/replays/double-pulse-2-win/questions.csv": "36e6c1f86e164b369aff860d235b24062d42f853f1b3b75cd8343da996020b95",
+    "examples/v11/replays/double-pulse-2-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/double-pulse-2-win/standard.cpt": "1d1141ac802007bfd13e775e7b3622c79aa31a75b82764cf29417bb38b1d5484",
+    "examples/v11/replays/double-pulse-2-win/trace.csv": "2d15a4e45876fe09bc4e876fd78a9541f40302fdf611c59c67ce1f18a115caf4",
+    "examples/v11/replays/long-blackout-1-loss/guarded.cpt": "e0eb123fb83e99a4a4bc1238a0b9b5d73f9778d60ac50761e3b7eb0f1ebd52f9",
+    "examples/v11/replays/long-blackout-1-loss/inspection.json": "479b943d0b3b6db2c0fc03a20160eb9f22bf83cde033306c6b050c561a7d1e9e",
+    "examples/v11/replays/long-blackout-1-loss/pair.json": "257f43f59754734ceee847fec101cf48a6a522f96682292004c58911b900eaa1",
+    "examples/v11/replays/long-blackout-1-loss/questions.csv": "f46c4f5b7dfbf9ee4e829f7644095279d614f0d33e5fe6de122c5ab025cbe4d2",
+    "examples/v11/replays/long-blackout-1-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/long-blackout-1-loss/targeted.cpt": "11b7830f2eb7ce6fb136a0cab47d8e93ff5c94739f2508a5e88993c685ba34a5",
+    "examples/v11/replays/long-blackout-1-loss/trace.csv": "89743915655e7ee159cbe1617931260ac87c507b10331fd9b592ad420bc2a270",
+    "examples/v11/replays/long-blackout-1-win/guarded.cpt": "c6d2ee452a6b5e3e2c64059afe696110ebc484f007ac439f6bb6b98504496aaa",
+    "examples/v11/replays/long-blackout-1-win/inspection.json": "e8890d3989e26d69b30d3402a7ef3b4f21a2be840e1dc784ee34b8c895fd554b",
+    "examples/v11/replays/long-blackout-1-win/pair.json": "2aef2c1391a602947781cdc549ed134b88aeef06968f135bdfa4d814cfc1ad89",
+    "examples/v11/replays/long-blackout-1-win/questions.csv": "a88bd2bd936dfa9f014648e73d390e46e878d6963f25a1ca043e0332c6f1b2ab",
+    "examples/v11/replays/long-blackout-1-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/long-blackout-1-win/targeted.cpt": "aa89228b145831d1e4c4dc0668e03bdfb2b7b18f46a5adb90e15bb55b80e2d89",
+    "examples/v11/replays/long-blackout-1-win/trace.csv": "6d72494950254fcd56adf1fe62cbdccb90fc4596ddd75b668dedb412bd9ec95a",
+    "examples/v11/replays/long-blackout-2-loss/guarded.cpt": "1d1141ac802007bfd13e775e7b3622c79aa31a75b82764cf29417bb38b1d5484",
+    "examples/v11/replays/long-blackout-2-loss/inspection.json": "54e67acb7a2be98403be288b5be079b57f0117ff6be3f2c3b2f248c81697528c",
+    "examples/v11/replays/long-blackout-2-loss/pair.json": "fa21ea62e4f92826d1fbc87ea47b987f3473848f68a8f8490ff35d0d8fdb4e8f",
+    "examples/v11/replays/long-blackout-2-loss/questions.csv": "311c5aff2811657aa3c85521af6b191bf520f32025fe05e6ce2d5a21ab3419ff",
+    "examples/v11/replays/long-blackout-2-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/long-blackout-2-loss/targeted.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/replays/long-blackout-2-loss/trace.csv": "cb30929f26c54b8c53599859da61e1b005e06e3c5b6cb8e2200179efc5a0c557",
+    "examples/v11/replays/long-blackout-2-win/guarded.cpt": "3c33789a2661f1e9f83f8219c175bb996f72155ac817f246fa8a7bb7b0ddf975",
+    "examples/v11/replays/long-blackout-2-win/inspection.json": "42ba948629017381519d7e6e6046b620368811311298d44d968e5e625e686c5c",
+    "examples/v11/replays/long-blackout-2-win/pair.json": "a4504971efd17a1162db624fbdf46191b37240c769343bc254f0d37a6a1cf886",
+    "examples/v11/replays/long-blackout-2-win/questions.csv": "86a22922d6237196a1a8a3c20de459ec7665ea64c260ef30bd073331b2993836",
+    "examples/v11/replays/long-blackout-2-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/long-blackout-2-win/targeted.cpt": "aa89228b145831d1e4c4dc0668e03bdfb2b7b18f46a5adb90e15bb55b80e2d89",
+    "examples/v11/replays/long-blackout-2-win/trace.csv": "0f02d2f86ac4a02f10bb7814e8da175e206ae1a5d179a3feb754d91d68fe482a",
+    "examples/v11/replays/long-pulse-1-loss/guarded.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/replays/long-pulse-1-loss/inspection.json": "9c9066778b2bea97b3adb7a3a78848a42106f82d5f09841899da636f6ec8ae7a",
+    "examples/v11/replays/long-pulse-1-loss/pair.json": "dd56f369e29a7b80ad456ae88e907ae4735763cfa964c4ece8c70f020f225750",
+    "examples/v11/replays/long-pulse-1-loss/questions.csv": "e376c516121175d935ebcd5e6cbe5f349d89e73bdb662e62e69a1b733189d268",
+    "examples/v11/replays/long-pulse-1-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/long-pulse-1-loss/targeted.cpt": "2dec6bc82bde848fcd38c50f3a95dfd670f2cd0b9143f5b1a238805478646800",
+    "examples/v11/replays/long-pulse-1-loss/trace.csv": "94d043093c8cd751915b7506fcf97ebf55992ca25e71eb5d98ee50a218b37e73",
+    "examples/v11/replays/long-pulse-1-win/guarded.cpt": "2565d182b811c4eb6de386db7f21a9b8d25b90ffc25a7d5a451a7b3a4483d1f3",
+    "examples/v11/replays/long-pulse-1-win/inspection.json": "ac141598d897107a01056915d7aceee239c80aab1117403743f601f188c9d7fc",
+    "examples/v11/replays/long-pulse-1-win/pair.json": "0342e0e44409f87df7a11d0cd79a46a3f89f7d72ea60df6f5c393cde2991b822",
+    "examples/v11/replays/long-pulse-1-win/questions.csv": "2dc58a12b6944e5cb1f3b9dab5e05357da839662c061fc521e7d01a832414261",
+    "examples/v11/replays/long-pulse-1-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/long-pulse-1-win/targeted.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "examples/v11/replays/long-pulse-1-win/trace.csv": "ff74f234df2ac30808c5684bd0855eb8ddda92b237ff89b1b7882fae9e7b72d1",
+    "examples/v11/replays/long-pulse-2-win/guarded.cpt": "e0eb123fb83e99a4a4bc1238a0b9b5d73f9778d60ac50761e3b7eb0f1ebd52f9",
+    "examples/v11/replays/long-pulse-2-win/inspection.json": "a0b977a5a63e7a0ae0fecccd768acb31b2f3a054706ef911bb7b474cb31ca78d",
+    "examples/v11/replays/long-pulse-2-win/pair.json": "b7e715c1553202a0948bde687594ee57bbf972837826b6678f4aaf5edebd14cb",
+    "examples/v11/replays/long-pulse-2-win/questions.csv": "558a165f58a4b6040273dfe2cd6e067c8ab84f2a557b209a2e04b5c752044d8e",
+    "examples/v11/replays/long-pulse-2-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/long-pulse-2-win/targeted.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "examples/v11/replays/long-pulse-2-win/trace.csv": "9e1a99b4bdb615d1565cbfdde4ef5751a16a45c42d0f490c6a3ab96c07d89c2c",
+    "examples/v11/replays/short-blackout-1-loss/guarded.cpt": "e0eb123fb83e99a4a4bc1238a0b9b5d73f9778d60ac50761e3b7eb0f1ebd52f9",
+    "examples/v11/replays/short-blackout-1-loss/inspection.json": "ae6fe2675cbc930ecaa01e33744309a35a143cba35e4497c64d28e9166befeea",
+    "examples/v11/replays/short-blackout-1-loss/pair.json": "7a072b7905f8a28ac6edb8909097c7bb073edd7335a3e8de02b263f0cce6ccd9",
+    "examples/v11/replays/short-blackout-1-loss/questions.csv": "f46c4f5b7dfbf9ee4e829f7644095279d614f0d33e5fe6de122c5ab025cbe4d2",
+    "examples/v11/replays/short-blackout-1-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/short-blackout-1-loss/targeted.cpt": "11b7830f2eb7ce6fb136a0cab47d8e93ff5c94739f2508a5e88993c685ba34a5",
+    "examples/v11/replays/short-blackout-1-loss/trace.csv": "f3eeb13c24f5a26898eaf0bad22ee63b3719219139d2e760d46e1421bdae145c",
+    "examples/v11/replays/short-blackout-1-win/guarded.cpt": "c6d2ee452a6b5e3e2c64059afe696110ebc484f007ac439f6bb6b98504496aaa",
+    "examples/v11/replays/short-blackout-1-win/inspection.json": "c3cec39fac75be25598941022c8181ff1bcba842ff81f1fcd521bae2a456f1ac",
+    "examples/v11/replays/short-blackout-1-win/pair.json": "b76d4abb63f7cd773c9d2b22db9ed81d88d7a156e64455cc68ed9cc19b74d35d",
+    "examples/v11/replays/short-blackout-1-win/questions.csv": "a88bd2bd936dfa9f014648e73d390e46e878d6963f25a1ca043e0332c6f1b2ab",
+    "examples/v11/replays/short-blackout-1-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/short-blackout-1-win/targeted.cpt": "aa89228b145831d1e4c4dc0668e03bdfb2b7b18f46a5adb90e15bb55b80e2d89",
+    "examples/v11/replays/short-blackout-1-win/trace.csv": "4c40957be47c54c9b0792832a5a83198a6c67e791e8dbb2ea5be1007f70fbeb6",
+    "examples/v11/replays/short-blackout-2-loss/guarded.cpt": "1d1141ac802007bfd13e775e7b3622c79aa31a75b82764cf29417bb38b1d5484",
+    "examples/v11/replays/short-blackout-2-loss/inspection.json": "4313e76a61f57dd7ca6342f714e174389028586817d41ab505681d8a552f5840",
+    "examples/v11/replays/short-blackout-2-loss/pair.json": "6b70778a5af8742580abba0f2ba3ff1b99c39aff5aa087fab83567e497099e3f",
+    "examples/v11/replays/short-blackout-2-loss/questions.csv": "311c5aff2811657aa3c85521af6b191bf520f32025fe05e6ce2d5a21ab3419ff",
+    "examples/v11/replays/short-blackout-2-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/short-blackout-2-loss/targeted.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/replays/short-blackout-2-loss/trace.csv": "f245ec1146269149c76ecfb26af3f25bb19204bd5aa76e56bffb1a3d49ff5b67",
+    "examples/v11/replays/short-blackout-2-win/guarded.cpt": "3c33789a2661f1e9f83f8219c175bb996f72155ac817f246fa8a7bb7b0ddf975",
+    "examples/v11/replays/short-blackout-2-win/inspection.json": "974f7151d6110220560942057e73a805a04f26ba8e7119c1111b5c7cd8a00fb2",
+    "examples/v11/replays/short-blackout-2-win/pair.json": "b510e55a2d6cefe07a30016676fcc36ae2ff9ae7f6e15e1ee321faa5d5fff12a",
+    "examples/v11/replays/short-blackout-2-win/questions.csv": "86a22922d6237196a1a8a3c20de459ec7665ea64c260ef30bd073331b2993836",
+    "examples/v11/replays/short-blackout-2-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/short-blackout-2-win/targeted.cpt": "aa89228b145831d1e4c4dc0668e03bdfb2b7b18f46a5adb90e15bb55b80e2d89",
+    "examples/v11/replays/short-blackout-2-win/trace.csv": "fdd3578b2aa596813fe60726f2d1ab0a825c3e2593550f265cb95d221f62b496",
+    "examples/v11/replays/short-pulse-1-loss/guarded.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/replays/short-pulse-1-loss/inspection.json": "366714a06dbf0523fdfced99b8c9c69316de500bbc328e8ff753319a37ddf144",
+    "examples/v11/replays/short-pulse-1-loss/pair.json": "574798ab7e6c382e744b3114cc592b41bb746da0ad52c7627d2ec297ea7e17ef",
+    "examples/v11/replays/short-pulse-1-loss/questions.csv": "e376c516121175d935ebcd5e6cbe5f349d89e73bdb662e62e69a1b733189d268",
+    "examples/v11/replays/short-pulse-1-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/short-pulse-1-loss/targeted.cpt": "2dec6bc82bde848fcd38c50f3a95dfd670f2cd0b9143f5b1a238805478646800",
+    "examples/v11/replays/short-pulse-1-loss/trace.csv": "8f101c493f46c983ca093e2d36e346a5572c0d045ba023da0b9adcb30c32e45a",
+    "examples/v11/replays/short-pulse-1-win/guarded.cpt": "2565d182b811c4eb6de386db7f21a9b8d25b90ffc25a7d5a451a7b3a4483d1f3",
+    "examples/v11/replays/short-pulse-1-win/inspection.json": "a59d46561d3f9cfbef935f7d01b3bf7c6e3bc06d6dc096b6e97e74175c9e4ca9",
+    "examples/v11/replays/short-pulse-1-win/pair.json": "5ccb886393851b8c0dea594010e4d97fc1ff101f1f71c64ca7ce98c35c7c3a8f",
+    "examples/v11/replays/short-pulse-1-win/questions.csv": "2dc58a12b6944e5cb1f3b9dab5e05357da839662c061fc521e7d01a832414261",
+    "examples/v11/replays/short-pulse-1-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/short-pulse-1-win/targeted.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "examples/v11/replays/short-pulse-1-win/trace.csv": "daf117c256904e8a9376e22c7ed87a382ab382330fdca8aa00090d751f12535e",
+    "examples/v11/replays/short-pulse-2-win/guarded.cpt": "e0eb123fb83e99a4a4bc1238a0b9b5d73f9778d60ac50761e3b7eb0f1ebd52f9",
+    "examples/v11/replays/short-pulse-2-win/inspection.json": "e6efcfe59dbc04a317011b309007a4cab8283830f851871e17ee0cc6af76623d",
+    "examples/v11/replays/short-pulse-2-win/pair.json": "fccaf95c98c453d81214e63a440134cd68a858b683fa6215a81b6bbbf8bfdc74",
+    "examples/v11/replays/short-pulse-2-win/questions.csv": "558a165f58a4b6040273dfe2cd6e067c8ab84f2a557b209a2e04b5c752044d8e",
+    "examples/v11/replays/short-pulse-2-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/short-pulse-2-win/targeted.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "examples/v11/replays/short-pulse-2-win/trace.csv": "b1aac77c0e39ad990bbe0e800755a1804047ef72af102730afd990c993acc712",
+    "examples/v11/replays/single-blackout-1-win/guarded.cpt": "3c33789a2661f1e9f83f8219c175bb996f72155ac817f246fa8a7bb7b0ddf975",
+    "examples/v11/replays/single-blackout-1-win/inspection.json": "8997c4fb06b71e8f71df0174e8ef31f57365ce314980b5982dd84ec1d5d0a0a6",
+    "examples/v11/replays/single-blackout-1-win/pair.json": "cf1881c363a02bc00227587825a2353741d66a5b411b920565ffa3458448df83",
+    "examples/v11/replays/single-blackout-1-win/questions.csv": "d72e7e0441e1c732215d517a38ae5f664aa5c170ad548ba419faf5bb34949c3c",
+    "examples/v11/replays/single-blackout-1-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/single-blackout-1-win/standard.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/replays/single-blackout-1-win/trace.csv": "96a34604e0ac2f94b21d4efac45766ac73626129a9582df7b8299af0c515099f",
+    "examples/v11/replays/single-blackout-2-loss/guarded.cpt": "1d1141ac802007bfd13e775e7b3622c79aa31a75b82764cf29417bb38b1d5484",
+    "examples/v11/replays/single-blackout-2-loss/inspection.json": "ce00486513a5f0a8d31e311a46dd968cae99d334886f445c82265fbdbc8aff74",
+    "examples/v11/replays/single-blackout-2-loss/pair.json": "e1622118060bf2de6850e25d0d19d35742e4e514f8aac703123e2ea036859e32",
+    "examples/v11/replays/single-blackout-2-loss/questions.csv": "ae5b11cab45fe66586250dbd355604075368ae42864654469747f07383149199",
+    "examples/v11/replays/single-blackout-2-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/single-blackout-2-loss/standard.cpt": "9db1f652046e02e71e34f251f82371bbdb9d0889576ef1e2fa140b9e62dfc256",
+    "examples/v11/replays/single-blackout-2-loss/trace.csv": "09893b771ad5c0fb1335ff420d5c6f9448e83e2cc0bbf20382c57a52e8073f4d",
+    "examples/v11/replays/single-blackout-2-win/guarded.cpt": "3c33789a2661f1e9f83f8219c175bb996f72155ac817f246fa8a7bb7b0ddf975",
+    "examples/v11/replays/single-blackout-2-win/inspection.json": "c6f133c70c772db96004bf65739bc8d6d2d142a29a2f952ec31d70ecc2ad78bf",
+    "examples/v11/replays/single-blackout-2-win/pair.json": "9f0a4e3fce1fcb5209b608ad0eec6feac3dfcbeb0de3ec361b9cdc8d1a456bb4",
+    "examples/v11/replays/single-blackout-2-win/questions.csv": "5dfa4f9d33019fb325e96d2a7c9997a9e8dfb51431ce89041d5099718c178aa4",
+    "examples/v11/replays/single-blackout-2-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/single-blackout-2-win/standard.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "examples/v11/replays/single-blackout-2-win/trace.csv": "cba7d5996f26058119c3fdad7957a483a3055539052b39f6b9cae1814f36949c",
+    "examples/v11/replays/single-pulse-1-loss/guarded.cpt": "aa89228b145831d1e4c4dc0668e03bdfb2b7b18f46a5adb90e15bb55b80e2d89",
+    "examples/v11/replays/single-pulse-1-loss/inspection.json": "b7a22b611015a6c838c025e1bba41a1ad16af18db497f269c9c9bbf4f1ff9473",
+    "examples/v11/replays/single-pulse-1-loss/pair.json": "3e06e1a194511477e770a5c817f0779ae8350f39fbab3d1333f47e0a69e01c84",
+    "examples/v11/replays/single-pulse-1-loss/questions.csv": "ad084a803fb4732af3d6647aa29d110707e29065dcfabbc418f5859049b9811c",
+    "examples/v11/replays/single-pulse-1-loss/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/single-pulse-1-loss/standard.cpt": "3c33789a2661f1e9f83f8219c175bb996f72155ac817f246fa8a7bb7b0ddf975",
+    "examples/v11/replays/single-pulse-1-loss/trace.csv": "b1ac11a793ac430e2752637cb9a5eaa0d173af99df87e61bf2a49a2a0f0b4f3e",
+    "examples/v11/replays/single-pulse-1-win/guarded.cpt": "aa89228b145831d1e4c4dc0668e03bdfb2b7b18f46a5adb90e15bb55b80e2d89",
+    "examples/v11/replays/single-pulse-1-win/inspection.json": "7f8bb687c4acf31a2cc1d9caddeecc64fc6fe95f06ec8c8ccbfa545f81c52e6d",
+    "examples/v11/replays/single-pulse-1-win/pair.json": "c6cb8f3862a1a0f4cab68e2a7d788b5a4837607085a1df13adbff5d7fa0222c4",
+    "examples/v11/replays/single-pulse-1-win/questions.csv": "73d1cb9cee79af2cdd4089754d9f6912a5dfc2da16aaa90e1168e32016f357f2",
+    "examples/v11/replays/single-pulse-1-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/single-pulse-1-win/standard.cpt": "e0eb123fb83e99a4a4bc1238a0b9b5d73f9778d60ac50761e3b7eb0f1ebd52f9",
+    "examples/v11/replays/single-pulse-1-win/trace.csv": "5ea7ad8332f79c7314c32ed602380a5b7c4d4b72acab5359f2bc641097f7aef1",
+    "examples/v11/replays/single-pulse-2-win/guarded.cpt": "0d37535e42f773cd87c395dd654d1fc22857019cff97d6b5a45ab95e305b5eed",
+    "examples/v11/replays/single-pulse-2-win/inspection.json": "22e3ef68ae68793ee999005746e078164d961d29305da31e4e14b1c6cbad4277",
+    "examples/v11/replays/single-pulse-2-win/pair.json": "e3dadf06fd4aa699a4964038bd421c5f65698d6abf45f82146e4a7c273199c84",
+    "examples/v11/replays/single-pulse-2-win/questions.csv": "36e6c1f86e164b369aff860d235b24062d42f853f1b3b75cd8343da996020b95",
+    "examples/v11/replays/single-pulse-2-win/reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "examples/v11/replays/single-pulse-2-win/standard.cpt": "1d1141ac802007bfd13e775e7b3622c79aa31a75b82764cf29417bb38b1d5484",
+    "examples/v11/replays/single-pulse-2-win/trace.csv": "655e59dad2bea3508aa5a23110c5adebf1cfd1f70108cf22532378aa4bfcced7",
+    "prepared_pooled.py": "c429107d9b420f4b61534f17ab15f01dfb8c9dc0b919e3eb2f215e82fdc85e5b",
+    "requirements-v11.txt": "b97f30b6f351dff048639b8e5ff868c10cc40ff5f954a75b841211dc1704b14b",
+    "runs/pooled-mixture.bin.gz": "9a3b7bc728a8380e7fb4cf3de7e691db34803907284043090a526a46e4c666ae",
+    "runs/pooled-placements.bin.gz": "e562898d7247be8d3a42eff0a4566714dc851857ef3cef9ecd23ea0dde7a18f2",
+    "runs/v11-arm64.json": "2a9ddddf2c733b9765add88e987e43fcb28f685885953d219be5c42b20ab0652",
+    "runs/v11-placements.bin.gz": "d5c990609df1854035a2b50157d68828b82834a3d8502ae26177a8628ed975a5",
+    "runs/v11-x64.json": "44abaf2aea0eed43112eb68c94d456da9e3d66cdc9f2445bce7652aff7161380",
+    "targeted_replay.py": "f7f8090ef5066484005c637081ce460caa809d75cbc4afe581fce8cb621a5d36",
+    "tests/test_pooled.py": "477d806c3e76ffe8310a578622edfa878ec87be3f3bdb60581e11c7e982e7b7f",
+    "tests/test_pooled_adapter.py": "4b96dfb95b049c50f1cf933c356c075cb462e7da94a0ca00660adc58cb3ac32d",
+    "tests/test_pooled_case.py": "152c64c8d0699d06cdb7eca397980dfcf394d3c94e6e6dfd8e86caec3cbc1919",
+    "tests/test_pooled_evidence.py": "15e56e9b9866cc989972baf10cd80f98efc8af4af9a78c4709bdf72d42512e11",
+    "tests/test_pooled_mixture.py": "d42fa8c829b4c0f3cca08f661d8fb148e0090310c44f512dcacb477907bb3ce8",
+    "tests/test_pooled_rate_bound.py": "99d38ac8ad98b5fcaf2a599d36ec926acf2deb8f9bd93eff7c8864db98a1509b",
+    "tests/test_pooled_sensitivity.py": "959ad1db83e5c0554e7b54aec049428935e8029aa751ac5424e2d25db3590058",
+    "tests/test_sentinel.py": "051507dbe7f391df3bf636bf3354c7111d697f5c3c0d48550a4a65486239885a",
+    "tests/test_sentinel_delivery.py": "2eb59cb8ddc3a8738bee0b31e9639064f6fb2bd70344fd4c696e48021c268ade",
+    "tests/test_sentinel_evidence.py": "e1432ff07f4cf16c561a8d79e1c10abf921dc9ae09512e5f71f8edc48f72a3ab",
+    "tools/audit_pooled.py": "b7cffb8bc52317a498f9afea52a47143540a17394d5b1c6b34b72b51b9050f68",
+    "tools/audit_sentinel.py": "dc3914c83944f220a3d308e022ed2f1a3b21ed35d0e14115a0556e1be6e03735",
+    "tools/check_sentinel_plans.py": "2c185277041dc99265f74d66d2f636985540b1fd7823e1d578b1ec2c73d045f5",
+    "tools/check_sentinel_release.py": "ecd3665f84d83e1aa0415165ca279eca01ff4fee03bd73bd34b9eae7d4c8a1f6",
+    "tools/native_sentinel.py": "7c4bab576d188881f13a4d4b3a6e3e20144422c0642b7432f65401ed8cacb4d4",
+    "tools/package_sentinel.py": "1c21c59721abf649d1deb40236eda7463a2a3b74118d22f1bf8e532e72afe1fc",
+    "tools/paired_browser_check.cjs": "370bc69f87d97eb9abd84daf8b6322c40b619aa3002d4bcd52dd2267a1a6e7a6",
+    "tools/paired_case_check.cjs": "1d2e25726150929ac956d4e1f1fe8a69dc9c8684178c7a9f1a5b4c750bf792b6",
+    "tools/paired_live_check.cjs": "3dd680efe3fa4beb380c8ce96c3ca26424ec7f8412f78f794c1a1764fc360d58",
+    "tools/paired_rates_check.cjs": "be74d92d8eb622164acf44b86e388beb1618e7631ba7df01885144d38be89be3",
+    "tools/paired_traces_check.cjs": "4618cfa87bbf5032077c21a3a3e12eb452d9d2f47b80e344d8aca41cd6783ad4",
+    "tools/pooled_adapter.py": "e6f6137180a891c89e01775c08f898d38645b53bb29fb913cb263e469162fed5",
+    "tools/pooled_case.py": "c85580499191fc8bf743a0e8dfe301f0514bd6a8573c23362c544fae3180bbde",
+    "tools/pooled_certificates.py": "ce1336aba4ac3003f4515b1766f5a3777bd94321827b10144f4c57df05b7b2a1",
+    "tools/pooled_draws.py": "b0c96a2931db8b51cd768d0a936b31d24f867e97237ad7ed93c062306d26fcf5",
+    "tools/pooled_examples.py": "6872abe8d2f333ff163f0a2096adc5d456203d74b0e3e3374efc3d081822f156",
+    "tools/pooled_field.py": "22b852a173b4e6518768e30ca84715232c95892ccda4c5c6abf526b241ad5ccc",
+    "tools/pooled_mixture.py": "7ffef55d7c4ea9ba3fbac6d0710bcf857882fc4faba5d8ed92b07f7e635ce02f",
+    "tools/pooled_opportunity.py": "cc6c7702bfb34011bdab2ee36c6ac04c2734d2274e9e763fa0eb20d83278a919",
+    "tools/pooled_rate_bound.py": "c7cd6eddbbf033c35c58fd9851ead99e73bb799e8d21cf08734bb0fd5f921e76",
+    "tools/pooled_rate_search.py": "a16091641fe7648b4d40ee1b63ae879fef1a71ce6d81bd5a47c2bf8908182074",
+    "tools/pooled_reorientation.py": "92101322ed2d39e98a0806cc422202049f5cee4a742818b3b5f6dda1388f2361",
+    "tools/pooled_report.py": "722453ccbfa1fc3a4ef4e72ea949897dd01225534a36aa088b106dda72a2767d",
+    "tools/pooled_sensitivity.py": "645bd266e8f79c4af84b57d395829700ce62de26869b95484cc5e8f2302d0420",
+    "tools/pooled_stability.py": "70ea9c301d8a330bf213e0c3f971f5b81363f286316a4a69db5c76df0cc740aa",
+    "tools/pooled_statistics.py": "e5c2c93f6d84a0de30c636ae3ad0271cc705ba314247a5b957f6999f3dcc898e",
+    "tools/pooled_summary.py": "ab0284b534b275036145066ba800ffb01e045f1bada9367707d6bb9de265f30c",
+    "tools/publish_local_v11.py": "57028fb2d35b149e878e013102d19d04cd24300efd2cff34f3440d50b4e22f16",
+    "tools/report_sentinel.py": "b8905277ac8ad2adcd7f3df32d7bec20059fdbdd9fa35ef810a34a2b282b9ce6",
+    "tools/sentinel_browser_check.cjs": "01586739a8d3492b6d13337acf047aef86c0b12707b45ce30130d7bda4ecb85c",
+    "tools/sentinel_case.py": "5b25cf4f02fdfc9698131e01476d3b0fc450c357362c0fbafc73ec7ea92644bd",
+    "tools/sentinel_continuity.py": "d93d4d821dda186b0a7150b531b36990e2693f6da64945e02146da38f9f6d99f",
+    "tools/sentinel_examples.py": "51fe91265de60ed224f5c72114291add5e8602728e83ae0a20caff80038b01a6",
+    "tools/sentinel_field.py": "4bb837d3c6f898d6cd0ca0756c81544fc4aa72d1d713588ed327b5ae7e124a4f",
+    "tools/sentinel_frontier.py": "f5f59b4f9f848c4f64aff87b1f529f1b737856786f649fbebd014d121a2d7ec2",
+    "tools/sentinel_inputs.py": "6b81142bbd58b77799f668fd9f46f84ff485efe5a31fa4d6dc5f608295466f1c",
+    "tools/sentinel_joint.py": "5e403b5446e65f719a5a32106a42dc065935bbdb8ef4a0bef137c690de4362a2",
+    "tools/sentinel_legacy.cjs": "bfb73356bc62125e8f807c6faeb32b810ca8b9556bb49c2ad23b3bbb0d5ee34d",
+    "tools/sentinel_limit.py": "47c6b50dc2747c75e35e25c2fe7e15d666dff38617c381a91cc62009f2762319",
+    "tools/sentinel_mounts.py": "c14b19bdc384a6001bde05729e448dae73a1b0c682d1d88c99a9bcd5c5619d98",
+    "tools/sentinel_parts.py": "adb890e36c7646381b868ebe7e7488843b3c7a63aafdc1c02e32911e6f840e13",
+    "tools/sentinel_robustness.py": "6939297e2fed345832b90ef0ecd68e8ca0b53d59fbc55ba6973c55230e97f522",
+    "tools/sentinel_summary.py": "8732126c6cc5c1bf06ad98ee4249475b4d6eaae26cdbe029af35827b263fbd66",
+    "tools/sentinel_transfer.py": "ff2d4940099adff22a9743e07aab9e6b59c9e51391b700a8493fc7bcd4a49df2",
+    "tools/sentinel_wiring.py": "e44b53c1079f50ab4315f4a18e8a2c7495616fb3e40361df702c118008de406b",
+    "tools/train_sentinel.py": "2efdfad520783bf814c227505f5ad7bfd0f1c598300ab2e8afbe27f5ab9546af"
+  }
+}
