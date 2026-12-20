@@ -35,6 +35,7 @@ python -B -u -m tools.sentinel_mounts --out build/check-v11/placements.bin.gz --
 python -B -u -m tools.sentinel_field --run runs/v11 --placements build/check-v11/placements.bin.gz --out build/check-v11/field.json --workers 2
 python -B -u -m tools.sentinel_transfer --run runs/v11 --parts build/check-v11/parts.json --out build/check-v11
 python -B -u -m tools.sentinel_limit --run runs/v11 --placements build/check-v11/placements.bin.gz --out build/check-v11/ceiling.json
+python -B -u -m tools.sentinel_frontier --run runs/v11 --placements build/check-v11/placements.bin.gz --ceiling build/check-v11/ceiling.json --out build/check-v11/frontier.json
 python -B -u -m tools.sentinel_robustness --run runs/v11 --out build/check-v11
 python -B -u -m tools.report_sentinel --run runs/v11 --out build/check-v11
 python -B -u -m tools.check_sentinel_plans --out build/check-v11/prepared.json
@@ -54,7 +55,7 @@ python -B -u -m tools.native_sentinel --run runs/v11 --native runs/v2-x64 --out 
 Open [the comparison](demo/sentinel.html) from the included demo or serve the demo with `python -B -m http.server 8794 --bind 127.0.0.1 --directory demo`. The following commands rebuild the three generated data files locally and compare them with the archive using Node. To view the rebuilt copy, place the other files from `demo` in that directory. Node uses the checked-in reader code when checking a data-only directory.
 
 ~~~sh
-python -B -u -m tools.publish_local_v11 --run runs/v11 --demo build/check-v11/site --limits build/check-v11/ceiling.json --replication build/check-v11/replication.json --parts build/check-v11/parts.json
+python -B -u -m tools.publish_local_v11 --run runs/v11 --demo build/check-v11/site --limits build/check-v11/ceiling.json --replication build/check-v11/replication.json --parts build/check-v11/parts.json --frontier build/check-v11/frontier.json
 node tools/sentinel_browser_check.cjs runs/v11 build/check-v11/site --parts build/check-v11/parts.json
 python -B -m tools.sentinel_case --seed 401001 --suite long --panel pulse --peer guarded --budget 1 --number 557057 --out build/check-v11/first-dispatch
 ~~~
@@ -75,7 +76,7 @@ Use `python -B -S -m tools.check_sentinel_release` on the supplied files. This c
 
 ### Offline copies
 
-From a Git checkout, run the following commands with a new output directory. The packager reads a committed tree and rejects modified, missing, extra or duplicate entries. It checks all local HTML links in the demo, and exercises both field readers in isolation on 15 answer prefixes. Use `--part reader`, `--part demo` or `--part full` for one archive. Use `--revision` to name the original commit when verifying from a later checkout. The ZIP comment gives the source revision. Compare each ZIP with the accompanying SHA-256 file before extracting.
+From a Git checkout, run the following commands with a new output directory. The packager reads a committed tree and rejects modified, missing, extra or duplicate entries. It checks all local HTML links in the demo, and exercises both field readers in isolation on 15 answer prefixes. Use `--part reader`, `--part demo`, `--part evidence` or `--part full` for one archive. The [compact evidence copy](READ-EVIDENCE.md) is checked in an empty directory without site packages. Use `--revision` to name the original commit when verifying from a later checkout. The ZIP comment gives the source revision. Compare each ZIP with the accompanying SHA-256 file before extracting.
 
 ~~~sh
 python -B -S -m tools.package_sentinel --out build/check-v11/zips

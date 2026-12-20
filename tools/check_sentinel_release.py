@@ -104,6 +104,9 @@ def check_reports(stamp,examples):
     require(field["installed_tables"]==589824 and field["plans"]==147456
             and field["hypothetical_tables"]==1572864,"field deployment totals")
     ceiling = report("ceiling","sentinel_limit")
+    bounds = report("frontier","sentinel_frontier")
+    pin(DOCS/"ceiling.json",bounds["ceiling"])
+    require(bounds["placements"]==ceiling["placements"],"wrong frontier inputs")
     pin(ROOT/"tools/sentinel_mounts.py",ceiling["generator"])
     pin(ROOT/"runs/v11-placements.bin.gz",ceiling["placements"])
     require(ceiling["orientations"]==4 and ceiling["menus"]==16384,"placement totals")
@@ -160,7 +163,7 @@ def index():
     for pattern in ("docs/v11-*","docs/v11/*","examples/v11/**/*","tools/*sentinel*.py",
                     "tools/*sentinel*.cjs","tools/publish_local_v11.py","demo/sentinel*",
                     "demo/live*","demo/*.html","tests/test_sentinel*.py","runs/v11-*.json",
-                    "configs/freeze-v11.json","READ-PLANS.md","VERDICT-v11.md","requirements-v11.txt"):
+                    "configs/freeze-v11.json","READ-PLANS.md","READ-EVIDENCE.md","VERDICT-v11.md","requirements-v11.txt"):
         paths.update(p for p in ROOT.glob(pattern) if p.is_file() and p!=INDEX)
     require(ROOT/"VERDICT-v11.md" in paths,"missing verdict")
     return dict(format="counterpoint-v11-evidence",receipt=stamp,registered=len(freeze["files"]),

@@ -258,6 +258,12 @@ function startSentinel(facts,library) {
       add($("bound"),"p","The upper bound on changed outcomes with an 80% win share is "+pct(cap.expected_changed_ceiling)+
         (cap.population_can_meet_coverage ? ". This leaves the 10% requirement open." :
         ". This falls below the 10% requirement on these evenly weighted placements."));
+      if (cap.max_win_share_at_10!==undefined) {
+        add($("bound"),"p",cap.max_win_share_at_10===null ?
+          "Even allowing losses, no plan reaches 10% changed placements under this model." :
+          "Requiring at least 10% changed placements instead gives an upper bound of "+
+          pct(cap.max_win_share_at_10)+" wins among changes. The test requires at least 80%.");
+      }
     }
   }
   function prepareMix() {

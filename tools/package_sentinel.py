@@ -1,4 +1,4 @@
-"""Make or verify the three offline ZIPs from a committed V11 tree.
+"""Make or verify four offline ZIPs from a committed V11 tree.
 
 Git writes the archives. Each member is independently read and compared
 with its committed blob. The small reader is exercised with Python -S.
@@ -21,7 +21,17 @@ PLANS = ("examples/v10/prepared-pulse-11004.json","examples/v11/prepared-pulse-2
 READERS = ("READ-PLANS.md","prepared_replay.py","prepared_sentinel.py",
            "challenge/__init__.py","challenge/learn.py","counterpoint/__init__.py",
            "counterpoint/events.py","counterpoint/export.py",*PLANS)
-PARTS = {"reader":("COUNTERPOINT-v11-reader/","-reader",READERS),
+COMPACT = ("READ-EVIDENCE.md","VERDICT-v11.md","PROTOCOL-v11.md","configs/freeze-v11.json",
+           "configs/sentinel-v11.json","configs/sentinel-policy.json","docs/v11-cohort.md",
+           "docs/v11-diagnostic-plan.md","docs/v11-transfer-plan.md","docs/v11-planning.md",
+           "tools/__init__.py","tools/sentinel_summary.py","runs/v11/receipt.json",
+           "runs/v11-arm64.json","runs/v11-x64.json","runs/v11/start.json","runs/v11/ids.bin",
+           "runs/v11/reference.cpt","runs/v11/tables.bin","runs/v11/selection.json",
+           "runs/v11/inputs.json","runs/v11/scores.json.gz",
+           *(f"runs/v11/{suite}-{report}" for suite in ("long","short","double","single")
+             for report in ("decision.json","contrast.json.gz")))
+PARTS = {"evidence":("COUNTERPOINT-v11-evidence/","-evidence",(*COMPACT,"docs/v11","examples/v11/replays")),
+         "reader":("COUNTERPOINT-v11-reader/","-reader",READERS),
          "demo":("COUNTERPOINT-v11/","-demo",("demo",)),
          "full":("SONAPSE-SUPERMIX-COUNTERPOINT/","",())}
 
@@ -116,6 +126,33 @@ def check_reader(archive,prefix):
     return checks
 
 
+def check_evidence(archive,prefix,files):
+    check(set(COMPACT)<=files.keys() and "docs/v11/release.json" in files,"missing compact study")
+    evidence = json.loads(archive.read(prefix+"docs/v11/release.json"))
+    receipt = json.loads(archive.read(prefix+"runs/v11/receipt.json"))
+    for file in files:
+        pin = evidence["sha256"].get(file)
+        if file.startswith("runs/v11/"):
+            pin = evidence["receipt"] if file=="runs/v11/receipt.json" else receipt["sha256"][file.removeprefix("runs/v11/")]
+        if pin:
+            check(sha256(archive.read(prefix+file)).hexdigest()==pin,"compact digest "+file)
+    verified = 0
+    with TemporaryDirectory() as tmp:
+        parent = Path(tmp)/prefix
+        for name in COMPACT:
+            path = parent/name
+            path.parent.mkdir(exist_ok=True,parents=True)
+            path.write_bytes(archive.read(prefix+name))
+        env = {k:v for k,v in os.environ.items() if not k.upper().startswith("PYTHON")}
+        for peer in ("guarded","local"):
+            cmd = [sys.executable,"-B","-S","-m","tools.sentinel_summary","--json","--all",
+                   "--peer",peer,"--sha256",evidence["receipt"]]
+            rec = json.loads(subprocess.check_output(cmd,cwd=parent,env=env))
+            check(rec["checks"]==evidence[peer] and len(rec["rows"])==136,"compact results differ")
+            verified += len(rec["rows"])
+    return verified
+
+
 def verify(path,rev,part):
     prefix,_,paths = PARTS[part]
     members = expected(rev,paths)
@@ -148,6 +185,8 @@ def verify(path,rev,part):
             if len(visited)%20000==0:
                 print("Read",len(visited),"of",len(members),"members",flush=True)
         check(visited==members.keys(),"missing files")
+        if part=="evidence":
+            result["checked_comparisons"] = check_evidence(archive,prefix,members)
         if part=="reader":
             result["checked_prefixes"] = check_reader(archive,prefix)
         if part=="demo":

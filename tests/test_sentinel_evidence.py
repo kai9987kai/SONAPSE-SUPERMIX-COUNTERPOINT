@@ -256,3 +256,12 @@ class Supplemental(unittest.TestCase):
             self.assertEqual(row["gain"],delta.mean()/1024)
             self.assertEqual(row["wins"],int((delta>0).sum()))
             self.assertEqual(row["losses"],int((delta<0).sum()))
+
+    def test_reverse_coverage_bound_matches_two_known_regimes(self):
+        from tools.sentinel_frontier import tradeoff
+        # One menu in eight can improve one of four placements without loss.
+        # All other changes must have one win and one loss.
+        report = tradeoff({((0,0),(1,0)):1,((0,0),(1,1)):7})
+        self.assertAlmostEqual(report["max_changed_at_80"],(1/32)/.6)
+        self.assertAlmostEqual(report["max_win_share_at_10"],.5+(1/32)/.2)
+        self.assertIsNone(tradeoff({((0,0),):1})["max_win_share_at_10"])

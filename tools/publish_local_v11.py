@@ -172,7 +172,7 @@ def components(run,path):
     return result
 
 
-def bundle(run,demo,limits,replication=None,parts=None):
+def bundle(run,demo,limits,replication=None,parts=None,frontier=None):
     check(not demo.resolve().is_relative_to(run.resolve()),"keep browser data outside the campaign")
     cfg,ids,_ = registration(run)
     stamp = dict(version=11,receipt=digest(run/"receipt.json"),mode=read(run/"start.json")["mode"])
@@ -188,6 +188,17 @@ def bundle(run,demo,limits,replication=None,parts=None):
         results["replication"] = replications(run,replication)
     if parts:
         results["components"] = components(run,parts)
+    if frontier:
+        meta = read(frontier)
+        check(meta["receipt"]==stamp["receipt"] and meta["ceiling"]==digest(limits),
+              "frontier and ceiling use different inputs")
+        for p,budgets in meta["panels"].items():
+            for b,panel in budgets.items():
+                for s,point in panel["tradeoff"].items():
+                    bound = results["ceiling"][p][b]["suites"][s]["bound"]
+                    check(abs(bound["expected_changed_ceiling"]-point["max_changed_at_80"])<1e-9,
+                          "inconsistent conditional bound")
+                    bound["max_win_share_at_10"] = point["max_win_share_at_10"]
     traces = dict(**stamp,logs=questions(run,cfg))
     entries = [("models","CP_MODELS_V11",lab),("data","CP_RESULTS_V11",results),
                ("traces","CP_TRACES_V11",traces)]
@@ -207,7 +218,8 @@ if __name__=="__main__":
         parser.add_argument("--"+option,type=Path,required=True)
     parser.add_argument("--replication",type=Path,help="Optional replication.json and adjacent CSV")
     parser.add_argument("--parts",type=Path,help="Optional parts.json for the workload simulator")
+    parser.add_argument("--frontier",type=Path,help="Optional reverse win-share bounds")
     args = parser.parse_args()
     start = perf_counter()
-    bundle(args.run,args.demo,args.limits,args.replication,args.parts)
+    bundle(args.run,args.demo,args.limits,args.replication,args.parts,args.frontier)
     print("Built local browser files in",round(perf_counter()-start,2),"s")
