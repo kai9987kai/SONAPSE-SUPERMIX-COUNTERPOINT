@@ -1,5 +1,44 @@
 # Reproduction and resumption
 
+## V10 · Two-job and V9 consistency tests against Local
+
+Run the commands from the project root with CPython 3.12.10, NumPy 2.4.3 and LF endings. Keep the prior receipts and runs. [Registration](configs/freeze-v10.json) binds the [protocol](PROTOCOL-v10.md), configuration, previous receipts, acquisition and scoring code, task specification and development receipt. A sealed directory is read-only to these commands. Verification reconstructs the four-answer plans from the public setup, replays all paid answers, checks every CPT1 table, regenerates the splits and recomputes statistics. The [independent audit](docs/v10-audit.md) is a separate implementation.
+
+~~~sh
+python -B -m balance run --out runs/v10
+python -B -m balance verify --run runs/v10
+python -B -m balance verify --run runs/v10-dev
+python -B -m tools.balance_practice
+python -B -m tools.audit_balance --run runs/v10
+python -B -m tools.explain_balance --panel pulse --seed 11004
+python -B -m unittest discover -s tests
+python -B -m tools.check_balance
+python -B -m tools.balance_examples --verify examples/v10
+python -B -m tools.balance_examples --live examples/v10
+~~~
+
+To make separate copies, use `python -B -m balance develop --out build/v10-dev` and `python -B -m balance run --out build/v10-repeat`. A partial run resumes in its existing directory with the identical command. These are copies of the registered experiment. Use a fresh registration and fresh holdout for another hypothesis. When rebuilding the interface, give the bundle writer a copy of the demo folder. Only its two generated files change. Native parity requires the existing verified [C99 builds](docs/v2-native.md). The browser checker uses Playwright with offline Chromium.
+
+~~~sh
+python -B -m tools.balance_summary --run runs/v10 --all --out build/v10-results.md
+python -B -m tools.balance_report --run runs/v10 --out build/v10-report
+python -B -m tools.balance_jobs --run runs/v10 --out build/v10-jobs.csv
+python -B -m tools.balance_previous --run runs/v10 --out build/v10-guarded.csv
+python -B -m tools.balance_mounts --run runs/v10 --out build/v10-mounts.csv
+python -B -m tools.balance_overlap --run runs/v10 --out build/v10-overlap.json
+python -B -m tools.balance_cost --out build/v10-cost.json
+python -B -m tools.check_prepared --out build/v10-prepared.json
+python -B -m tools.balance_behavior --run runs/v10 --out build/v10-behavior.json
+python -B -m tools.publish_local_v10 --run runs/v10 --demo build/v10-demo
+python -B -m tools.native_balance --native runs/v2-arm64 --run runs/v10 --out build/v10-arm64.json
+python -B -m tools.native_balance --native runs/v2-x64 --run runs/v10 --out build/v10-x64.json
+python -B -m tools.balance_export --panel pulse --seed 90001 --budget 1 --peer local --cell parcel --pair 1 --out build/v10-example
+~~~
+
+For a quick read, `python -B -m tools.balance_summary` checks the selected file digests and prints only the eight required results. The [all-mount analysis](docs/v10-sensitivity.md) uses existing program scores on all four hypothetical devices at each public order. `tools.balance_cost` measures standalone fits from development transcripts in fresh processes. It should reproduce the deployment checksums. Wall times and whole-process memory vary. The [optional reader](READ-PLANS.md) can export physical CPT1 tables with site packages disabled. The [reader check](tools/check_prepared.py) uses the full project to compare every development plan with its original fit. Peak memory uses the optional Windows `psutil` counter if present. Use `--workers 1` with each native checker to reduce temporary storage. Run large checks in sequence on a memory-constrained machine.
+
+Open [V10](demo/balance.html) or the [replication](demo/balance.html?suite=replication) directly. For HTTP, start `python -m http.server 8794 --bind 127.0.0.1 --directory demo` once and visit [the dashboard](http://127.0.0.1:8794/balance.html). See the [viewer guide](docs/v10-viewer.md) and [planner API](docs/v10-planning.md).
+
 ## V9 · Targeted and Local on the same devices
 
 Use CPython 3.12.10 and NumPy 2.4.3 from the project root with LF endings. The [registration](configs/freeze-v9.json) binds the [protocol](PROTOCOL-v9.md), all scored sources, prior campaign receipts and the development receipt. Keep all earlier campaigns in place. The run command on the sealed directory checks its integrity. Verification reconstructs the training paths from recorded answers, recompiles every controller and regenerates every split, action score, interval and decision. The [separate audit](docs/v9-audit.md) also enumerates all four possible mounts for every diagram.

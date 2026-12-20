@@ -115,7 +115,7 @@ function showPrism(library, options = {}) {
         };
       }
       $("changeNote").textContent = "The methods bought identical questions on " + groups[0].length +
-        " of " + data.seeds.length + " seeds. Gains compare clean pairs across all four new families within each group.";
+        " of " + data.seeds.length + " seeds. Gains compare clean pairs across all four scored families within each group.";
     };
     $("traceBudget").onchange = draw;
     draw();

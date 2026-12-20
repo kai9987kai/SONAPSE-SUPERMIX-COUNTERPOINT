@@ -1,0 +1,10 @@
+{
+  "panel": "rotary",
+  "seed": "90007",
+  "public_port_order": [
+    "CANCEL",
+    "IDLE",
+    "ARM",
+    "SWAP"
+  ]
+}

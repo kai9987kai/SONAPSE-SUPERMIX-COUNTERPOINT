@@ -1,0 +1,11265 @@
+{
+  "pulse": {
+    "orders": 24,
+    "mounts": 96,
+    "eligible": [
+      462,
+      81,
+      462,
+      81
+    ],
+    "partitions": [
+      13,
+      5,
+      13,
+      5
+    ],
+    "maxima": [
+      {
+        "first": 1,
+        "second": 3,
+        "orders": 12
+      },
+      {
+        "first": 2,
+        "second": 3,
+        "orders": 12
+      }
+    ],
+    "details": [
+      {
+        "order": [
+          4,
+          5,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          5,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "blackout": {
+    "orders": 24,
+    "mounts": 96,
+    "eligible": [
+      462,
+      462,
+      308,
+      308
+    ],
+    "partitions": [
+      13,
+      13,
+      5,
+      5
+    ],
+    "maxima": [
+      {
+        "first": 2,
+        "second": 3,
+        "orders": 24
+      }
+    ],
+    "details": [
+      {
+        "order": [
+          4,
+          5,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          4,
+          5,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "duplex": {
+    "orders": 24,
+    "mounts": 96,
+    "eligible": [
+      462,
+      81,
+      462,
+      81
+    ],
+    "partitions": [
+      13,
+      5,
+      13,
+      5
+    ],
+    "maxima": [
+      {
+        "first": 1,
+        "second": 4,
+        "orders": 4
+      },
+      {
+        "first": 2,
+        "second": 2,
+        "orders": 4
+      },
+      {
+        "first": 2,
+        "second": 4,
+        "orders": 16
+      }
+    ],
+    "details": [
+      {
+        "order": [
+          4,
+          5,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          5,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          2
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          2
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          2
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          2
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          2
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "rotary": {
+    "orders": 24,
+    "mounts": 96,
+    "eligible": [
+      462,
+      81,
+      462,
+      81
+    ],
+    "partitions": [
+      13,
+      5,
+      13,
+      5
+    ],
+    "maxima": [
+      {
+        "first": 1,
+        "second": 3,
+        "orders": 4
+      },
+      {
+        "first": 1,
+        "second": 4,
+        "orders": 8
+      },
+      {
+        "first": 2,
+        "second": 3,
+        "orders": 8
+      },
+      {
+        "first": 2,
+        "second": 4,
+        "orders": 4
+      }
+    ],
+    "details": [
+      {
+        "order": [
+          4,
+          5,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          5,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          2,
+          2
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          2
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          3
+        ],
+        "max_second": 3,
+        "local_sorted": [
+          1,
+          3
+        ],
+        "targeted_sorted": [
+          1,
+          3
+        ],
+        "guarded_sorted": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "ring": {
+    "orders": 24,
+    "mounts": 96,
+    "eligible": [
+      462,
+      462,
+      462,
+      462
+    ],
+    "partitions": [
+      13,
+      13,
+      13,
+      13
+    ],
+    "maxima": [
+      {
+        "first": 2,
+        "second": 4,
+        "orders": 24
+      }
+    ],
+    "details": [
+      {
+        "order": [
+          4,
+          5,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          5,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          3
+        ],
+        "guarded_sorted": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "tile": {
+    "orders": 24,
+    "mounts": 96,
+    "eligible": [
+      462,
+      462,
+      462,
+      462
+    ],
+    "partitions": [
+      13,
+      13,
+      13,
+      13
+    ],
+    "maxima": [
+      {
+        "first": 2,
+        "second": 4,
+        "orders": 24
+      }
+    ],
+    "details": [
+      {
+        "order": [
+          4,
+          5,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          5,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "paired": {
+    "orders": 24,
+    "mounts": 96,
+    "eligible": [
+      462,
+      462,
+      462,
+      462
+    ],
+    "partitions": [
+      13,
+      13,
+      13,
+      13
+    ],
+    "maxima": [
+      {
+        "first": 1,
+        "second": 4,
+        "orders": 4
+      },
+      {
+        "first": 2,
+        "second": 4,
+        "orders": 16
+      },
+      {
+        "first": 3,
+        "second": 4,
+        "orders": 4
+      }
+    ],
+    "details": [
+      {
+        "order": [
+          4,
+          5,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          5,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          6,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          4,
+          8,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          6,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          4,
+          8,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          1,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          1,
+          4
+        ],
+        "targeted_sorted": [
+          1,
+          4
+        ],
+        "guarded_sorted": [
+          1,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          6,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          5,
+          8,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          5,
+          8
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          4,
+          8,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          4,
+          8
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          5,
+          8,
+          4
+        ],
+        "attainable": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          3
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          3,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          3,
+          4
+        ],
+        "targeted_sorted": [
+          3,
+          4
+        ],
+        "guarded_sorted": [
+          3,
+          4
+        ]
+      },
+      {
+        "order": [
+          6,
+          8,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          3,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          3,
+          4
+        ],
+        "targeted_sorted": [
+          3,
+          4
+        ],
+        "guarded_sorted": [
+          3,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          5,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          4,
+          6,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          4,
+          6
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          5,
+          6,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          2,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          2,
+          4
+        ],
+        "targeted_sorted": [
+          2,
+          4
+        ],
+        "guarded_sorted": [
+          2,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          4,
+          5
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          3,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          3,
+          4
+        ],
+        "targeted_sorted": [
+          3,
+          4
+        ],
+        "guarded_sorted": [
+          3,
+          4
+        ]
+      },
+      {
+        "order": [
+          8,
+          6,
+          5,
+          4
+        ],
+        "attainable": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "lexicographic_max": [
+          3,
+          4
+        ],
+        "max_second": 4,
+        "local_sorted": [
+          3,
+          4
+        ],
+        "targeted_sorted": [
+          3,
+          4
+        ],
+        "guarded_sorted": [
+          3,
+          4
+        ]
+      }
+    ]
+  }
+}

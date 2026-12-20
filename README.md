@@ -1,5 +1,16 @@
 # SONAPSE × SUPERMIX COUNTERPOINT
 
+## V10 · Does Targeted now pass the Local consistency test?
+
+**Yes on Pulse and Blackout at one and two replays. All eight registered checks passed**, covering the new two-job benchmark and a separate replication on fresh V9 cases. On two jobs the clean-pair gains over Local were **+0.43 / +8.67 percentage points on Pulse** and **+0.40 / +10.32 on Blackout**. On these same samples [the earlier Guarded selector](docs/v10/guarded.csv) passed 3 of 8 against Local. Most seeds tied. The strict test and promotion criteria failed.
+
+[Explore both tests](demo/balance.html) · [Watch a win](demo/live.html?archive=parcel-90007-1-win#v10=90007,1,local,pulse) · [Watch a loss](demo/live.html?archive=parcel-90054-1-loss#v10=90054,1,local,pulse) · [All 15 conditions](docs/v10/results.md) · [Ten examples](examples/v10/README.md) · [Offline question plans](READ-PLANS.md) · [Verdict](VERDICT-v10.md) · [Reproduce](REPRODUCE.md)
+
+* The [new selector](docs/v10-planning.md) rehearses possible controllers on 16,384 unlabelled practice pairs. It keeps every exact Local success at both checkpoints on supported devices. At one replay its gains come entirely from better behavior when both controllers are still imperfect.
+* Local and Targeted use the same predictor, two new answers per replay and the same 476-byte deployment. The rehearsal requires extra offline computation. [Registration](PROTOCOL-v10.md) covered 4,096 fresh seeds and 278,528 held-out pairs. The [new cases](docs/v10-cohort.md) require both histories to complete **two** jobs correctly.
+* With a trusted setup, the [optional reader](READ-PLANS.md) lets you plan before connecting a device, resume from any answer prefix and export a controller after two or four answers. Loading a prepared plan needs only the Python standard library. See [measured planning costs](docs/v10-planning.md#planning-cost).
+* [V9 Targeted](VERDICT-v9.md), labelled Guarded here, still led V10 by 3.61 points on Pulse at two replays. On the older Transfer family V10 trailed Local by 13.68 points there. V10 is opt-in through `fit(..., trusted_layout=True, balanced=True)`. Earlier defaults, [exact-only mode](docs/v9-exact.md), the [Live lab](demo/live.html) and all previous reports remain available. See [how to inspect the evidence](docs/v10-viewer.md).
+
 ## V9 · Can Targeted beat Local with the same predictor?
 
 **Higher average accuracy on all seven reliable layouts at both budgets. No layout passed the consistency test at both.** On Pulse, Targeted gained 0.49 percentage points at one replay and 12.14 at two. On Blackout it gained 0.79 and 8.83 points. At one replay both lost accuracy on two of four new families. Blackout also had 204 losing seeds at two.

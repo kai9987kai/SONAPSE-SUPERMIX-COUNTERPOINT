@@ -1,6 +1,6 @@
 "use strict";
 
-const editions = {3: "frontier", 4: "focus", 5: "pinpoint", 6: "horizon", 7: "prism", 8: "apex", 9: "delta"};
+const editions = {3: "frontier", 4: "focus", 5: "pinpoint", 6: "horizon", 7: "prism", 8: "apex", 9: "delta", 10: "balance"};
 function startLab(data, preset) {
   const E = LiveEngine;
   const $ = id => document.getElementById(id);
@@ -482,6 +482,11 @@ function startLab(data, preset) {
       feedback("The archive link does not match these models. Open the case again from V" + data.version + " results.", true);
     } else {
       const cfg = E.readReplay(JSON.stringify(saved), data);
+      if (data.version === 10) {
+        const query = new URLSearchParams({seed:cfg.seed,budget:cfg.budget,peer:cfg.peer});
+        if (/^(curtain|hinge|fuse|phantom)-/.test(archive)) query.set("suite","replication");
+        $("report").href = "balance.html?"+query+"#"+data.panel;
+      }
       inspect({words:cfg.words,number:cfg.number,kind:"linked"},cfg,cfg.tick);
       feedback("Archived V" + data.version + " " + archive + " pair " + cfg.number + ". Stream scores are unchanged.");
     }
@@ -493,7 +498,7 @@ function startLab(data, preset) {
     else $("compare").scrollIntoView({block:"center"});
   }
   window.addEventListener("hashchange", () => {
-    if (preset || /^#v[3456789]=/.test(location.hash)) location.reload();
+    if (preset || /^#v(?:[3-9]|10)=/.test(location.hash)) location.reload();
     else linked();
   });
   linked();
@@ -505,7 +510,7 @@ function labFailure(error) {
 }
 
 // Load only the requested edition's controller library.
-const editionHash = /^#v([3456789])=/.exec(location.hash);
+const editionHash = /^#v([3-9]|10)=/.exec(location.hash);
 if (editionHash) {
   const version = Number(editionHash[1]);
   const script = document.createElement("script");
@@ -515,7 +520,7 @@ if (editionHash) {
   script.onload = () => {
     try {
       const library = globalThis["CP_MODELS_V" + version];
-      const preset = location.hash.slice(4).split(",");
+      const preset = location.hash.slice(editionHash[0].length).split(",");
       const panel = version >= 5 ? preset.pop() : null;
       const panels = version >= 6 ? library.panels : library;
       if (version >= 5 && (!panel || !Object.hasOwn(panels,panel))) throw Error("Invalid V" + version + " panel.");

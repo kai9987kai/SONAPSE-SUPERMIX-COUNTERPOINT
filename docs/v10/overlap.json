@@ -1,0 +1,1781 @@
+{
+  "receipt_sha256": "d72e36b75c941ca8b3f791fa3a704af95ec8d6a2c21d0d2c72cc679329260dd8",
+  "seeds": 4096,
+  "key": {
+    "W": "win",
+    "T": "tie",
+    "L": "loss"
+  },
+  "suites": {
+    "two-jobs": {
+      "pulse": {
+        "one_then_two": {
+          "LT": 90,
+          "TT": 2599,
+          "TW": 778,
+          "WT": 234,
+          "WW": 395
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 1045,
+              "gain": 0.00884580475291567,
+              "wins": 313,
+              "ties": 704,
+              "losses": 28
+            },
+            "equal": {
+              "seeds": 2782,
+              "gain": 0.0018369234525240385,
+              "wins": 189,
+              "ties": 2556,
+              "losses": 37
+            },
+            "longer": {
+              "seeds": 269,
+              "gain": 0.012237435379879182,
+              "wins": 127,
+              "ties": 117,
+              "losses": 25
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 777,
+              "gain": 0.2853427724948721,
+              "wins": 360,
+              "ties": 417,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2129,
+              "gain": 0.04377153861573068,
+              "wins": 285,
+              "ties": 1844,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 1190,
+              "gain": 0.03376095555409664,
+              "wins": 528,
+              "ties": 662,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "blackout": {
+        "one_then_two": {
+          "TT": 3378,
+          "TW": 123,
+          "WT": 164,
+          "WW": 431
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 508,
+              "gain": 0.010291812926765502,
+              "wins": 204,
+              "ties": 304,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 3064,
+              "gain": 0.0014428918106437663,
+              "wins": 173,
+              "ties": 2891,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 524,
+              "gain": 0.012772596519411976,
+              "wins": 218,
+              "ties": 306,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 594,
+              "gain": 0.26277340461910775,
+              "wins": 161,
+              "ties": 433,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2914,
+              "gain": 0.04338126094192369,
+              "wins": 130,
+              "ties": 2784,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 588,
+              "gain": 0.23848506382533483,
+              "wins": 263,
+              "ties": 325,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "duplex": {
+        "one_then_two": {
+          "LW": 101,
+          "TT": 3039,
+          "TW": 380,
+          "WT": 293,
+          "WW": 283
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 771,
+              "gain": 0.011225362696072471,
+              "wins": 295,
+              "ties": 438,
+              "losses": 38
+            },
+            "equal": {
+              "seeds": 3021,
+              "gain": 0.0012092173632230634,
+              "wins": 178,
+              "ties": 2808,
+              "losses": 35
+            },
+            "longer": {
+              "seeds": 304,
+              "gain": 0.00577494972630551,
+              "wins": 103,
+              "ties": 173,
+              "losses": 28
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 611,
+              "gain": 0.21089619388361805,
+              "wins": 201,
+              "ties": 410,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2908,
+              "gain": 0.024883569352728466,
+              "wins": 155,
+              "ties": 2753,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 577,
+              "gain": 0.0810994854006445,
+              "wins": 408,
+              "ties": 169,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "rotary": {
+        "one_then_two": {
+          "TT": 2950,
+          "TW": 363,
+          "WT": 310,
+          "WW": 473
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 1126,
+              "gain": 0.003877385683212145,
+              "wins": 391,
+              "ties": 735,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2745,
+              "gain": 0.0014926597720286885,
+              "wins": 244,
+              "ties": 2501,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 225,
+              "gain": 0.009625379774305555,
+              "wins": 148,
+              "ties": 77,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 782,
+              "gain": 0.2695017080477741,
+              "wins": 324,
+              "ties": 458,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2706,
+              "gain": 0.03352664967245819,
+              "wins": 232,
+              "ties": 2474,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 608,
+              "gain": 0.09250731217233758,
+              "wins": 280,
+              "ties": 328,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "ring": {
+        "one_then_two": {
+          "TT": 3675,
+          "TW": 76,
+          "WT": 345
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 438,
+              "gain": 0.005249371811679509,
+              "wins": 119,
+              "ties": 319,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 3167,
+              "gain": 0.00047596629425520996,
+              "wins": 81,
+              "ties": 3086,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 491,
+              "gain": 0.005222545864625764,
+              "wins": 145,
+              "ties": 346,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 436,
+              "gain": 0.007170860920477351,
+              "wins": 53,
+              "ties": 383,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 3017,
+              "gain": 0.0003519484962814882,
+              "wins": 18,
+              "ties": 2999,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 643,
+              "gain": 0.0004587128967000389,
+              "wins": 5,
+              "ties": 638,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "tile": {
+        "one_then_two": {
+          "TT": 3501,
+          "WT": 581,
+          "WW": 14
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 508,
+              "gain": 0.010291812926765502,
+              "wins": 204,
+              "ties": 304,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 3064,
+              "gain": 0.0014428918106437663,
+              "wins": 173,
+              "ties": 2891,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 524,
+              "gain": 0.012772596519411976,
+              "wins": 218,
+              "ties": 306,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 726,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 726,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2973,
+              "gain": 0.0003252950053081904,
+              "wins": 1,
+              "ties": 2972,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 397,
+              "gain": 0.03166832911878149,
+              "wins": 13,
+              "ties": 384,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "one_then_two": {
+          "LT": 101,
+          "TT": 3234,
+          "TW": 45,
+          "WT": 639,
+          "WW": 77
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 1172,
+              "gain": 0.018727715918635347,
+              "wins": 449,
+              "ties": 685,
+              "losses": 38
+            },
+            "equal": {
+              "seeds": 2315,
+              "gain": 0.002053510035603402,
+              "wins": 123,
+              "ties": 2157,
+              "losses": 35
+            },
+            "longer": {
+              "seeds": 609,
+              "gain": 0.006954249490070813,
+              "wins": 144,
+              "ties": 437,
+              "losses": 28
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 785,
+              "gain": 0.059270773723626595,
+              "wins": 48,
+              "ties": 737,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2508,
+              "gain": 0.011216621459766247,
+              "wins": 29,
+              "ties": 2479,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 803,
+              "gain": 0.054399920281853205,
+              "wins": 45,
+              "ties": 758,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "stress": {
+        "one_then_two": {
+          "LL": 73,
+          "LT": 61,
+          "LW": 94,
+          "TL": 111,
+          "TT": 3211,
+          "TW": 102,
+          "WL": 122,
+          "WT": 176,
+          "WW": 146
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 473,
+              "gain": 0.03439298795091173,
+              "wins": 155,
+              "ties": 237,
+              "losses": 81
+            },
+            "equal": {
+              "seeds": 3122,
+              "gain": -0.0001785503145519699,
+              "wins": 88,
+              "ties": 2982,
+              "losses": 52
+            },
+            "longer": {
+              "seeds": 501,
+              "gain": -0.009093629147954092,
+              "wins": 201,
+              "ties": 205,
+              "losses": 95
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 485,
+              "gain": -0.06782553761275774,
+              "wins": 111,
+              "ties": 239,
+              "losses": 135
+            },
+            "equal": {
+              "seeds": 3041,
+              "gain": 0.0024460225229159817,
+              "wins": 74,
+              "ties": 2909,
+              "losses": 58
+            },
+            "longer": {
+              "seeds": 570,
+              "gain": 0.027257390607867325,
+              "wins": 157,
+              "ties": 300,
+              "losses": 113
+            }
+          }
+        }
+      },
+      "scan": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "fixture": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "open": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "burst": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "static": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "shuffled": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "cold": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      }
+    },
+    "replication": {
+      "pulse": {
+        "one_then_two": {
+          "LT": 90,
+          "TT": 2599,
+          "TW": 778,
+          "WT": 234,
+          "WW": 395
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 1045,
+              "gain": 0.021986440266148325,
+              "wins": 313,
+              "ties": 704,
+              "losses": 28
+            },
+            "equal": {
+              "seeds": 2782,
+              "gain": 0.0042214630148892434,
+              "wins": 189,
+              "ties": 2556,
+              "losses": 37
+            },
+            "longer": {
+              "seeds": 269,
+              "gain": 0.026739411194528346,
+              "wins": 127,
+              "ties": 117,
+              "losses": 25
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 777,
+              "gain": 0.2598621265308277,
+              "wins": 360,
+              "ties": 417,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2129,
+              "gain": 0.04319523085221935,
+              "wins": 285,
+              "ties": 1844,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 1190,
+              "gain": 0.048047080160189076,
+              "wins": 528,
+              "ties": 662,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "blackout": {
+        "one_then_two": {
+          "TT": 3378,
+          "TW": 123,
+          "WT": 164,
+          "WW": 431
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 508,
+              "gain": 0.026435611754890502,
+              "wins": 204,
+              "ties": 304,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 3064,
+              "gain": 0.0036217711924261585,
+              "wins": 173,
+              "ties": 2891,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 524,
+              "gain": 0.03068862798559757,
+              "wins": 218,
+              "ties": 306,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 594,
+              "gain": 0.2315829498599274,
+              "wins": 161,
+              "ties": 433,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2914,
+              "gain": 0.03839456928700884,
+              "wins": 130,
+              "ties": 2784,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 588,
+              "gain": 0.22102070503494367,
+              "wins": 263,
+              "ties": 325,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "duplex": {
+        "one_then_two": {
+          "TT": 3039,
+          "TW": 380,
+          "WT": 293,
+          "WW": 384
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 771,
+              "gain": 0.027617141585096466,
+              "wins": 333,
+              "ties": 438,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 3021,
+              "gain": 0.0029436482060472527,
+              "wins": 213,
+              "ties": 2808,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 304,
+              "gain": 0.014330713372481497,
+              "wins": 131,
+              "ties": 173,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 611,
+              "gain": 0.19238471048358224,
+              "wins": 201,
+              "ties": 410,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2908,
+              "gain": 0.023208040974655047,
+              "wins": 155,
+              "ties": 2753,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 577,
+              "gain": 0.09697396792406845,
+              "wins": 408,
+              "ties": 169,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "rotary": {
+        "one_then_two": {
+          "LT": 12,
+          "LW": 41,
+          "TT": 2950,
+          "TW": 363,
+          "WT": 298,
+          "WW": 432
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 1126,
+              "gain": 0.0094586604441885,
+              "wins": 377,
+              "ties": 735,
+              "losses": 14
+            },
+            "equal": {
+              "seeds": 2745,
+              "gain": 0.003516058583077186,
+              "wins": 223,
+              "ties": 2501,
+              "losses": 21
+            },
+            "longer": {
+              "seeds": 225,
+              "gain": 0.02321533203125,
+              "wins": 130,
+              "ties": 77,
+              "losses": 18
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 782,
+              "gain": 0.24207893234994404,
+              "wins": 324,
+              "ties": 458,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2706,
+              "gain": 0.031477618728491086,
+              "wins": 232,
+              "ties": 2474,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 608,
+              "gain": 0.09583980158755653,
+              "wins": 280,
+              "ties": 328,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "ring": {
+        "one_then_two": {
+          "TT": 3675,
+          "TW": 76,
+          "WT": 345
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 438,
+              "gain": 0.012893816107484303,
+              "wins": 119,
+              "ties": 319,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 3167,
+              "gain": 0.0011765118988297284,
+              "wins": 81,
+              "ties": 3086,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 491,
+              "gain": 0.013024479697046842,
+              "wins": 145,
+              "ties": 346,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 436,
+              "gain": 0.01609641258869696,
+              "wins": 53,
+              "ties": 383,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 3017,
+              "gain": 0.0007900178610270965,
+              "wins": 18,
+              "ties": 2999,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 643,
+              "gain": 0.0010296716289609255,
+              "wins": 5,
+              "ties": 638,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "tile": {
+        "one_then_two": {
+          "TT": 3501,
+          "WT": 581,
+          "WW": 14
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 508,
+              "gain": 0.026435611754890502,
+              "wins": 204,
+              "ties": 304,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 3064,
+              "gain": 0.0036217711924261585,
+              "wins": 173,
+              "ties": 2891,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 524,
+              "gain": 0.03068862798559757,
+              "wins": 218,
+              "ties": 306,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 726,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 726,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2973,
+              "gain": 0.0002856827167160696,
+              "wins": 1,
+              "ties": 2972,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 397,
+              "gain": 0.027811968056320843,
+              "wins": 13,
+              "ties": 384,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "one_then_two": {
+          "LT": 10,
+          "LW": 29,
+          "TT": 3234,
+          "TW": 45,
+          "WT": 730,
+          "WW": 48
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 1172,
+              "gain": 0.04275593415868974,
+              "wins": 487,
+              "ties": 685,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2315,
+              "gain": 0.004667858016671167,
+              "wins": 154,
+              "ties": 2157,
+              "losses": 4
+            },
+            "longer": {
+              "seeds": 609,
+              "gain": 0.014913273953843391,
+              "wins": 137,
+              "ties": 437,
+              "losses": 35
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 785,
+              "gain": 0.05222307921974522,
+              "wins": 48,
+              "ties": 737,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 2508,
+              "gain": 0.009893280467348236,
+              "wins": 29,
+              "ties": 2479,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 803,
+              "gain": 0.04803014543849237,
+              "wins": 45,
+              "ties": 758,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "stress": {
+        "one_then_two": {
+          "LL": 90,
+          "LT": 87,
+          "LW": 112,
+          "TL": 111,
+          "TT": 3211,
+          "TW": 102,
+          "WL": 105,
+          "WT": 150,
+          "WW": 128
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 473,
+              "gain": 0.03314357378518103,
+              "wins": 141,
+              "ties": 237,
+              "losses": 95
+            },
+            "equal": {
+              "seeds": 3122,
+              "gain": 5.894330432214926e-05,
+              "wins": 82,
+              "ties": 2982,
+              "losses": 58
+            },
+            "longer": {
+              "seeds": 501,
+              "gain": -0.004507403649731787,
+              "wins": 160,
+              "ties": 205,
+              "losses": 136
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 485,
+              "gain": -0.0515697990496134,
+              "wins": 111,
+              "ties": 239,
+              "losses": 135
+            },
+            "equal": {
+              "seeds": 3041,
+              "gain": 0.0024356760503586403,
+              "wins": 74,
+              "ties": 2909,
+              "losses": 58
+            },
+            "longer": {
+              "seeds": 570,
+              "gain": 0.028988219144051534,
+              "wins": 157,
+              "ties": 300,
+              "losses": 113
+            }
+          }
+        }
+      },
+      "scan": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "fixture": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "open": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "burst": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "static": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "shuffled": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "cold": {
+        "one_then_two": {
+          "TT": 4096
+        },
+        "by_input_length": {
+          "1": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "2": {
+            "shorter": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            },
+            "equal": {
+              "seeds": 4096,
+              "gain": 0.0,
+              "wins": 0,
+              "ties": 4096,
+              "losses": 0
+            },
+            "longer": {
+              "seeds": 0,
+              "gain": null,
+              "wins": 0,
+              "ties": 0,
+              "losses": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "both_suites_order": [
+    "two-jobs 1",
+    "two-jobs 2",
+    "replication 1",
+    "replication 2"
+  ],
+  "both_suites": {
+    "pulse": {
+      "LTLT": 90,
+      "TTTT": 2599,
+      "TWTW": 778,
+      "WTWT": 234,
+      "WWWW": 395
+    },
+    "blackout": {
+      "TTTT": 3378,
+      "TWTW": 123,
+      "WTWT": 164,
+      "WWWW": 431
+    },
+    "duplex": {
+      "LWWW": 101,
+      "TTTT": 3039,
+      "TWTW": 380,
+      "WTWT": 293,
+      "WWWW": 283
+    },
+    "rotary": {
+      "TTTT": 2950,
+      "TWTW": 363,
+      "WTLT": 12,
+      "WTWT": 298,
+      "WWLW": 41,
+      "WWWW": 432
+    },
+    "ring": {
+      "TTTT": 3675,
+      "TWTW": 76,
+      "WTWT": 345
+    },
+    "tile": {
+      "TTTT": 3501,
+      "WTWT": 581,
+      "WWWW": 14
+    },
+    "paired": {
+      "LTWT": 101,
+      "TTTT": 3234,
+      "TWTW": 45,
+      "WTLT": 10,
+      "WTWT": 629,
+      "WWLW": 29,
+      "WWWW": 48
+    },
+    "stress": {
+      "LLLL": 73,
+      "LTLT": 61,
+      "LWLW": 93,
+      "LWWW": 1,
+      "TLTL": 111,
+      "TTTT": 3211,
+      "TWTW": 102,
+      "WLLL": 17,
+      "WLWL": 105,
+      "WTLT": 26,
+      "WTWT": 150,
+      "WWLW": 19,
+      "WWWW": 127
+    },
+    "scan": {
+      "TTTT": 4096
+    },
+    "fixture": {
+      "TTTT": 4096
+    },
+    "open": {
+      "TTTT": 4096
+    },
+    "burst": {
+      "TTTT": 4096
+    },
+    "static": {
+      "TTTT": 4096
+    },
+    "shuffled": {
+      "TTTT": 4096
+    },
+    "cold": {
+      "TTTT": 4096
+    }
+  },
+  "all_eight_order": [
+    "pulse two-jobs 1",
+    "pulse two-jobs 2",
+    "pulse replication 1",
+    "pulse replication 2",
+    "blackout two-jobs 1",
+    "blackout two-jobs 2",
+    "blackout replication 1",
+    "blackout replication 2"
+  ],
+  "all_eight": {
+    "LTLTTTTT": 90,
+    "TTTTTTTT": 2497,
+    "TTTTTWTW": 102,
+    "TWTWTTTT": 300,
+    "TWTWWTWT": 129,
+    "TWTWWWWW": 349,
+    "WTWTTTTT": 213,
+    "WTWTTWTW": 21,
+    "WWWWTTTT": 278,
+    "WWWWWTWT": 35,
+    "WWWWWWWW": 82
+  }
+}

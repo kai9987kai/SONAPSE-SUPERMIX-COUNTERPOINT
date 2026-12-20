@@ -1,6 +1,7 @@
 "use strict";
 
-function showDelta(library) {
+function showDelta(library, options = {}) {
+  const version = options.version || 9;
   const $ = id => document.getElementById(id);
   const {panels,leaders,trajectories} = library;
   // Each registry entry stores one paid path and its candidate counts.
@@ -26,7 +27,8 @@ function showDelta(library) {
   const descriptions = {
     targeted:"Plans four answers. For each wiring that fits the diagram, it must match Local or improve the command ranking at both checkpoints. That protects every exact recovery.",
     local:"Plans two answers at a time to recover as many diagram-compatible programs as possible.",
-    myopic:"Plans two answers at a time to recover as many leading programs as possible. Ignores the diagram."
+    myopic:"Plans two answers at a time to recover as many leading programs as possible. Ignores the diagram.",
+    ...options.descriptions
   };
   const armed = "Q2 and Q4 must read the flag in an armed state. Q1 and Q3 are unrestricted. ";
   const windowNote = {pulse:armed,rotary:armed,duplex:armed,
@@ -36,6 +38,7 @@ function showDelta(library) {
   const supported = (data,seed,i) => Boolean(data.plausible[seed] & (1<<i));
   const pct = x => (100*x).toFixed(2) + "%";
   const primaryFilters = {
+    ...options.primaryFilters,
     partialWin:"Both inexact · Targeted wins",
     partialTie:"Different, inexact · Tied",
     partialLoss:"Both inexact · Local wins"
@@ -61,6 +64,7 @@ function showDelta(library) {
     return {groups,gain:contribution/(total*data.seeds.length),kept,available};
   }
   function filter(key,data,budget) {
+    if (options.primaryFilters?.[key]) return options.filter(key,data,budget);
     const seeds = partialGroups(data,budget).groups[key];
     return s => seeds.has(s);
   }
@@ -97,7 +101,7 @@ function showDelta(library) {
         const who = kind === "win" ? "Targeted" : "Local";
         const context = partial.has(seed) ? " · Both inexact" : "";
         const link = add(links,"a",label+context+" · Only "+who+" solved this pair ↗",kind === "win" ? "pos" : "neg");
-        link.href = "live.html?archive="+encodeURIComponent(item.key)+"#v9="+[seed,b,"local",data.panel].join(",");
+        link.href = "live.html?archive="+encodeURIComponent(item.key)+"#v"+version+"="+[seed,b,"local",data.panel].join(",");
         link.title = "Seed "+seed+" · Pair "+item.number+" · Tick "+(item.tick+1);
       }
     }
@@ -108,6 +112,7 @@ function showDelta(library) {
 
   function onPanel(data,helpers) {
     partialStudy(data,helpers);
+    options.onPanel?.(data,helpers);
     const {add,reset,pp,tone} = helpers;
     const diagram = data.layout[data.seeds[0]].length > 0;
     const note = $("layoutNote");
@@ -181,6 +186,10 @@ function showDelta(library) {
     $("fitNote").textContent = name + " · " + remaining + " of 4 supported wirings survive. " +
       (supported(data,seed,fit) ? "The first surviving leader fits the diagram." :
       "The first surviving leader falls outside the diagram. The predictor keeps every leader consistent with the answers.");
+    if (options.onFit) {
+      options.onFit(leaders,fit,actual,data,seed);
+      return;
+    }
     const matches = cmd => leaders[fit][leaders[actual].indexOf(cmd)] === cmd;
     const rank = fit === actual ? "all commands correct" : !matches("ARM") ? "ARM misplaced" :
       !matches("SWAP") ? "ARM correct, SWAP misplaced" : "ARM and SWAP correct, two others misplaced";
@@ -189,9 +198,9 @@ function showDelta(library) {
   }
 
   const repeated = panels.pulse.decision.consistent && panels.blackout.decision.consistent;
-  showPrism(library,{version:9,fixed:"local",role,descriptions,onPanel,onStage,primaryFilters,filter,windowNote,
+  showPrism(library,{version,fixed:"local",role,descriptions,onPanel,onStage,primaryFilters,filter,windowNote,
     auditNote:" The first table in this report separates wins from losses when neither controller is exact.",
-    rule:"A replicated result requires both Pulse and Blackout. " +
+    rule:options.rule || "A replicated result requires both Pulse and Blackout. " +
          (repeated ? "Both passed consistency." : "At least one missed consistency.") +
          " Conditions share test pairs and training seeds."});
 }

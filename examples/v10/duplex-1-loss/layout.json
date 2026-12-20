@@ -1,0 +1,10 @@
+{
+  "panel": "duplex",
+  "seed": "90105",
+  "public_port_order": [
+    "IDLE",
+    "ARM",
+    "SWAP",
+    "CANCEL"
+  ]
+}

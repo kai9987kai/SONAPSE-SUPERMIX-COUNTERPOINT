@@ -1,0 +1,54 @@
+{
+  "development_sha256": "24844296c38a1487361c613bf5079fabf35c63fc316974e46d968f80b22e18bb",
+  "prepared_sha256": "bed5a1bef62862439449a389d578f7081d494ff8eb5f3d00315cb96232fcdc66",
+  "example_sha256": "6ed241170a7a3d83ba7010394f857d1029984a51626cbc8a3d7596e925e2a098",
+  "plans_sha256": "c40fa29adccf0f79e1df6e206f73d8aec2cbfb4a2b60ddf347833e56c2435283",
+  "panels": {
+    "pulse": 256,
+    "blackout": 256,
+    "duplex": 256,
+    "rotary": 256,
+    "ring": 256,
+    "tile": 256,
+    "paired": 256
+  },
+  "plans": 1792,
+  "distinct_nodes_per_plan_sum": 25512,
+  "registered_purchases": 7168,
+  "registered_tables": 3584,
+  "possible_devices": 7168,
+  "device_tables": 14336,
+  "bytes": {
+    "n": 1792,
+    "min": 3016.0,
+    "median": 3793.0,
+    "p95": 4430.0,
+    "max": 5068.0
+  },
+  "first": {
+    "seed": 11001,
+    "panel": "pulse",
+    "ms": 4882.7944
+  },
+  "warm_prepare_ms": {
+    "n": 1791,
+    "min": 4.9915,
+    "median": 13.9518,
+    "p95": 22.9998,
+    "max": 85.4344
+  },
+  "load_ms": {
+    "n": 1792,
+    "min": 0.8201,
+    "median": 2.49905,
+    "p95": 3.6925549999999983,
+    "max": 11.5364
+  },
+  "five_lookups_us": {
+    "n": 1792,
+    "min": 10.0,
+    "median": 26.9,
+    "p95": 32.6,
+    "max": 394.9
+  }
+}

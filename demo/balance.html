@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Counterpoint · Replay consistency</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pinpoint.css">
+  <link rel="stylesheet" href="horizon.css">
+  <link rel="stylesheet" href="prism.css">
+  <link rel="stylesheet" href="apex.css">
+  <link rel="stylesheet" href="delta.css">
+  <link rel="stylesheet" href="balance.css">
+  <script defer src="balance-data.js"></script>
+  <script defer src="horizon.js"></script>
+  <script defer src="prism.js"></script>
+  <script defer src="delta.js"></script>
+  <script defer src="balance.js"></script>
+  <script defer src="pinpoint.js"></script>
+</head>
+<body data-edition="10">
+<header class="wrap masthead">
+  <div class="brand">
+    <svg viewBox="0 0 44 32" width="44" height="32" aria-hidden="true">
+      <path d="M4 7H14C23 7 21 25 31 25H40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M4 25H14C23 25 21 7 31 7H40" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+      <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
+      <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
+    </svg>
+    <strong>Counterpoint</strong><span class="byline">V10 · Balance</span>
+  </div>
+  <nav class="edition">
+    <a href="index.html">V1 replay</a><a href="challenge.html">V2 results</a><a href="frontier.html">V3 results</a>
+    <a href="focus.html">V4 results</a><a href="pinpoint.html">V5 results</a><a href="horizon.html">V6 results</a><a href="prism.html">V7 results</a><a href="apex.html">V8 results</a><a href="delta.html">V9 results</a><a id="lab" href="live.html">Live lab ↗</a>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="intro"><div>
+    <h1>Does Targeted win consistently?</h1>
+    <p>Local and Targeted use the same predictor and buy two answers per replay. Targeted tries possible controllers on 16,384 practice pairs before choosing its questions. One wrong action on either history fails a test pair.</p>
+  </div></div>
+  <noscript>Enable JavaScript to read the archived results.</noscript>
+  <p id="issue" role="alert">Loading the local campaign…</p>
+  <div id="report" hidden>
+    <section class="console block" id="bothSuites">
+      <div class="line">
+        <h2 id="suiteTitle">Consistency against Local</h2>
+        <span id="bothFlag"></span>
+      </div>
+      <div class="suite-grid" id="suiteGrid"></div>
+      <p class="caption">Each check requires gains in all four families, a positive crossed 95% lower bound and wins on at least 80% of changed seeds. <span id="strictSummary"></span></p>
+      <div class="line" id="switchSuite">
+        <nav aria-label="Choose scored families">
+          <a id="jobs" href="balance.html">Two jobs</a>
+          <a id="repeat" href="balance.html?suite=replication">V9 replication</a>
+        </nav>
+        <span class="caption" id="suiteSummary"></span>
+      </div>
+    </section>
+    <div class="line" id="panelsHeading">
+      <h3>Replay conditions</h3>
+      <span class="caption">Clean-pair gain over Local · Percentage points</span>
+    </div>
+    <div id="panels" role="group" aria-label="Choose replay conditions"></div>
+    <p id="panelNote" class="caption" aria-live="polite"></p>
+    <section id="fixed" class="console block" aria-label="Primary comparison">
+      <div class="line">
+        <span class="kicker" id="context"></span>
+        <div id="flags"></div>
+      </div>
+      <div id="snapshots"></div>
+      <p id="claim"></p>
+      <div class="line" id="mixed" hidden>
+        <span id="pairNote"></span>
+        <button id="mixedSeeds">Inspect these seeds ↓</button>
+      </div>
+    </section>
+    <section id="partialStudy" class="console block">
+      <div class="line">
+        <h3>Can an imperfect controller still improve?</h3>
+        <span class="caption">Targeted vs Local · Four scored families</span>
+      </div>
+      <p class="caption">These seeds produced different controllers and neither was exact. Select a count to inspect the seeds. The last column shows how much this group contributed to the clean-pair gain across all seeds.</p>
+      <div id="partialRows" role="group" aria-label="Inspect different, inexact controllers"></div>
+      <p id="protectionNote" class="caption"></p>
+      <div id="caseLinks"></div>
+      <details id="wiring">
+        <summary>Where are the losses concentrated?</summary>
+        <p class="caption">Group the same seeds by the device’s true wiring, revealed after training. The four commands show what the ARM, CANCEL, SWAP and IDLE ports actually did. Select a row to inspect or export its seeds, starting with the lowest gain.</p>
+        <div class="line">
+          <div id="wireBudget" role="group" aria-label="Replays for wiring analysis">
+            <button value="1">1 replay</button>
+            <button value="2">2 replays</button>
+          </div>
+          <span id="wireGain" class="caption"></span>
+        </div>
+        <p id="wireNote" class="caption" aria-live="polite"></p>
+        <div id="wireRows" role="group" aria-label="Wiring assignments by gain over Local"></div>
+      </details>
+    </section>
+    <section id="guardedStudy" class="console block">
+      <div class="line">
+        <h3>What changed since V9?</h3>
+        <span class="caption">Same seeds, predictor and answer budget</span>
+      </div>
+      <div id="guardedRows"></div>
+      <p class="caption">Guarded runs the V9 selector on these same cases. Select a result to inspect the tradeoff by seed.</p>
+    </section>
+    <section id="controlStudy" class="console block">
+      <div class="line">
+        <h3>How does Local compare with Myopic?</h3>
+        <span class="caption">Clean pairs · All training seeds</span>
+      </div>
+      <p class="caption" id="layoutNote"></p>
+      <div id="controlRows"></div>
+      <p class="caption" id="controlNote"></p>
+    </section>
+    <details id="criteria" class="console">
+      <summary>How do ties affect the verdict?</summary>
+      <p class="caption" id="rule"></p>
+      <div id="tests"></div>
+      <p class="caption" id="promotion"></p>
+      <div id="checks"></div>
+    </details>
+    <section id="programAudit" class="console block">
+      <div class="line">
+        <h3>Did a different controller help?</h3>
+        <span class="caption">Targeted vs Local · Training seeds</span>
+      </div>
+      <p class="caption">Compare the deployed bytes at each budget. When the tables differ, the last two columns show whether Targeted agrees with the reference on every possible history. Select a count to see its seeds.</p>
+      <div id="auditRows"></div>
+      <p id="auditNote" class="caption"></p>
+    </section>
+    <div class="line caption">
+      <span>Earlier experiment · Why the cold start has a ceiling</span>
+      <a class="btn" id="decisionsLink" href="decisions.html">Explore the V6 decision tree ↗</a>
+    </div>
+
+    <section class="console block" id="familyLens">
+      <div class="line">
+        <h3>Where does the gap come from?</h3>
+        <span class="caption">Targeted minus Local · Percentage points</span>
+      </div>
+      <div id="familyGrid" role="group" aria-label="Compare gains by family"></div>
+      <p class="caption">Each scored task has equal weight. Select a family to inspect its seeds across all four replay budgets.</p>
+    </section>
+
+    <section id="timeline" class="console block">
+      <div class="line">
+        <h3>When do the questions diverge?</h3>
+        <label>Compare decisions after
+          <select id="traceBudget"><option value="1">1 replay</option><option value="2">2 replays</option></select>
+        </label>
+      </div>
+      <p class="caption">Group seeds by the first question on which Targeted and Local chose different inputs. Select a row to inspect that group.</p>
+      <div id="firstChange"></div>
+      <p class="caption" id="changeNote"></p>
+    </section>
+
+    <div class="line heading">
+      <h2>Compare budgets</h2>
+      <button class="btn" id="reset">Reset filters</button>
+    </div>
+    <div class="controlsV5">
+      <label>Compare Targeted with<select id="peer"></select></label>
+      <label>Score<select id="metric">
+        <option value="complete">Every action correct</option>
+        <option value="successes">Both final answers correct</option>
+        <option value="exact">Exact on every input</option>
+      </select></label>
+      <label>Task<select id="task">
+        <option value="primary">Four scored families</option>
+        <option value="secondary">Thirty other families</option>
+      </select></label>
+    </div>
+    <p id="scope" class="caption"></p>
+    <div id="budgets" role="group" aria-label="Replay budget"></div>
+
+    <div class="grid">
+      <section class="console block" id="changes">
+        <h3>From one replay to two</h3>
+        <p class="caption">Follow the same training seeds. Choose a cell to inspect every seed with that outcome.</p>
+        <div class="direction">Rows · First replay &nbsp;&nbsp; Columns · Second replay</div>
+        <div id="matrix" role="group" aria-label="Seed outcomes after one and two replays"></div>
+        <p class="caption" id="stability"></p>
+      </section>
+      <section class="console block">
+        <h3 id="exactTitle"></h3>
+        <p class="caption">An exact controller matches the reference for every possible input history. A clean test score alone cannot establish this.</p>
+        <div id="exactRows" role="group" aria-label="Filter seeds by exactness"></div>
+        <p class="caption" id="equivalence"></p>
+      </section>
+    </div>
+
+    <div class="line heading">
+      <h2>Inspect the seeds</h2>
+      <button class="btn" id="exportSeeds">Download visible seeds CSV</button>
+    </div>
+    <div class="grid">
+      <section class="console block" id="seedBrowser">
+        <div class="line">
+          <h3 id="selection"></h3>
+          <select id="filter" aria-label="Filter training seeds">
+            <option value="all">All seeds</option>
+            <option value="win">Targeted wins</option>
+            <option value="tie">Ties</option>
+            <option value="loss">Targeted loses</option>
+            <option value="inexact">Targeted inexact</option>
+            <option value="mixed" disabled>Both pair outcomes</option>
+            <option value="unresolved">Ties with an inexact model</option>
+            <option value="both">Both exact</option>
+            <option value="first">Only Targeted exact</option>
+            <option value="second">Only peer exact</option>
+            <option value="neither">Neither exact</option>
+          </select>
+        </div>
+        <p class="caption" id="filterNote"></p>
+        <div class="seeds header"><span>Seed</span><span>Targeted</span><span>Peer</span><span>Δ pp</span></div>
+        <div id="seedList"></div>
+        <p class="caption">Lowest gains first. Use the up and down keys to inspect nearby rows.</p>
+      </section>
+      <section class="console block" id="inspector">
+        <div class="line">
+          <h3>Inside one seed</h3>
+          <select id="seed" aria-label="Inspect a training seed"></select>
+        </div>
+        <p class="caption" id="selectionNote"></p>
+        <a class="caption" id="seedPermalink" target="_blank" rel="noopener">Open this comparison in a new tab ↗</a>
+        <div id="trajectory" hidden>
+          <div class="line">
+            <h3>Programs still possible</h3>
+            <button id="seeQuestions">Compare questions ↓</button>
+          </div>
+          <div id="counts"></div>
+          <div id="leaders"></div>
+          <p id="leaderNote" class="caption" aria-live="polite"></p>
+          <div id="connector" hidden>
+            <div class="line"><h3>Public connector diagram</h3><strong id="fitStatus"></strong></div>
+            <p class="caption" id="portNote"></p>
+            <div id="layoutRows"></div>
+            <p class="caption" id="fitNote"></p>
+            <p class="caption" id="fitRank"></p>
+            <div id="practiceBars" aria-label="Agreement on practice histories"></div>
+            <details id="forecast">
+              <summary>What could the planner know in advance?</summary>
+              <p id="planNote" class="caption"></p>
+              <div id="planGrid"></div>
+              <p class="caption">Each row assumes one possible device. The columns show Local → Targeted leader IDs and the predicted change in clean practice pairs. The actual device is marked only after training. The predictions stay fixed as you step through the paid questions.</p>
+            </details>
+          </div>
+          <div id="windows"></div>
+          <p id="windowNote" class="caption"></p>
+          <p id="countNote" class="caption"></p>
+        </div>
+        <div id="archive" hidden>
+          <h3>First clean-pair differences</h3>
+          <p class="caption">Open a held-out pair at the first error. Only the named method passes both histories.</p>
+          <div id="archived"></div>
+        </div>
+        <div id="detail"></div>
+        <p class="caption" id="exactNote"></p>
+        <div class="line links">
+          <a class="btn run" id="launch">Try these models in Live lab ↗</a>
+          <a id="example">Find an example</a>
+        </div>
+        <p class="caption">The lab generates fresh histories. It can also search for a shortest example where only one model succeeds.</p>
+      </section>
+    </div>
+
+    <details class="console" id="ledger" hidden>
+      <summary id="ledgerHeading">Purchased questions</summary>
+      <div class="line">
+        <p class="caption" id="ledgerNote"></p>
+        <button class="btn" id="exportProbes">Download questions CSV</button>
+      </div>
+      <div id="questions"></div>
+    </details>
+
+    <div class="line heading">
+      <h2>All methods</h2>
+      <button class="btn" id="export">Download panel scores CSV</button>
+    </div>
+    <section class="console block">
+      <h3 id="rankingTitle"></h3>
+      <p class="caption">Select a method to compare it with Targeted. Every row uses all training seeds. The final column counts exact controllers.</p>
+      <div id="methods"></div>
+    </section>
+
+    <details class="console" id="intervals">
+      <summary>Compare 95% intervals for the four scored families</summary>
+      <div class="line">
+        <h3>Clean-pair gain over each method</h3>
+        <select id="focal" aria-label="Interval budget"><option value="1">1 replay</option><option value="2">2 replays</option></select>
+      </div>
+      <p class="caption">The intervals resample test pairs, training seeds or both. The comparisons use the same pairs and training seeds. Exploring alternatives does not change the fixed decision.</p>
+      <div id="bounds"></div>
+    </details>
+    <footer>V10 campaign receipt · SHA-256<br><code id="hash"></code></footer>
+  </div>
+</main>
+</body>
+</html>

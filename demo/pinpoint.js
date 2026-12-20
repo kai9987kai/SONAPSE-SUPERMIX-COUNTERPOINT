@@ -1,6 +1,6 @@
 "use strict";
 
-// V5 through V9 use the same per-seed explorer. The fixed decision, labels
+// V5 through V10 use the same per-seed explorer. The fixed decision, labels
 // and data schema are selected before rendering any interactive filters.
 function showPinpoint(library, experiment = {}) {
   const {fixed = "matched", version = 5} = experiment;
@@ -167,7 +167,7 @@ function showPinpoint(library, experiment = {}) {
     $("mixed").hidden = !both.length;
     $("pairNote").textContent = "A seed win can include individual pair losses. At one replay, each method solved a pair the other missed on " + both.length + " seeds.";
     if (both.length) $("mixedSeeds").textContent = "Inspect " + both.length + " seeds · Start at " + both[0] + " ↓";
-    $("rule").textContent = "Both tests require a positive mean gain on each of the four new families and a positive lower bound when resampling pairs and seeds together. Consistency needs at least 10% non-ties. Both budgets must pass. " +
+    $("rule").textContent = "Both tests require a positive mean gain on each of the four scored families and a positive lower bound when resampling pairs and seeds together. Consistency needs at least 10% non-ties. Both budgets must pass. " +
       (experiment.rule || "The primary panel is Standard. Lean removes 54 initial labels for a separate stress test.");
     for (const b of [1,2]) {
       const r = contrast[b][fixed], g = decision.gates[b][fixed];
@@ -401,6 +401,13 @@ function showPinpoint(library, experiment = {}) {
     }
     $("archive").hidden = !$("archived").children.length;
     $("launch").href = "live.html" + route;
+    if ($("seedPermalink")) {
+      const url = new URL(location.href);
+      for (const [key,value] of Object.entries({seed,budget,peer,task:$("task").value,metric}))
+        url.searchParams.set(key,value);
+      url.hash = panel;
+      $("seedPermalink").href = url.href;
+    }
     const side = r.d < 0 || r.eq === "second" ? "peer" : "target";
     $("example").hidden = r.eq === "both";
     $("example").href = "live.html?example=" + side + route;
@@ -489,11 +496,11 @@ function showPinpoint(library, experiment = {}) {
     }
     download("seeds-" + budget + "-" + peer,csv);
   };
-  function reset(b=data.primary,f="all",comparator=fixed,task="primary") {
-    seed = f === "all" ? data.seeds[0] : null;
+  function reset(b=data.primary,f="all",comparator=fixed,task="primary",selection={}) {
+    seed = f === "all" ? (selection.seed ?? data.seeds[0]) : null;
     budget = b;
     $("peer").value = comparator;
-    $("metric").value = "complete";
+    $("metric").value = selection.metric ?? "complete";
     $("task").value = task;
     $("filter").value = f;
     render();
@@ -561,7 +568,8 @@ function showPinpoint(library, experiment = {}) {
 
 const edition = document.body.dataset.edition;
 try {
-  if (edition === "9") showDelta(globalThis.CP_DELTA);
+  if (edition === "10") showBalance(globalThis.CP_BALANCE);
+  else if (edition === "9") showDelta(globalThis.CP_DELTA);
   else if (edition === "8") showApex(globalThis.CP_APEX);
   else if (edition === "7") showPrism(globalThis.CP_PRISM);
   else if (edition === "6") showHorizon(globalThis.CP_HORIZON);
@@ -572,7 +580,8 @@ catch (error) {
   const issue = document.getElementById("issue");
   issue.hidden = false;
   issue.textContent = "Cannot display this report. Check that " +
-    (edition === "9" ? "delta-data.js matches the current V9" :
+    (edition === "10" ? "balance-data.js matches the current V10" :
+     edition === "9" ? "delta-data.js matches the current V9" :
      edition === "8" ? "apex-data.js matches the current V8" :
      edition === "7" ? "prism-data.js matches the current V7" :
      edition === "6" ? "horizon-data.js matches the current V6" : "pinpoint-data.js matches the current V5") + " campaign.";
