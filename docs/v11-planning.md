@@ -81,7 +81,7 @@ These are bounds on a buyer using only the legal observations under the same pre
 
 ## Deployment cost
 
-The [development measurements](v11/prepared.json) cover 2,304 plans, one per seed and supported schedule. Each plan stores both paths from the same 72 setup answers. The median plan was 4,765 bytes and the largest was 6,712 bytes, separate from the 476-byte deployment. Median warm preparation was 13.34 ms. Loading and checking a path took a median 2.04 ms and following all five prefixes took 15.7 microseconds. These are host timings for a local Python process. They exclude device latency, public practice generation and the offline optimizer. The [reader](../prepared_sentinel.py) needs only the Python standard library to consume an existing plan.
+The [development measurements](v11/prepared-before-pooled.json) cover 2,304 plans, one per seed and supported schedule. Each plan stores both paths from the same 72 setup answers. The median plan was 4,765 bytes and the largest was 6,712 bytes, separate from the 476-byte deployment. Median warm preparation was 13.34 ms. Loading and checking a path took a median 2.04 ms and following all five prefixes took 15.7 microseconds. These are host timings for a local Python process. They exclude device latency, public practice generation and the offline optimizer. The [reader](../prepared_sentinel.py) needs only the Python standard library to consume an existing plan. A [second pass](v11/prepared.json) after integrating the Pooled option reproduced every recorded plan and controller count and the same aggregate digest. Only the adapter hash and host timings changed.
 
 ### Mean score versus the share of wins
 

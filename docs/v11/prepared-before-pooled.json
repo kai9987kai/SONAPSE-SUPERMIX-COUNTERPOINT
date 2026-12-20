@@ -1,0 +1,56 @@
+{
+  "development": "565fec4c405528da76ae573166fb531e13d40ea07f30960586d9d1b33b8a847c",
+  "example": "daedb7bd159a9debea55822a108f30c11418a79e59803e14ac5b343283423f62",
+  "reader": "15d0142b046a713429032d0cc10c8e09a610d8403a26b8ac44e4b1103025cd29",
+  "adapter": "43c3d57b110ce25a917bc19c4020a2781ff602a779a5efa72989308b30fcabaf",
+  "sha256": "c8c0ca8abb41013012fcbc2ef287de0bfb8810dfd7eff966d3825e76298b4bcd",
+  "plans": 2304,
+  "panels": {
+    "pulse": 256,
+    "blackout": 256,
+    "duplex": 256,
+    "rotary": 256,
+    "eclipse": 256,
+    "outage": 256,
+    "ring": 256,
+    "tile": 256,
+    "paired": 256
+  },
+  "workloads": [
+    "inspected",
+    "standard"
+  ],
+  "nodes": 65087,
+  "recorded_tables": 9216,
+  "device_paths": 18432,
+  "possible_tables": 36864,
+  "bytes": {
+    "n": 2304,
+    "min": 2742.0,
+    "median": 4765.0,
+    "p95": 5993.0,
+    "max": 6712.0
+  },
+  "cold_prepare_ms": 100.7248,
+  "warm_prepare_ms": {
+    "n": 2303,
+    "min": 8.5008,
+    "median": 13.3405,
+    "p95": 25.866240000000015,
+    "max": 91.4831
+  },
+  "load_ms": {
+    "n": 4608,
+    "min": 0.9848,
+    "median": 2.04215,
+    "p95": 3.2702199999999997,
+    "max": 37.3546
+  },
+  "five_lookups_us": {
+    "n": 4608,
+    "min": 11.3,
+    "median": 15.7,
+    "p95": 22.064999999999966,
+    "max": 2347.5
+  }
+}

@@ -9,6 +9,48 @@ from prism import replay as prism
 from safe_replay import fit_safe as fit_safe
 
 
+def _pooled_trials(anchor,device,seed,budgets,panel,arms):
+    """Run only requested follow-up paths. Each trial starts from the same setup."""
+    from pooled.replay import fit as follow_up
+    from prepared_sentinel import ANCHORS, verified_anchor
+    from sentinel import replay as study
+
+    aliases = dict(targeted="pooled",inspected="targeted",standard="standard",
+                   guarded="guarded",local="local",mean="mean",balanced="balanced")
+    names = ("targeted",) if arms is None else tuple(arms)
+    budgets = tuple(budgets)
+    if (not names or len(set(names))!=len(names) or not set(names)<=aliases.keys() or
+            not budgets or any(type(b) is not int or b not in (1,2) for b in budgets)):
+        raise ValueError("choose distinct follow-up buyers and budgets of one or two replays")
+    registered = {key:aliases[key] for key in names}
+    query = verified_anchor(anchor)
+    common = [[list(word),query(word)] for word in ANCHORS]
+    log = dict(layout=study.layout(seed,panel),common=common,arms={},workload="pooled",
+               registered_arms=registered)
+    output = {b:{} for b in budgets}
+    # Keep each path separate even when two buyers request the same coordinate.
+    for name,method in registered.items():
+        setup = iter(common)
+        def recorded(word):
+            original,answer = next(setup)
+            if original!=list(word):
+                raise ValueError("inconsistent setup order")
+            return answer
+
+        if method=="pooled":
+            tables,path = follow_up(recorded,device,seed,budgets,panel,trusted_layout=True)
+            log["arms"][name] = {k:path[k] for k in ("order","labels","remaining")}
+        else:
+            values,path = study.fit(recorded,device,seed,budgets,panel,(method,))
+            tables = {b:result[method] for b,result in values.items()}
+            log["arms"][name] = path["arms"][method]
+        if next(setup,None) is not None or path["layout"]!=log["layout"]:
+            raise ValueError("incomplete setup or inconsistent public drawing")
+        for budget,table in tables.items():
+            output[budget][name] = table
+    return output,log
+
+
 def fit(anchor, device, seed, budgets, panel="cold", arms=None, *, trusted_layout=False,
         guarded_edits=False, balanced=False, workload=None):
     """Keep V7 by default and V8 with diagram trust. V9 needs both explicit flags.
@@ -28,11 +70,20 @@ def fit(anchor, device, seed, budgets, panel="cold", arms=None, *, trusted_layou
     to use V11. These calls buy just the chosen Targeted path by default.
     The targeted key always refers to that path. The ledger also names its
     registered arm. Pass additional control names only for separate trials.
+
+    Set workload to 'pooled' for the matched zero-check follow-up on Pulse
+    or Blackout at budgets 1 and 2. In this mode 'targeted' selects Pooled
+    and 'inspected' selects the two-check V11 comparator.
     """
     if type(balanced) is not bool or (balanced and guarded_edits):
         raise ValueError("choose one Boolean replay option")
     if type(trusted_layout) is not bool or type(guarded_edits) is not bool:
         raise ValueError("trusted_layout and guarded_edits must be Boolean")
+    if workload=="pooled":
+        if (not trusted_layout or guarded_edits or balanced or type(seed) is not int or
+                panel not in ("pulse","blackout")):
+            raise ValueError("Pooled requires a trusted Pulse or Blackout device and integer seed")
+        return _pooled_trials(anchor,device,seed,budgets,panel,arms)
     if workload is not None:
         from sentinel import replay as policy
         from prepared_sentinel import verified_anchor

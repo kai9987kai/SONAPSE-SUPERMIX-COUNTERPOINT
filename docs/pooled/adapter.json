@@ -1,0 +1,26 @@
+{
+  "adapter": "f7f8090ef5066484005c637081ce460caa809d75cbc4afe581fce8cb621a5d36",
+  "checker": "e6f6137180a891c89e01775c08f898d38645b53bb29fb913cb263e469162fed5",
+  "pilot": {
+    "receipt": "07bfd120ecdd6ba3c1f3454bc9039b31b1fe9fd48a7f89df60d57db6342e3e05",
+    "panels": 1024,
+    "devices": 512,
+    "blocks": 2,
+    "assignments": 14336,
+    "questions": 28672,
+    "standalone_first_arms": 1024,
+    "standalone_questions": 2048,
+    "assignments_sha256": "844be5617cc3d0ce237ad05c9be4efdd74b9910bc82c9240e8ee3fb5c061a777"
+  },
+  "followup": {
+    "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+    "panels": 1024,
+    "devices": 512,
+    "blocks": 256,
+    "assignments": 14336,
+    "questions": 28672,
+    "standalone_first_arms": 1024,
+    "standalone_questions": 2048,
+    "assignments_sha256": "6043af7cef4da1594a86af1cf6970bad7929d9e18062572112feed1c5e300b1a"
+  }
+}

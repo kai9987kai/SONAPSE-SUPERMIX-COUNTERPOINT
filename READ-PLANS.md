@@ -38,6 +38,20 @@ for i in range(4):
 
 For a connected run without saving a plan, call `pooled.replay.fit(anchor, device, seed, (1, 2), "blackout", trusted_layout=True)` in the full project. It returns the two physical tables and a transcript. The normal V11 reader below supports more schedules.
 
+To keep the shared replay API, select the follow-up explicitly.
+
+~~~python
+from targeted_replay import fit
+
+tables, log = fit(anchor, device, seed, (1, 2), "blackout",
+                  trusted_layout=True, workload="pooled")
+first = tables[1]["targeted"]
+second = tables[2]["targeted"]
+assert log["registered_arms"] == {"targeted": "pooled"}
+~~~
+
+The default here buys only Pooled. Pass `(1,)` for two paid answers or `(1, 2)` for four on the same path. To run a separate comparison, pass `arms=("targeted", "guarded")`. That uses 72 setup calls once and four paid answers **per buyer** at budget two. In this mode `inspected` selects V11 Targeted. The other comparison names are `standard`, `local`, `mean` and `balanced`. Each trial needs a stable device with the same initial state for each new question. The [API check](docs/pooled/adapter.json) replays every pilot device and the first and last device in each held-out block.
+
 ## V11 · Choose a workload before asking the device
 
 [prepared_sentinel.py](prepared_sentinel.py) has two paths in one file. Use `inspected` for tasks with two early register checks and `standard` for tasks without those checks. Choose the forecast before collecting answers. A response to one question cannot be reused for a different question. Keep the same forecast across both budgets. Each replay buys two additional answers.
