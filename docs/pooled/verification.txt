@@ -1,0 +1,79 @@
+Replayed 256 of 65536 seeds 34.6 s
+Replayed 1280 of 65536 seeds 123.6 s
+Replayed 2304 of 65536 seeds 202.1 s
+Replayed 3328 of 65536 seeds 273.7 s
+Replayed 4352 of 65536 seeds 339.0 s
+Replayed 5376 of 65536 seeds 405.5 s
+Replayed 6400 of 65536 seeds 529.6 s
+Replayed 7424 of 65536 seeds 844.3 s
+Replayed 8448 of 65536 seeds 942.7 s
+Replayed 9472 of 65536 seeds 961.2 s
+Replayed 10496 of 65536 seeds 1072.4 s
+Replayed 11520 of 65536 seeds 1075.3 s
+Replayed 12544 of 65536 seeds 1188.7 s
+Replayed 13568 of 65536 seeds 1189.1 s
+Replayed 14592 of 65536 seeds 1189.2 s
+Replayed 15616 of 65536 seeds 1189.3 s
+Replayed 16640 of 65536 seeds 1189.4 s
+Replayed 17664 of 65536 seeds 1191.0 s
+Replayed 18688 of 65536 seeds 1323.1 s
+Replayed 19712 of 65536 seeds 1323.1 s
+Replayed 20736 of 65536 seeds 1323.4 s
+Replayed 21760 of 65536 seeds 1323.7 s
+Replayed 22784 of 65536 seeds 1323.9 s
+Replayed 23808 of 65536 seeds 1324.0 s
+Replayed 24832 of 65536 seeds 1389.8 s
+Replayed 25856 of 65536 seeds 1390.0 s
+Replayed 26880 of 65536 seeds 1390.2 s
+Replayed 27904 of 65536 seeds 1390.3 s
+Replayed 28928 of 65536 seeds 1455.2 s
+Replayed 29952 of 65536 seeds 1455.5 s
+Replayed 30976 of 65536 seeds 1455.7 s
+Replayed 32000 of 65536 seeds 2058.0 s
+Replayed 33024 of 65536 seeds 2065.8 s
+Replayed 34048 of 65536 seeds 2070.7 s
+Replayed 35072 of 65536 seeds 2075.9 s
+Replayed 36096 of 65536 seeds 2082.8 s
+Replayed 37120 of 65536 seeds 2087.6 s
+Replayed 38144 of 65536 seeds 2094.8 s
+Replayed 39168 of 65536 seeds 2099.6 s
+Replayed 40192 of 65536 seeds 2104.3 s
+Replayed 41216 of 65536 seeds 2109.1 s
+Replayed 42240 of 65536 seeds 2120.3 s
+Replayed 43264 of 65536 seeds 2125.0 s
+Replayed 44288 of 65536 seeds 2127.6 s
+Replayed 45312 of 65536 seeds 2127.7 s
+Replayed 46336 of 65536 seeds 2127.8 s
+Replayed 47360 of 65536 seeds 2128.0 s
+Replayed 48384 of 65536 seeds 2128.1 s
+Replayed 49408 of 65536 seeds 2128.3 s
+Replayed 50432 of 65536 seeds 2128.5 s
+Replayed 51456 of 65536 seeds 2128.6 s
+Replayed 52480 of 65536 seeds 2128.7 s
+Replayed 53504 of 65536 seeds 2128.9 s
+Replayed 54528 of 65536 seeds 2129.1 s
+Replayed 55552 of 65536 seeds 2129.2 s
+Replayed 56576 of 65536 seeds 2129.3 s
+Replayed 57600 of 65536 seeds 2129.4 s
+Replayed 58624 of 65536 seeds 2129.6 s
+Replayed 59648 of 65536 seeds 2129.7 s
+Replayed 60672 of 65536 seeds 2129.8 s
+Replayed 61696 of 65536 seeds 2130.0 s
+Replayed 62720 of 65536 seeds 2130.3 s
+Replayed 63744 of 65536 seeds 2130.4 s
+Replayed 64768 of 65536 seeds 2130.5 s
+Replayed 65536 of 65536 seeds 2130.7 s
+All deployments bound before job generation
+Indexed earlier inputs v11-dev
+Indexed earlier inputs v11
+Paired jobs dispatch parcel 32768
+Paired jobs interlock switch 32768
+Paired jobs amend overwrite 32768
+Paired jobs unfilled blank 32768
+Paired jobs ticket curtain 32768
+Paired jobs release hinge 32768
+Paired jobs rewrite fuse 32768
+Paired jobs absent phantom 32768
+All matched jobs and checks complete
+{'inspected': {'guarded': {'passed': 8, 'strict': 0, 'positive': 8, 'required': 8}, 'local': {'passed': 8, 'strict': 0, 'positive': 8, 'required': 8}}, 'original': {'guarded': {'passed': 5, 'strict': 0, 'positive': 8, 'required': 8}, 'local': {'passed': 8, 'strict': 0, 'positive': 8, 'required': 8}}}
+Verified locked 3472.1 s

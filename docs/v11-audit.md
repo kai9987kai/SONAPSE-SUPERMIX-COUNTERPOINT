@@ -2,6 +2,10 @@
 
 [Registration](../configs/freeze-v11.json) · [Study design](../PROTOCOL-v11.md) · [Commands](../REPRODUCE.md) · [Evidence index](v11/release.json)
 
+## Full reruns
+
+Both archived studies passed the registered verification commands. The [main study log](v11/verification.txt) and [matched study log](pooled/verification.txt) are captured output with LF line endings. The checks require regenerated values to match the sealed results, including the failed comparisons. They reuse exactly the original seeds and jobs and add no new statistical observations. The [reproduction instructions](../REPRODUCE.md) also give the commands for separate implementations of each check.
+
 ## Follow a result back to the device
 
 1. Start with a row in [comparisons.csv](v11/comparisons.csv). Choose the workload, schedule, replay budget, buyer and comparator. The first four are the unit of a decision against one comparator. The outcome is a pair of full histories. Both must agree with the reference at every tick.
