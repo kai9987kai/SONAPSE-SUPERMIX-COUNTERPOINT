@@ -229,3 +229,13 @@ All ten registrations are closed. Start with the [V10 verdict](VERDICT-v10.md), 
 * 21:11:50 UTC. The [V11 portable reader](docs/v11/field.json) finished in 9,315.72 s. All 147,456 plans on nine supported schedules, 589,824 installed tables and 1,572,864 hypothetical tables matched. No paid or hypothetical answers were added to the experiment.
 
 * 21:12–21:15 UTC. Created the [evidence index](docs/v11/release.json), then verified it again with `--full --sha256 2a1b121868be3fb8aa1b733bca97e28e62f494a99e495edc7d8ca03c84990945`. All 368 indexed files, both registered sets of 106 and 124 files and all 17,172 members across both studies and pilots checked out. The 22 changed Markdown files resolved all 696 relative links and Markdown anchors. The release checks include eight named rate screens, 26 main example packages and two full paired exports.
+
+* 21:15–21:22 UTC. Built and separately verified the four local V11 ZIPs from `7ff2effae4b45bf98aaf98493f786b36c9561cbf`. Each member matched the source Git blob. Use `python -B -S -m tools.package_sentinel --verify --revision 7ff2effae4b45bf98aaf98493f786b36c9561cbf` for these specific files. The compact package reproduced 528 comparisons and the interval, orientation and mixture checks. The prepared readers ran on 20 answer prefixes. All 245 local links in the 78-member demo resolved. Checked that the standalone demo and evidence copies agree with the full ZIP, verified all 368 evidence pins inside it and exercised both paired examples in a fresh directory using only shipped data and code. The loopback service returned the current bytes for 21 related files.
+* 21:30 UTC. Final full test discovery passed all 358 tests in 1,132.567 s. The follow-up commit only records these local delivery checks. No remote release.
+
+| Local V11 ZIP | Files | Bytes | SHA-256 |
+|---|---:|---:|---|
+| Project | 79,273 | 910,378,562 | `02586a57237bd29c2e95214603c35947d30c5605e23ec4c50e2602895c53fb53` |
+| Demo | 78 | 43,829,642 | `ed982fd8220402067385c3b0450f6fd2d379b44c841b538074c68aff3182ae3e` |
+| Evidence | 310 | 15,675,081 | `3b4c56c91df12760b5a6acb7f75d9dfb3de59d706ee00383f9a3e19fad9526ab` |
+| Reader | 12 | 23,018 | `f61359724920f33fa57b1aa1accfe3921cac4721c65c57eeb082bf35ffa9bbb9` |
