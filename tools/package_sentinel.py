@@ -17,20 +17,26 @@ from urllib.parse import urlsplit
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-PLANS = ("examples/v10/prepared-pulse-11004.json","examples/v11/prepared-pulse-27058.json")
-READERS = ("READ-PLANS.md","prepared_replay.py","prepared_sentinel.py",
+PLANS = ("examples/v10/prepared-pulse-11004.json","examples/v11/prepared-pulse-27058.json",
+         "examples/v11/pooled-blackout-31019.json")
+READERS = ("READ-PLANS.md","prepared_replay.py","prepared_sentinel.py","prepared_pooled.py",
            "challenge/__init__.py","challenge/learn.py","counterpoint/__init__.py",
            "counterpoint/events.py","counterpoint/export.py",*PLANS)
 COMPACT = ("READ-EVIDENCE.md","VERDICT-v11.md","PROTOCOL-v11.md","configs/freeze-v11.json",
            "configs/sentinel-v11.json","configs/sentinel-policy.json","docs/v11-cohort.md",
            "docs/v11-diagnostic-plan.md","docs/v11-transfer-plan.md","docs/v11-planning.md","docs/v11-audit.md",
            "tools/__init__.py","tools/sentinel_summary.py","runs/v11/receipt.json",
+           "tools/pooled_summary.py","PROTOCOL-pooled.md","docs/pooled-diagnostics.md",
+           "configs/pooled.json","configs/pooled-policy.json","configs/freeze-pooled.json",
+           *(f"runs/pooled/{name}" for name in ("receipt.json","start.json","ids.bin","jobs.json",
+              "tables.bin","training.json","acquisition.json","setup.json","scores.json.gz",
+              "results.json","decisions.json")),
            "runs/v11-arm64.json","runs/v11-x64.json","runs/v11/start.json","runs/v11/ids.bin",
            "runs/v11/reference.cpt","runs/v11/tables.bin","runs/v11/selection.json",
            "runs/v11/inputs.json","runs/v11/scores.json.gz",
            *(f"runs/v11/{suite}-{report}" for suite in ("long","short","double","single")
              for report in ("decision.json","contrast.json.gz")))
-PARTS = {"evidence":("COUNTERPOINT-v11-evidence/","-evidence",(*COMPACT,"docs/v11","examples/v11/replays")),
+PARTS = {"evidence":("COUNTERPOINT-v11-evidence/","-evidence",(*COMPACT,"docs/v11","docs/pooled","examples/v11/replays")),
          "reader":("COUNTERPOINT-v11-reader/","-reader",READERS),
          "demo":("COUNTERPOINT-v11/","-demo",("demo",)),
          "full":("SONAPSE-SUPERMIX-COUNTERPOINT/","",())}
@@ -73,7 +79,8 @@ class Links(HTMLParser):
 
 def check_demo(archive,prefix,files):
     required = {"demo/sentinel-"+name+".js" for name in ("models","data","traces","library")}
-    required.update({"demo/sentinel.html","demo/live.html","demo/index.html"})
+    required.update({"demo/sentinel.html","demo/live.html","demo/index.html","demo/paired.html",
+                     "demo/paired-data.js","demo/paired.js","demo/paired.css"})
     check(required<=files.keys(),"missing viewer files")
     count = 0
     for name in files:
@@ -91,7 +98,8 @@ def check_demo(archive,prefix,files):
 def check_reader(archive,prefix):
     paths = (("prepared_replay",PLANS[0],None,"2211"),
              ("prepared_sentinel",PLANS[1],"inspected","1132"),
-             ("prepared_sentinel",PLANS[1],"standard","1122"))
+             ("prepared_sentinel",PLANS[1],"standard","1122"),
+             ("prepared_pooled",PLANS[2],None,"2122"))
     checks = 0
     with TemporaryDirectory() as tmp:
         parent = Path(tmp)/prefix
@@ -130,10 +138,14 @@ def check_evidence(archive,prefix,files):
     check(set(COMPACT)<=files.keys() and "docs/v11/release.json" in files,"missing compact study")
     evidence = json.loads(archive.read(prefix+"docs/v11/release.json"))
     receipt = json.loads(archive.read(prefix+"runs/v11/receipt.json"))
+    paired = evidence["paired"]
+    pairs = json.loads(archive.read(prefix+"runs/pooled/receipt.json"))["sha256"]
     for file in files:
         pin = evidence["sha256"].get(file)
         if file.startswith("runs/v11/"):
             pin = evidence["receipt"] if file=="runs/v11/receipt.json" else receipt["sha256"][file.removeprefix("runs/v11/")]
+        if file.startswith("runs/pooled/"):
+            pin = paired["receipt"] if file=="runs/pooled/receipt.json" else pairs[file.removeprefix("runs/pooled/")]
         if pin:
             check(sha256(archive.read(prefix+file)).hexdigest()==pin,"compact digest "+file)
     verified = 0
@@ -150,6 +162,11 @@ def check_evidence(archive,prefix,files):
             rec = json.loads(subprocess.check_output(cmd,cwd=parent,env=env))
             check(rec["checks"]==evidence[peer] and len(rec["rows"])==136,"compact results differ")
             verified += len(rec["rows"])
+        cmd = [sys.executable,"-B","-S","-m","tools.pooled_summary","--json",
+               "--sha256",paired["receipt"]]
+        rec = json.loads(subprocess.check_output(cmd,cwd=parent,env=env))
+        check(rec["checks"]==paired["checks"] and len(rec["rows"])==256,"compact follow-up differs")
+        verified += len(rec["rows"])
     return verified
 
 
@@ -160,7 +177,8 @@ def verify(path,rev,part):
         check(set(members)==set(READERS),"missing reader assets")
     if part=="full":
         check({"runs/v11/receipt.json","docs/v11/inputs.json","docs/v11/audit.json",
-               "runs/v11-arm64.json","runs/v11-x64.json","VERDICT-v11.md"}<=members.keys(),
+               "runs/v11-arm64.json","runs/v11-x64.json","VERDICT-v11.md","runs/pooled/receipt.json",
+               "docs/pooled/buyers.json","docs/pooled/arm64.json","docs/pooled/x64.json"}<=members.keys(),
               "incomplete study")
     visited = set()
     total = 0

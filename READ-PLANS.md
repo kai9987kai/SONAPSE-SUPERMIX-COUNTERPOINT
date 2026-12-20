@@ -1,6 +1,42 @@
 # Follow a prepared replay plan
 
-Choose a reader that matches the plan. Both work with Python 3.12 and the standard library. The preparation step uses the full project. Read only the terminal answer on each purchase, and keep the answer history if you pause. The digest needs to come from the trusted setup process. A digest supplied by an unknown sender alongside a plan cannot establish its origin.
+Choose a reader that matches the plan. All three work with Python 3.12 and the standard library. The preparation step uses the full project. Read only the terminal answer on each purchase, and keep the answer history if you pause. The digest needs to come from the trusted setup process. A digest supplied by an unknown sender alongside a plan cannot establish its origin.
+
+## Follow-up · Pooled for jobs without inspections
+
+Use [prepared_pooled.py](prepared_pooled.py) on a **trusted** Pulse or Blackout drawing when you want the Pooled buyer for uninspected jobs. Choose the buyer before collecting answers. The policy can trade partial accuracy between different public menus. Exact Guarded and Local recoveries are protected at one and two replays on supported devices. This option does not change the older readers or the default buyer.
+
+The [development example](examples/v11/pooled-blackout-31019.json) uses Blackout seed 31019 with public order 6, 5, 8, 4. Reproduce this particular device with the recorded prefix 21, then 2122.
+
+~~~powershell
+$plan = 'examples/v11/pooled-blackout-31019.json'
+$pin = 'ee20c1ee273e98ec379819b62da8acec697cbaec299b6ca23351c2eb8b57dd00'
+$setup = @($plan, '--seed', '31019', '--panel', 'blackout', '--trusted-layout', '--sha256', $pin)
+python -B -S -m prepared_pooled @setup
+python -B -S -m prepared_pooled @setup --answers 21 --out pooled-one.cpt
+python -B -S -m prepared_pooled @setup --answers 2122 --out pooled-two.cpt
+~~~
+
+In this case the surviving hypotheses shrink from 840 to 420 and then 144. The first surviving maximum stays the same on the second replay. Both physical programs therefore have the same digest. New evidence can reduce uncertainty while leaving the installed controller unchanged. The sample labels are specific to this simulated device.
+
+In the full project you can prepare a plan from the 72 trusted answers and pass it to the offline reader. The trusted setup comes from the caller and is checked against the study. Each step gives the physical coordinate, input word and one-based device tick. Ask only that physical question. Keep the same plan and append that one terminal answer to the prefix.
+
+~~~python
+from hashlib import sha256
+from prepared_pooled import prepare, Plan
+
+data = prepare(anchor, seed, "blackout", trusted_layout=True)
+pin = sha256(data).hexdigest()
+plan = Plan(data, pin, seed, "blackout", trusted_layout=True)
+answers = []
+for i in range(4):
+    question = plan.step(answers)
+    answers.append(device(question.coordinate))
+    if len(answers) in (2, 4):
+        physical_cpt1 = plan.step(answers).cpt1
+~~~
+
+For a connected run without saving a plan, call `pooled.replay.fit(anchor, device, seed, (1, 2), "blackout", trusted_layout=True)` in the full project. It returns the two physical tables and a transcript. The normal V11 reader below supports more schedules.
 
 ## V11 · Choose a workload before asking the device
 

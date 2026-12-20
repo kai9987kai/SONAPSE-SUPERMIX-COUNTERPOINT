@@ -71,13 +71,44 @@ For a regression check on Live, compare the extended engine with the original fi
 node tools/sentinel_legacy.cjs tests/fixtures/live-engine-v10.js docs/v11/legacy.json
 ~~~
 
+### Matched inspection follow-up
+
+The [second registration](configs/freeze-pooled.json) covers a separate 512-device pilot and 65,536 fresh devices. The [protocol](PROTOCOL-pooled.md) fixes all seven buyers, four paid answers and all eight decision checks per workload type and comparator. A complete run or verification needs the V2 through V11 archives in place, including the V11 pilot and both public forecasts. Keep the working directory at the project root.
+
+~~~sh
+python -B -S -m tools.pooled_summary --progress
+python -B -S -m tools.pooled_summary
+python -B -S -m tools.pooled_summary --peer local
+python -B -S -m tools.pooled_summary --buyer standard
+python -B -u -m pooled.design --verify
+python -B -u -m pooled verify --out runs/pooled-dev --workers 1
+python -B -u -m pooled verify --out runs/pooled --workers 2
+~~~
+
+The progress command checks checkpoint names without reading scores. The other summaries read a sealed study. To resume an interrupted study use `python -B -u -m pooled run --out runs/pooled --workers 2`. To repeat on the same draws in another folder, replace the output directory with a fresh path. The independent checks below use the original registered archives. The Windows commands for C99 need the two original native builds.
+
+~~~sh
+python -B -u -m tools.audit_pooled buyers --run runs/pooled --out build/check-paired/buyers.json --workers 2
+python -B -u -m tools.audit_pooled jobs --run runs/pooled --out build/check-paired/jobs.json
+python -B -u -m tools.audit_pooled intervals --run runs/pooled --out build/check-paired/intervals.json
+python -B -u -m tools.audit_pooled native --run runs/pooled --native runs/v2-arm64 --out build/check-paired/arm64.json
+python -B -u -m tools.audit_pooled native --run runs/pooled --native runs/v2-x64 --out build/check-paired/x64.json
+python -B -u -m tools.pooled_opportunity --run runs/pooled --out build/check-paired/bounds.json
+python -B -u -m tools.pooled_field --run runs/pooled --out build/check-paired/field.json --workers 2
+python -B -u -m tools.pooled_report --run runs/pooled --out build/check-paired --demo build/check-paired/demo
+python -B -u -m tools.pooled_report --run runs/pooled --out docs/pooled --demo demo --verify
+node tools/paired_browser_check.cjs runs/pooled build/check-paired build/check-paired/demo build/check-paired/browser.json
+~~~
+
+The [paired diagnostics](docs/pooled-diagnostics.md) use one joint resample for both inspection settings. The buyer checker recalculates charges and decisions from packed purchase records. The interval checker uses sorted byte vectors and an independent binomial inversion. Both native builds must reproduce the aggregate scores, individual action decisions and error offsets, with identical trace digests. The field reader follows every recorded answer and every supported hypothetical branch. The [compact reader](READ-EVIDENCE.md) only checks archived counts and decisions. For offline use, see the [Pooled plan](READ-PLANS.md).
+
 ### Evidence integrity
 
-Use `python -B -S -m tools.check_sentinel_release` on the supplied files. This checks the index against the registered sources, summaries, audits, native traces, examples, viewer and field reader. Include `--full` to rehash every member of both V11 archives, or `--sha256` with a trusted copy of the index digest. File integrity and the recalculation of the results are separate checks. For recalculation use the commands above.
+Use `python -B -S -m tools.check_sentinel_release` on the supplied files. This checks the index against the registered sources, summaries, audits, native traces, examples, viewer and field reader. Include `--full` to rehash every member of the two V11 and two follow-up archives, or `--sha256` with a trusted copy of the index digest. File integrity and the recalculation of the results are separate checks. For recalculation use the commands above.
 
 ### Offline copies
 
-From a Git checkout, run the following commands with a new output directory. The packager reads a committed tree and rejects modified, missing, extra or duplicate entries. It checks all local HTML links in the demo, and exercises both field readers in isolation on 15 answer prefixes. Use `--part reader`, `--part demo`, `--part evidence` or `--part full` for one archive. The [compact evidence copy](READ-EVIDENCE.md) is checked in an empty directory without site packages. Use `--revision` to name the original commit when verifying from a later checkout. The ZIP comment gives the source revision. Compare each ZIP with the accompanying SHA-256 file before extracting.
+From a Git checkout, run the following commands with a new output directory. The packager reads a committed tree and rejects modified, missing, extra or duplicate entries. It checks all local HTML links in the demo, and exercises three field readers in isolation on 20 answer prefixes. Use `--part reader`, `--part demo`, `--part evidence` or `--part full` for one archive. The [compact evidence copy](READ-EVIDENCE.md) is checked in an empty directory without site packages. Use `--revision` to name the original commit when verifying from a later checkout. The ZIP comment gives the source revision. Compare each ZIP with the accompanying SHA-256 file before extracting.
 
 ~~~sh
 python -B -S -m tools.package_sentinel --out build/check-v11/zips

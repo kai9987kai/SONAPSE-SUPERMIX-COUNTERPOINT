@@ -145,6 +145,89 @@ def check_readers(development):
     require(old["cases"]==55144 and old["generated"]==1416,"legacy coverage")
 
 
+def check_followup():
+    """Check the independent follow-up and keep its receipt and decisions distinct."""
+    from tools.pooled_summary import summarize as paired_summary
+    run = ROOT/"runs/pooled"
+    reports = ROOT/"docs/pooled"
+    stamp = digest(run/"receipt.json")
+    freeze = read(ROOT/"configs/freeze-pooled.json")
+    pin(ROOT/"runs/pooled-dev/receipt.json",freeze["pilot"])
+    for key,value in freeze["files"].items():
+        pin(ROOT/key,value)
+    header = read(run/"start.json")
+    require(header["mode"]=="locked" and header["time"]>=freeze["time"] and
+            header["files"]==freeze["files"] and
+            header["config"]==read(ROOT/"configs/pooled.json")["locked"],"wrong follow-up registration")
+    count = len(read(run/"receipt.json")["sha256"])
+    paired = paired_summary(run,stamp)
+    require(paired["seeds"]==65536 and paired["pairs"]==262144 and paired["variants"]==524288
+            and paired["comparisons"]==256,"follow-up coverage")
+    def report(name,tool="audit_pooled",field="checker"):
+        doc = read(reports/(name+".json"))
+        require(doc["receipt"]==stamp,"wrong follow-up in "+name)
+        pin(ROOT/("tools/"+tool+".py"),doc[field])
+        if "extra" in doc:
+            source = {"buyers":"sentinel_wiring","jobs":"pooled_statistics","intervals":"pooled_statistics"}
+            pin(ROOT/("tools/"+source.get(name,"native_sentinel")+".py"),doc["extra"])
+        return doc
+    buyers = report("buyers")
+    jobs = report("jobs")
+    test = report("intervals")
+    effects = report("effects","pooled_report","tool")
+    require(buyers["answers"]==3670016 and buyers["deployments"]==1835008 and
+            buyers["exact_protection_checks"]==1048576 and
+            buyers["ticks"]==read(run/"training.json")["ticks"],"buyer checks")
+    require(jobs["history"]==read(run/"jobs.json")["history"] and
+            jobs["matched"]==262144 and jobs["scored"]==524288 and
+            jobs["history"]["fresh_distinct"]==1441792,"paired history coverage")
+    require(test["replicates"]==effects["draws"]==20000 and
+            test["comparisons"]==effects["comparisons"]==256 and len(effects["effects"])==80
+            and test["decisions"]==effects["decisions"]==paired["checks"],"paired intervals")
+    pin(ROOT/"docs/pooled-diagnostics.md",effects["plan"])
+    pin(ROOT/"tools/pooled_statistics.py",effects["analysis"])
+    pin(ROOT/"demo/paired-data.js",effects["viewer"])
+    for name,value in effects["files"].items():
+        pin(reports/name,value)
+    bounds = report("bounds","pooled_opportunity")
+    require(bounds["seeds"]==65536 and bounds["orientations"]==4 and
+            set(bounds["panels"])=={"pulse","blackout"},"conditional checks")
+    for name,pin_value in bounds["dependencies"].items():
+        pin(ROOT/("tools/"+name+".py"),pin_value)
+    for record in bounds["panels"].values():
+        require(set(record["budgets"])=={"1","2"} and
+                all(len(row["tests"])==15 for group in record["simultaneous"].values()
+                    for row in group.values()),"incomplete bound calculation")
+    field = report("field","pooled_field")
+    pin(ROOT/"prepared_pooled.py",field["reader"])
+    pin(ROOT/"tools/audit_pooled.py",field["audit"])
+    require(field["installed_tables"]==262144 and field["plans"]==131072 and
+            field["all_placement_tables"]==1048576,"prepared Pooled tables")
+    js = read(reports/"browser.json")
+    pin(ROOT/"tools/paired_browser_check.cjs",js["checker"])
+    pin(ROOT/"demo/paired.js",js["reader"])
+    require(js["data"]==effects["viewer"] and js["receipt"]==stamp and js["views"]==80
+            and js["seed_comparisons"]==5242880 and js["deployments"]==buyers["deployments"]
+            and js["seed_csv_rows"]==131072,"paired browser coverage")
+    builds = []
+    steps = 48*sum(x["ticks"]+2*x["pairs"] for x in read(run/"jobs.json")["blocks"].values())
+    for arch in ("arm64","x64"):
+        proof = report(arch)
+        parent = ROOT/("runs/v2-"+arch)
+        for name,key in (("parity.json","build"),("controller.exe","binary"),("lookup.bin","lookup")):
+            pin(parent/name,proof[key])
+        require(proof["programs"]==24 and proof["pairs"]==524288 and
+                proof["assignments"]==buyers["deployments"] and proof["views"]==["canonical","R1"]
+                and proof["fresh_process_resumes"]==96 and proof["compared_steps"]==steps and
+                len(proof["traces"])==16,"paired C99 totals")
+        builds.append(proof)
+    require(builds[0]["target"]!=builds[1]["target"] and builds[0]["traces"]==builds[1]["traces"],
+            "paired native architectures disagree")
+    return dict(receipt=stamp,registered=len(freeze["files"]),members=count,seeds=paired["seeds"],
+                pairs=paired["pairs"],variants=paired["variants"],checks=paired["checks"],
+                deployments=buyers["deployments"],steps_per_build=steps)
+
+
 def index():
     freeze = read(ROOT/"configs/freeze-v11.json")
     for name,value in freeze["files"].items():
@@ -162,15 +245,19 @@ def index():
     audit = check_reports(stamp,examples)
     arm,x64 = (check_native(arch,stamp,guard) for arch in ("arm64","x64"))
     require(arm["target"]!=x64["target"] and arm["traces"]==x64["traces"],"native trace mismatch")
+    paired = check_followup()
     paths = set()
-    for pattern in ("docs/v11-*","docs/v11/*","examples/v11/**/*","tools/*sentinel*.py",
+    for pattern in ("docs/pooled*","docs/pooled/*","tools/*pooled*.py",
+                    "tools/paired_browser_check.cjs","tests/test_pooled*.py","prepared_pooled.py",
+                    "configs/freeze-pooled.json","configs/pooled*.json","PROTOCOL-pooled.md",
+                    "demo/paired*","REPRODUCE.md","README.md","docs/v11-*","docs/v11/*","examples/v11/**/*","tools/*sentinel*.py",
                     "tools/*sentinel*.cjs","tools/publish_local_v11.py","demo/sentinel*",
                     "demo/live*","demo/*.html","tests/test_sentinel*.py","runs/v11-*.json",
                     "configs/freeze-v11.json","READ-PLANS.md","READ-EVIDENCE.md","VERDICT-v11.md","requirements-v11.txt"):
         paths.update(p for p in ROOT.glob(pattern) if p.is_file() and p!=INDEX)
     require(ROOT/"VERDICT-v11.md" in paths,"missing verdict")
     return dict(format="counterpoint-v11-evidence",receipt=stamp,registered=len(freeze["files"]),
-                members=audit["entries"],seeds=guard["seeds"],pairs=guard["pairs"],
+                members=audit["entries"],seeds=guard["seeds"],pairs=guard["pairs"],paired=paired,
                 deployments=audit["verified_deployments"],examples=examples,
                 steps_per_build=arm["compared_steps"],guarded=guard["checks"],local=local["checks"],
                 sha256={p.relative_to(ROOT).as_posix():digest(p) for p in sorted(paths,key=lambda x:x.as_posix())})
@@ -178,7 +265,7 @@ def index():
 
 if __name__=="__main__":
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--full",action="store_true",help="rehash every member of both V11 archives")
+    parser.add_argument("--full",action="store_true",help="rehash every member of the four study archives")
     parser.add_argument("--record",action="store_true",help="create a new evidence index once, including --full")
     parser.add_argument("--sha256",help="pin the index to a known SHA-256")
     args = parser.parse_args()
@@ -187,7 +274,7 @@ if __name__=="__main__":
         pin(INDEX,args.sha256)
     evidence = index()
     if args.record or args.full:
-        for folder in (ROOT/"runs/v11-dev",RUN):
+        for folder in (ROOT/"runs/v11-dev",RUN,ROOT/"runs/pooled-dev",ROOT/"runs/pooled"):
             print("Verified",check_archive(folder),"members in",folder.name,flush=True)
     if args.record:
         with INDEX.open("x",encoding="utf-8",newline="\n") as out:
