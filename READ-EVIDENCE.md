@@ -46,6 +46,8 @@ python -B -S -m tools.pooled_mixture --verify
 
 In this output *met* means that five family and device thresholds hold and the lower edge of the shared empirical band for the mean is positive. A round bracket excludes the displayed endpoint. A square bracket includes it. For exact rational boundaries use [mixtures.json](docs/pooled/mixtures.json). This additional check leaves all registered verdicts in place.
 
+The command `python -B -S -m tools.pooled_rate_bound` independently checks the [conditional limits](docs/pooled/results.md#could-another-buyer-need-fewer-inspections) using integer arithmetic and the reference controller. The first two numbers in each row exclude rates from zero **through that many parts per thousand**, first for a buyer given the exact rate, then for one that must also satisfy the conditions at 100%. `None` means that this search excluded no initial interval. The last range gives Targeted's result under the same equal weighting of installations. It is distinct from the observed-device analysis above.
+
 ## What the reader checks
 
 The summary checks file hashes against the archived receipt. Give it `--sha256` with a trusted copy of the receipt digest for a specific experiment. It checks each candidate's and comparator's per-seed program IDs against the complete-pair counts, reconstructs both accuracies, all four family gaps and the counts of wins, ties and losses. It reads the confidence bounds from the study and reapplies the consistency rule. The ZIP builder repeats these checks in a fresh directory for 272 V11 comparisons with Guarded and Local and all 256 follow-up contrasts. The two studies have different receipts.

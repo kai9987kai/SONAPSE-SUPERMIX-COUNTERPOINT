@@ -108,4 +108,23 @@ Pooled cleared these five requirements on five original comparisons against Guar
 
 **Try a single plan before finding out whether inspections apply.** On Pulse, meeting the inspected population requirements against both controls implies losing at least 0.236 points in the worst original mean against Guarded. Even requiring the inspected comparisons against Guarded alone forces a loss of at least 0.1747 points on one original comparison. Requiring all original Local comparisons too is already incompatible on Pulse. On Blackout with those additional Local requirements, the worst original loss must be at least 0.0204 points. These are [conditional bounds](bounds.json) on a shared plan, calculated after the study.
 
+## Could another buyer need fewer inspections?
+
+The measured Targeted threshold is 97.6147% against Guarded on the actual devices. The following [separate calculation](../pooled-rate-bound-plan.md) weights all four possible installations on every drawing equally. Under that assumption, **no protected Pulse buyer can satisfy the necessary conditions against both controls at any rate up through 94.4%**. Targeted meets the population conditions above 97.4842%. The gap is unresolved. A single observed collection of devices can differ from these averages.
+
+Each row requires both job lengths and both budgets. The first exclusion lets the hypothetical buyer know the inspection rate. The second also requires that same plan to meet the conditions at 100% inspection. “None” means the calculation excluded no initial interval, leaving feasibility open.
+
+| Schedule | Required controls | Excluded if rate known | Excluded if 100% also required | Targeted on equal placements, positive family gains |
+|---|---|---:|---:|---:|
+| Pulse | Guarded | 0–92.6% | 0–92.6% | Above 97.4842% |
+| Pulse | Guarded and Local | 0–94.4% | 0–94.4% | Above 97.4842% |
+| Blackout | Guarded | None | None | At least 90.5048% |
+| Blackout | Guarded and Local | None | 0–86.7% | At least 90.5048% |
+
+**Why the limit holds.** Give the planner the job scores and permit any mixture of legal four-answer trees for each menu. The hidden installation is learned only through paid answers. Both checkpoints must preserve every exact Guarded and Local recovery. A device's gain varies linearly with the inspection rate. On any closed range, a win or change requires a win or change at an endpoint. Losing at both ends forces a loss throughout. A family gain cannot exceed the larger of its two endpoint gains.
+
+For a possible plan, subtract the required value from each of those optimistic bounds. If all conditions were satisfied, every nonnegative weighted sum of the resulting differences would be at least zero. The [search](../../tools/pooled_rate_search.py) supplies weights for which even choosing the best tree on each menu gives a negative total. The [standard-library verifier](../../tools/pooled_rate_bound.py) reconstructs the choices and checks all 43 [intervals](rate-bound.json) with integers, including both ends and the absence of gaps. For instance, from 0% through 50% on Pulse, change rate on the shorter jobs and win share on the longer jobs already conflict at two replays against Guarded.
+
+The exclusions even allow zero family gain and omit confidence bounds. The Targeted column uses strictly positive family gains and the same change, share and loss thresholds. It omits interval requirements too. No new plan or comparison verdict was selected. All rates are conditional on these menus, paired jobs, exact protections and deployment rule.
+
 The [sealed follow-up receipt](../../runs/pooled/receipt.json) has SHA-256 `b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7`. The [audit guide](../v11-audit.md) connects the checks to the raw files. These are finite simulated workloads. The [other inspection banks](../../VERDICT-v11.md#where-the-advantage-disappears) illustrate the risk of extending the result to different jobs.

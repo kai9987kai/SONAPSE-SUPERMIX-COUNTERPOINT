@@ -1,0 +1,696 @@
+{
+  "format": "counterpoint.rate-limit.v1",
+  "scale": 1073741824,
+  "denominator": 1000,
+  "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+  "placements": "37e7176e8a0ab7a8e7f2e907e63b6e387445949c59c7eb3cb90b1a157c9ed224",
+  "plan": "4e00a02990c1a76dd16a0ae7ee4823d706e382a2b225ab2ea7571c7a21da132a",
+  "verifier": "c7cd6eddbbf033c35c58fd9851ead99e73bb799e8d21cf08734bb0fd5f921e76",
+  "solver": "a16091641fe7648b4d40ee1b63ae879fef1a71ce6d81bd5a47c2bf8908182074",
+  "devices": 65536,
+  "panels": {
+    "pulse": {
+      "guarded": {
+        "known": {
+          "excluded": [
+            {
+              "lo": 0,
+              "hi": 500,
+              "upper": "-6338863381493055488000",
+              "weights": {
+                "range/guarded/single/2/4": 477218588,
+                "range/guarded/double/2/5": 596523236
+              }
+            },
+            {
+              "lo": 500,
+              "hi": 625,
+              "upper": "-6338863381493055488000",
+              "weights": {
+                "range/guarded/single/2/4": 477218588,
+                "range/guarded/double/2/5": 596523236
+              }
+            },
+            {
+              "lo": 625,
+              "hi": 750,
+              "upper": "-667211585964867584000",
+              "weights": {
+                "range/guarded/single/1/4": 126322568,
+                "range/guarded/single/1/5": 315806419,
+                "range/guarded/double/1/5": 631612837
+              }
+            },
+            {
+              "lo": 750,
+              "hi": 875,
+              "upper": "-204359428918924064000",
+              "weights": {
+                "range/guarded/single/1/4": 36397533,
+                "range/guarded/single/1/5": 182358,
+                "range/guarded/single/2/2": 735446984,
+                "range/guarded/single/2/4": 13370488,
+                "range/guarded/double/1/5": 272799143,
+                "range/guarded/double/2/5": 15545318
+              }
+            },
+            {
+              "lo": 875,
+              "hi": 906,
+              "upper": "-61966252332249067520",
+              "weights": {
+                "range/guarded/single/1/4": 30808004,
+                "range/guarded/single/2/2": 786326416,
+                "range/guarded/single/2/4": 11894022,
+                "range/guarded/single/2/5": 13653351,
+                "range/guarded/double/1/5": 231060031
+              }
+            },
+            {
+              "lo": 906,
+              "hi": 921,
+              "upper": "-53519638577623947040",
+              "weights": {
+                "range/guarded/single/1/4": 29129415,
+                "range/guarded/single/2/2": 802713986,
+                "range/guarded/single/2/4": 10955689,
+                "range/guarded/single/2/5": 12472124,
+                "range/guarded/double/1/5": 218470610
+              }
+            },
+            {
+              "lo": 921,
+              "hi": 925,
+              "upper": "-53097102644104446080",
+              "weights": {
+                "range/guarded/single/1/4": 28376889,
+                "range/guarded/single/2/2": 809622114,
+                "range/guarded/single/2/4": 10730927,
+                "range/guarded/single/2/5": 12185223,
+                "range/guarded/double/1/5": 212826671
+              }
+            },
+            {
+              "lo": 925,
+              "hi": 926,
+              "upper": "-53060854709035350080",
+              "weights": {
+                "range/guarded/single/1/4": 28175772,
+                "range/guarded/single/2/2": 811458363,
+                "range/guarded/single/2/4": 10675323,
+                "range/guarded/double/1/5": 211318289,
+                "range/guarded/double/2/5": 12114077
+              }
+            }
+          ],
+          "through": 926,
+          "unresolved": [
+            926,
+            927
+          ]
+        },
+        "shared": {
+          "excluded": [
+            {
+              "lo": 0,
+              "hi": 500,
+              "upper": "-6338863381493055488000",
+              "weights": {
+                "range/guarded/single/2/4": 477218588,
+                "range/guarded/single/2/5": 596523236
+              }
+            },
+            {
+              "lo": 500,
+              "hi": 750,
+              "upper": "-667211586231730176000",
+              "weights": {
+                "range/guarded/single/1/4": 126322568,
+                "range/guarded/double/1/5": 631612837,
+                "full/guarded/single/1/5": 315806419
+              }
+            },
+            {
+              "lo": 750,
+              "hi": 875,
+              "upper": "-204359428918924064000",
+              "weights": {
+                "range/guarded/single/1/4": 36397533,
+                "range/guarded/single/2/2": 735446984,
+                "range/guarded/single/2/4": 13370488,
+                "range/guarded/double/1/5": 272981501,
+                "full/guarded/double/2/5": 15545318
+              }
+            },
+            {
+              "lo": 875,
+              "hi": 906,
+              "upper": "-61966252332249067520",
+              "weights": {
+                "range/guarded/single/1/4": 30808004,
+                "range/guarded/single/2/2": 786326416,
+                "range/guarded/single/2/4": 11894022,
+                "range/guarded/double/1/5": 231060031,
+                "full/guarded/double/2/5": 13653351
+              }
+            },
+            {
+              "lo": 906,
+              "hi": 921,
+              "upper": "-53519638577623947040",
+              "weights": {
+                "range/guarded/single/1/4": 29129415,
+                "range/guarded/single/2/2": 802713986,
+                "range/guarded/single/2/4": 10955689,
+                "range/guarded/double/1/5": 218470610,
+                "full/guarded/double/2/5": 12472124
+              }
+            },
+            {
+              "lo": 921,
+              "hi": 925,
+              "upper": "-53097102644104446080",
+              "weights": {
+                "range/guarded/single/1/4": 28376889,
+                "range/guarded/single/2/2": 809622114,
+                "range/guarded/single/2/4": 10730927,
+                "range/guarded/double/1/5": 212826671,
+                "full/guarded/double/2/5": 12185223
+              }
+            },
+            {
+              "lo": 925,
+              "hi": 926,
+              "upper": "-53060854709035350080",
+              "weights": {
+                "range/guarded/single/1/4": 28175772,
+                "range/guarded/single/2/2": 811458363,
+                "range/guarded/single/2/4": 10675323,
+                "range/guarded/double/1/5": 211318289,
+                "full/guarded/double/2/5": 12114077
+              }
+            }
+          ],
+          "through": 926,
+          "unresolved": [
+            926,
+            927
+          ]
+        },
+        "targeted": {
+          "placements": 262144,
+          "comparisons": 4,
+          "roots": 18,
+          "nonnegative": [
+            [
+              [
+                75584041,
+                77534662
+              ],
+              true,
+              [
+                1,
+                1
+              ],
+              true
+            ]
+          ],
+          "positive": [
+            [
+              [
+                75584041,
+                77534662
+              ],
+              false,
+              [
+                1,
+                1
+              ],
+              true
+            ]
+          ]
+        }
+      },
+      "both": {
+        "known": {
+          "excluded": [
+            {
+              "lo": 0,
+              "hi": 500,
+              "upper": "-6338863381493055488000",
+              "weights": {
+                "range/guarded/single/2/4": 477218588,
+                "range/guarded/double/2/5": 596523236
+              }
+            },
+            {
+              "lo": 500,
+              "hi": 625,
+              "upper": "-6338863381493055488000",
+              "weights": {
+                "range/guarded/single/2/4": 477218588,
+                "range/guarded/double/2/5": 596523236
+              }
+            },
+            {
+              "lo": 625,
+              "hi": 750,
+              "upper": "-667211585964867584000",
+              "weights": {
+                "range/guarded/single/1/4": 126322568,
+                "range/guarded/single/1/5": 315806419,
+                "range/guarded/double/1/5": 631612837
+              }
+            },
+            {
+              "lo": 750,
+              "hi": 875,
+              "upper": "-244143331404221612000",
+              "weights": {
+                "range/guarded/single/1/4": 35034296,
+                "range/guarded/single/2/2": 756965107,
+                "range/guarded/single/2/4": 8867797,
+                "range/guarded/double/1/5": 262757221,
+                "range/local/single/2/5": 10117403
+              }
+            },
+            {
+              "lo": 875,
+              "hi": 906,
+              "upper": "-103878587074085952000",
+              "weights": {
+                "range/guarded/single/1/4": 27625891,
+                "range/guarded/single/2/2": 819861250,
+                "range/guarded/double/1/5": 207194185,
+                "range/local/single/2/5": 19060498
+              }
+            },
+            {
+              "lo": 906,
+              "hi": 921,
+              "upper": "-91382760885948240960",
+              "weights": {
+                "range/guarded/single/1/4": 26150722,
+                "range/guarded/single/2/2": 833992914,
+                "range/guarded/double/1/5": 196130417,
+                "range/local/single/2/5": 17467771
+              }
+            },
+            {
+              "lo": 921,
+              "hi": 937,
+              "upper": "-2306979881445811520",
+              "weights": {
+                "range/guarded/single/1/4": 4545174,
+                "range/guarded/single/2/2": 1018288213,
+                "range/guarded/single/2/4": 8023774,
+                "range/guarded/double/1/5": 34088805,
+                "range/local/single/2/5": 8795858
+              }
+            },
+            {
+              "lo": 937,
+              "hi": 940,
+              "upper": "-4996745835039337600",
+              "weights": {
+                "range/guarded/single/1/4": 4538167,
+                "range/guarded/single/2/2": 1018762063,
+                "range/guarded/single/2/4": 7838449,
+                "range/guarded/double/1/5": 34036254,
+                "range/local/single/2/5": 8566891
+              }
+            },
+            {
+              "lo": 940,
+              "hi": 942,
+              "upper": "-3021541790910605120",
+              "weights": {
+                "range/guarded/single/1/4": 4533492,
+                "range/guarded/single/2/2": 1019078209,
+                "range/guarded/single/2/4": 7714803,
+                "range/guarded/double/1/5": 34001192,
+                "range/local/single/2/5": 8414128
+              }
+            },
+            {
+              "lo": 942,
+              "hi": 944,
+              "upper": "-553240870988265280",
+              "weights": {
+                "range/guarded/single/1/4": 4528815,
+                "range/guarded/single/2/2": 1019394549,
+                "range/guarded/single/2/4": 7591080,
+                "range/guarded/double/1/5": 33966109,
+                "range/local/single/2/5": 8261271
+              }
+            }
+          ],
+          "through": 944,
+          "unresolved": [
+            944,
+            945
+          ]
+        },
+        "shared": {
+          "excluded": [
+            {
+              "lo": 0,
+              "hi": 500,
+              "upper": "-6338863381493055488000",
+              "weights": {
+                "range/guarded/single/2/4": 477218588,
+                "range/guarded/single/2/5": 596523236
+              }
+            },
+            {
+              "lo": 500,
+              "hi": 750,
+              "upper": "-667211586231730176000",
+              "weights": {
+                "range/guarded/single/1/4": 126322568,
+                "range/guarded/double/1/5": 631612837,
+                "full/guarded/single/1/5": 315806419
+              }
+            },
+            {
+              "lo": 750,
+              "hi": 875,
+              "upper": "-244143331404221612000",
+              "weights": {
+                "range/guarded/single/1/4": 35034296,
+                "range/guarded/single/2/2": 756965107,
+                "range/guarded/single/2/4": 8867797,
+                "range/guarded/double/1/5": 262757221,
+                "range/local/single/2/5": 10117403
+              }
+            },
+            {
+              "lo": 875,
+              "hi": 906,
+              "upper": "-103878587074085952000",
+              "weights": {
+                "range/guarded/single/1/4": 27625891,
+                "range/guarded/single/2/2": 819861250,
+                "range/guarded/double/1/5": 207194185,
+                "range/local/single/2/5": 19060498
+              }
+            },
+            {
+              "lo": 906,
+              "hi": 921,
+              "upper": "-91382760885948240960",
+              "weights": {
+                "range/guarded/single/1/4": 26150722,
+                "range/guarded/single/2/2": 833992914,
+                "range/guarded/double/1/5": 196130417,
+                "range/local/single/2/5": 17467771
+              }
+            },
+            {
+              "lo": 921,
+              "hi": 937,
+              "upper": "-2306979881445811520",
+              "weights": {
+                "range/guarded/single/1/4": 4545174,
+                "range/guarded/single/2/2": 1018288213,
+                "range/guarded/single/2/4": 8023774,
+                "range/guarded/double/1/5": 34088805,
+                "range/local/single/2/5": 8795858
+              }
+            },
+            {
+              "lo": 937,
+              "hi": 940,
+              "upper": "-4996745835039337600",
+              "weights": {
+                "range/guarded/single/1/4": 4538167,
+                "range/guarded/single/2/2": 1018762063,
+                "range/guarded/single/2/4": 7838449,
+                "range/guarded/double/1/5": 34036254,
+                "range/local/single/2/5": 8566891
+              }
+            },
+            {
+              "lo": 940,
+              "hi": 942,
+              "upper": "-3021541790910605120",
+              "weights": {
+                "range/guarded/single/1/4": 4533492,
+                "range/guarded/single/2/2": 1019078209,
+                "range/guarded/single/2/4": 7714803,
+                "range/guarded/double/1/5": 34001192,
+                "range/local/single/2/5": 8414128
+              }
+            },
+            {
+              "lo": 942,
+              "hi": 944,
+              "upper": "-553240870988265280",
+              "weights": {
+                "range/guarded/single/1/4": 4528815,
+                "range/guarded/single/2/2": 1019394549,
+                "range/guarded/single/2/4": 7591080,
+                "range/guarded/double/1/5": 33966109,
+                "range/local/single/2/5": 8261271
+              }
+            }
+          ],
+          "through": 944,
+          "unresolved": [
+            944,
+            945
+          ]
+        },
+        "targeted": {
+          "placements": 262144,
+          "comparisons": 8,
+          "roots": 21,
+          "nonnegative": [
+            [
+              [
+                75584041,
+                77534662
+              ],
+              true,
+              [
+                1,
+                1
+              ],
+              true
+            ]
+          ],
+          "positive": [
+            [
+              [
+                75584041,
+                77534662
+              ],
+              false,
+              [
+                1,
+                1
+              ],
+              true
+            ]
+          ]
+        }
+      }
+    },
+    "blackout": {
+      "guarded": {
+        "known": {
+          "excluded": [],
+          "through": null,
+          "unresolved": [
+            0,
+            1
+          ]
+        },
+        "shared": {
+          "excluded": [],
+          "through": null,
+          "unresolved": [
+            0,
+            1
+          ]
+        },
+        "targeted": {
+          "placements": 262144,
+          "comparisons": 4,
+          "roots": 14,
+          "nonnegative": [
+            [
+              [
+                4070,
+                4497
+              ],
+              true,
+              [
+                1,
+                1
+              ],
+              true
+            ]
+          ],
+          "positive": [
+            [
+              [
+                4070,
+                4497
+              ],
+              true,
+              [
+                1,
+                1
+              ],
+              true
+            ]
+          ]
+        }
+      },
+      "both": {
+        "known": {
+          "excluded": [],
+          "through": null,
+          "unresolved": [
+            0,
+            1
+          ]
+        },
+        "shared": {
+          "excluded": [
+            {
+              "lo": 0,
+              "hi": 500,
+              "upper": "-723640889355796480000",
+              "weights": {
+                "range/guarded/single/1/5": 596523236,
+                "full/local/single/1/5": 477218588
+              }
+            },
+            {
+              "lo": 500,
+              "hi": 625,
+              "upper": "-723640889355796480000",
+              "weights": {
+                "range/guarded/double/1/5": 596523236,
+                "full/local/single/1/5": 477218588
+              }
+            },
+            {
+              "lo": 625,
+              "hi": 750,
+              "upper": "-28419094994982294500",
+              "weights": {
+                "range/guarded/single/1/5": 53077191,
+                "range/local/single/1/0": 999399869,
+                "range/local/single/2/5": 804418,
+                "full/local/single/1/5": 20460346
+              }
+            },
+            {
+              "lo": 750,
+              "hi": 812,
+              "upper": "-17716500603676994200",
+              "weights": {
+                "range/guarded/double/1/5": 39938460,
+                "range/local/single/1/0": 1025751145,
+                "range/local/single/2/5": 409512,
+                "full/local/single/1/5": 7642707
+              }
+            },
+            {
+              "lo": 812,
+              "hi": 843,
+              "upper": "-11987844254777582800",
+              "weights": {
+                "range/guarded/double/1/5": 33148326,
+                "range/local/single/1/0": 1039376395,
+                "range/local/single/2/5": 207476,
+                "full/local/single/1/5": 1009627
+              }
+            },
+            {
+              "lo": 843,
+              "hi": 859,
+              "upper": "-4035345657159139840",
+              "weights": {
+                "range/guarded/double/1/5": 34640214,
+                "range/local/single/1/0": 1038886528,
+                "full/local/single/1/5": 215082
+              }
+            },
+            {
+              "lo": 859,
+              "hi": 863,
+              "upper": "-3021961762581574200",
+              "weights": {
+                "range/guarded/double/1/5": 35440517,
+                "range/local/single/1/0": 1038247570,
+                "full/local/single/1/5": 53737
+              }
+            },
+            {
+              "lo": 863,
+              "hi": 865,
+              "upper": "-1833178547928325880",
+              "weights": {
+                "range/guarded/double/1/5": 35776821,
+                "range/local/single/1/0": 1037938142,
+                "full/local/single/1/5": 26861
+              }
+            },
+            {
+              "lo": 865,
+              "hi": 867,
+              "upper": "-303912783099234500",
+              "weights": {
+                "range/guarded/double/1/5": 36081196,
+                "range/local/single/1/0": 1037633775,
+                "full/local/single/1/5": 26853
+              }
+            }
+          ],
+          "through": 867,
+          "unresolved": [
+            867,
+            868
+          ]
+        },
+        "targeted": {
+          "placements": 262144,
+          "comparisons": 8,
+          "roots": 24,
+          "nonnegative": [
+            [
+              [
+                4070,
+                4497
+              ],
+              true,
+              [
+                1,
+                1
+              ],
+              true
+            ]
+          ],
+          "positive": [
+            [
+              [
+                4070,
+                4497
+              ],
+              true,
+              [
+                1,
+                1
+              ],
+              true
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

@@ -102,6 +102,9 @@ python -B -m tools.pooled_adapter
 python -B -u -m tools.pooled_draws
 python -B -S -m tools.pooled_mixture --verify
 python -B -S -m tools.pooled_mixture --rate 85 --peer both
+python -B -u -m tools.pooled_rate_search --out build/check-paired/rate-bound.json
+python -B -S -m tools.pooled_rate_bound --input build/check-paired/rate-bound.json
+python -B -S -m tools.pooled_rate_bound
 node tools/paired_rates_check.cjs runs/pooled docs/pooled demo runs/pooled-mixture.bin.gz docs/pooled/rates.json
 python -B -u -m tools.pooled_stability --run runs/pooled --out build/check-paired/stability.json
 python -B -u -m tools.pooled_field --run runs/pooled --out build/check-paired/field.json --workers 2

@@ -30,7 +30,7 @@ COMPACT = ("READ-EVIDENCE.md","VERDICT-v11.md","PROTOCOL-v11.md","configs/freeze
            "docs/pooled-sensitivity.md","runs/v11-placements.bin.gz","docs/pooled-mixture-plan.md",
            "tools/pooled_mixture.py","tools/pooled_draws.py","runs/pooled-mixture.bin.gz","demo/paired-rates.js",
            "runs/pooled-placements.bin.gz","PROTOCOL-pooled.md","docs/pooled-diagnostics.md",
-           "docs/pooled-stability-plan.md",
+           "docs/pooled-stability-plan.md","docs/pooled-rate-bound-plan.md","tools/pooled_rate_bound.py",
            "configs/pooled.json","configs/pooled-policy.json","configs/freeze-pooled.json",
            *(f"runs/pooled/{name}" for name in ("receipt.json","start.json","ids.bin","jobs.json",
               "tables.bin","training.json","acquisition.json","setup.json","scores.json.gz",
@@ -159,7 +159,7 @@ def check_evidence(archive,prefix,files):
         parent = Path(tmp)/prefix
         certificate_data = ("docs/v11/ceiling.json","docs/v11/frontier.json","docs/v11/joint.json",
                             "docs/pooled/bounds.json","docs/pooled/certificates.json","docs/pooled/sensitivity.json",
-                            "docs/pooled/mixtures.json")
+                            "docs/pooled/mixtures.json","docs/pooled/rate-bound.json")
         for name in (*COMPACT,*certificate_data):
             path = parent/name
             path.parent.mkdir(exist_ok=True,parents=True)
@@ -177,7 +177,7 @@ def check_evidence(archive,prefix,files):
         check(rec["checks"]==paired["checks"] and len(rec["rows"])==256 and
               rec["overlap"]==paired["overlap"],"compact follow-up differs")
         verified += len(rec["rows"])
-        for name in ("pooled_certificates","pooled_sensitivity"):
+        for name in ("pooled_certificates","pooled_sensitivity","pooled_rate_bound"):
             cmd = [sys.executable,"-B","-S","-m","tools."+name]
             subprocess.run(cmd,cwd=parent,env=env,check=True)
         cmd = [sys.executable,"-B","-S","-m","tools.pooled_mixture","--verify"]

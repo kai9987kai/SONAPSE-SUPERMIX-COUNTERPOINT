@@ -271,6 +271,10 @@ def check_followup():
             rates["axes"]==160 and rates["conditions"]==8080 and rates["receipt"]==stamp and
             rates["devices"]==8080*65536 and rates["csv_rows"]==1515 and rates["detail_rows"]==8080 and
             rates["draws"]==20000 and rates["covered"]==mixes["covered"]>=19000,"rate viewer mismatch")
+    from tools.pooled_rate_bound import verify as verify_limits
+    limits = read(reports/"rate-bound.json")
+    pin(ROOT/"tools/pooled_rate_search.py",limits["solver"])
+    require(len(verify_limits(limits))==8,"missing protected inspection-rate checks")
     playback = read(reports/"traces.json")
     pin(ROOT/"tools/paired_traces_check.cjs",playback["checker"])
     pin(ROOT/"demo/paired-replay.js",playback["reader"])
