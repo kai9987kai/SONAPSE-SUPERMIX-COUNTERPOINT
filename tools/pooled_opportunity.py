@@ -74,6 +74,39 @@ def population(cfg,ids,workers):
     return mounts
 
 
+def joint_workloads(groups,raw):
+    """Could the same pre-purchase plan work with and without the two checks?"""
+    labels,blocks,unit = joint.constraints(groups,("long","short","double","single"),raw)
+    original = ("double","single")
+    output = {}
+    for mode in ("checked_guarded","checked_both","checked_both_original_local"):
+        keep = [j for j,(peer,s,_,_) in enumerate(labels)
+                if (s not in original and (peer=="guarded" or mode!="checked_guarded"))
+                or (peer=="local" and mode=="checked_both_original_local")]
+        means = {(s,b):[j for j,(p,t,a,f) in enumerate(labels)
+                        if p=="guarded" and t==s and a==b and f in SUITES[s]]
+                 for s in original for b in (1,2)}
+        selected = []
+        for weight,options in blocks:
+            cols = []
+            for indices in means.values():
+                values = options[:,indices].sum(axis=1)
+                check(len(indices)==4 and not (values%4).any(),"nonintegral family average")
+                cols.append(values//4)
+            selected.append((weight,np.column_stack([options[:,keep],*cols])))
+        names = [labels[j] for j in keep]+[("guarded",s,b,"mean") for s,b in means]
+        full = joint.optimize(selected,unit,names)
+        baseline = joint.optimize([(w,rows[:,keep]) for w,rows in blocks],unit,names[:-4])
+        # A negative weighted sum bounds the worst original gain for any policy
+        # satisfying all non-mean conditions. Those terms contribute >= 0.
+        mass = sum(v for k,v in full["nonzero_weights"].items() if k.endswith("/mean"))
+        if full["upper"]<0 and mass and baseline["status"]=="open":
+            denominator = sum(w for w,_ in blocks)*unit*mass
+            full["worst_original_gain_upper"] = [full["upper"],denominator]
+        output[mode] = dict(without_original_guarded=baseline,with_original_means=full)
+    return output
+
+
 def bounds(rows,model,identity,raw,panel):
     oracle = limit.Bound(model,identity)
     ceilings = limit.ScoreBounds(oracle,raw)
@@ -110,7 +143,8 @@ def bounds(rows,model,identity,raw,panel):
             item["suites"][name] = dict(bound=estimate,scores=ceiling,projections=projected)
         item["frontier"] = frontier.check_panel(panel,rows,item,values,leaders,b)
         by_budget[str(b)] = item
-    return dict(contexts=len(protected),simultaneous=constraints,budgets=by_budget)
+    return dict(contexts=len(protected),simultaneous=constraints,budgets=by_budget,
+                shared_workload_plan=joint_workloads(protected,raw))
 
 
 def audit(run,workers):

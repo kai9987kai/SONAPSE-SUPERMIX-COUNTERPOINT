@@ -98,9 +98,12 @@ python -B -u -m tools.pooled_field --run runs/pooled --out build/check-paired/fi
 python -B -u -m tools.pooled_report --run runs/pooled --out build/check-paired --demo build/check-paired/demo
 python -B -u -m tools.pooled_report --run runs/pooled --out docs/pooled --demo demo --verify
 node tools/paired_browser_check.cjs runs/pooled build/check-paired build/check-paired/demo build/check-paired/browser.json
+python -B -u -m tools.pooled_examples --run runs/pooled --out build/check-paired/demo/paired-examples.js
+python -B -u -m tools.pooled_examples --run runs/pooled --out demo/paired-examples.js --verify
+node tools/paired_traces_check.cjs runs/pooled build/check-paired/demo build/check-paired/traces.json
 ~~~
 
-The [paired diagnostics](docs/pooled-diagnostics.md) use one joint resample for both inspection settings. The buyer checker recalculates charges and decisions from packed purchase records. The interval checker uses sorted byte vectors and an independent binomial inversion. Both native builds must reproduce the aggregate scores, individual action decisions and error offsets, with identical trace digests. The field reader follows every recorded answer and every supported hypothetical branch. The [compact reader](READ-EVIDENCE.md) only checks archived counts and decisions. For offline use, see the [Pooled plan](READ-PLANS.md).
+The [paired diagnostics](docs/pooled-diagnostics.md) use one joint resample for both inspection settings. The buyer checker recalculates charges and decisions from packed purchase records. The interval checker uses sorted byte vectors and an independent binomial inversion. Both native builds must reproduce the aggregate scores, individual action decisions and error offsets, with identical trace digests. The paired playback check reads every deployment and paid question. It verifies all 4,608 outcome tables against individual archived outcomes and reruns all 24 controllers on every example with and without checks. The field reader follows every recorded answer and every supported hypothetical branch. The [compact reader](READ-EVIDENCE.md) only checks archived counts and decisions. For offline use, see the [Pooled plan](READ-PLANS.md).
 
 ### Evidence integrity
 

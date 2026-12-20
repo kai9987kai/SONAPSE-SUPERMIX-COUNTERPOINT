@@ -98,6 +98,35 @@ class Diagnostics(unittest.TestCase):
         observed,_,_ = independent.draws(cfg,self.ids,self.observations)
         np.testing.assert_array_equal(original,observed)
 
+    def test_first_example_preserves_each_joint_count(self):
+        from tools.pooled_examples import partitions,examples
+        from base64 import b64decode
+        on,off = audit.PAIRS[0]
+        old,new = self.observations[off],self.observations[on]
+        rows,first = partitions(old.astype(bool),new.astype(bool))
+        self.assertEqual(len(rows),576)
+        for x,y in ((0,0),(0,23),(23,0),(16,4),(13,19)):
+            states = 3*(old[:,x]+new[:,x])+old[:,y]+new[:,y]
+            for k,(n,i) in enumerate(rows[24*x+y]):
+                hits = np.flatnonzero(states==k)
+                self.assertEqual(n,len(hits))
+                self.assertEqual(i,int(hits[0]) if n else None)
+                if n:
+                    self.assertIn(i,first)
+        pairs = examples(DEV,off,on,first,len(old))
+        self.assertEqual(len(pairs),len(first))
+        for words in pairs.values():
+            self.assertEqual(len(words),2)
+            self.assertTrue(all(b64decode(w).count(bytes([12]))==3 for w in words))
+        altered = new.copy()
+        altered[0,0] = 2
+        with self.assertRaises(ValueError):
+            partitions(old,altered)
+        old2 = old.copy()
+        old2[0,0] = 0
+        with self.assertRaises(ValueError):
+            partitions(old2,new)
+
     def test_independent_inference_and_jobs(self):
         record = independent.analysis(DEV,self.cfg,self.ids)
         self.assertEqual(record["comparisons"],256)
@@ -141,6 +170,37 @@ class Diagnostics(unittest.TestCase):
             (folder/"accuracy.csv").write_bytes(b"changed")
             with self.assertRaises(ValueError):
                 report.publish(DEV,folder,folder/"demo",True)
+
+
+class SharedWorkload(unittest.TestCase):
+    def test_checked_coverage_requires_original_loss(self):
+        from tools.pooled_opportunity import joint_workloads
+        reference = np.ones((4,2),np.int64)
+        # A second tree wins for exactly one of four placements when checked.
+        # It loses 10 points there without checks. At least 40% of the menus
+        # must use the tree to change 10% of the devices.
+        options = np.stack([reference,reference.copy()])
+        options[1,0,:] = 2
+        group = (47,options,dict(guarded=reference,local=reference))
+        def raw(old):
+            return [{c:dict(groups=100,complete=x if s in ("long","short") else y)
+                     for s in audit.ORDER for c in audit.SUITES[s]}
+                    for x,y in ((100,100),(50,50),(75,old))]
+        reports = joint_workloads([group],raw(40))
+        for mode in ("checked_guarded","checked_both"):
+            self.assertEqual(reports[mode]["without_original_guarded"]["status"],"open")
+            result = reports[mode]["with_original_means"]
+            self.assertEqual(result["status"],"excluded")
+            num,den = result["worst_original_gain_upper"]
+            self.assertLess(num,0)
+            self.assertAlmostEqual(num/den,-.01,places=6)
+        conflict = reports["checked_both_original_local"]
+        self.assertEqual(conflict["without_original_guarded"]["status"],"excluded")
+        self.assertNotIn("worst_original_gain_upper",conflict["with_original_means"])
+        for rec in joint_workloads([group],raw(60)).values():
+            self.assertEqual(rec["with_original_means"]["status"],"open")
+            self.assertNotIn("worst_original_gain_upper",rec["with_original_means"])
+
 
 class Compact(unittest.TestCase):
     def test_progress_ignores_scores_and_truncation(self):

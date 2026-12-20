@@ -34,7 +34,7 @@ assert.deepEqual(Buffer.from(ui.ids),ids);
 for (const cell in actual) assert.deepEqual(d.scores[cell],actual[cell].map(x=>x.complete));
 assert.throws(()=>reader({...d,ids:"AAAA"}));
 assert.throws(()=>reader({...d,receipt:"bad"}));
-let views=0, checks=0, lines=0;
+let views=0, checks=0, lines=0, mixtures=0;
 const csv=ui.effectCSV().trim().split("\n");
 const exported=read(docs,"effects.csv").toString("ascii").trim().split("\n");
 assert.equal(csv.length,exported.length);
@@ -57,6 +57,17 @@ for (const a of d.options) for (const z of d.peers) {
   for (const name of names) {
     assert.deepEqual(d.cells[name],archive[name].cells);
     assert.deepEqual(ui.score(name,panel,b,a,z),archive[name].panels[panel][b].contrasts[key]);
+  }
+  // Evaluate every slider position and the exact range for positive family gains.
+  const families=names.map(name=>archive[name].cells.map(c=>archive[name].panels[panel][b].contrasts[key].by_cell[c]));
+  for (let q=0; q<=100; ++q) {
+    const row=ui.mix(job,panel,b,z,q).find(t=>t.buyer===a);
+    const v=families[0].map((x,i)=>(x*(100-q)+families[1][i]*q)/100);
+    assert(Math.abs(row.gain-v.reduce((s,x)=>s+x,0)/4)<1e-12);
+    assert.equal(row.worst,Math.min(...v));
+    const inRange=row.possible && (row.lower===null || q/100>row.lower) && (row.upper===null || q/100<row.upper);
+    assert.equal(inRange,v.every(x=>x>0));
+    mixtures++;
   }
   const vals=names.map(name=>Array.from({length:24},(_,k)=>
     archive[name].cells.reduce((n,c)=>n+actual[c][k].complete,0)));
@@ -86,7 +97,7 @@ for (const a of d.options) for (const z of d.peers) {
 assert.equal(views,80);
 assert.equal(csv.length,81);
 const summary={format:"counterpoint.paired.browser.v1",receipt:d.receipt,deployments:ids.length,
-  seed_comparisons:checks,views,seed_csv_rows:lines,reader:hash(read(root,"demo/paired.js")),
+  seed_comparisons:checks,views,mixtures,seed_csv_rows:lines,reader:hash(read(root,"demo/paired.js")),
   checker:hash(fs.readFileSync(__filename)),data:hash(data)};
 if (fs.existsSync(out)) assert.deepEqual(JSON.parse(fs.readFileSync(out)),summary);
 else fs.writeFileSync(out,JSON.stringify(summary,null,2)+"\n",{flag:"wx"});

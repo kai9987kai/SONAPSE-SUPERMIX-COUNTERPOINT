@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Matched jobs · Counterpoint</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="sentinel.css">
+  <link rel="stylesheet" href="paired.css">
+  <script defer src="paired-data.js"></script>
+  <script defer src="live-engine.js"></script>
+  <script defer src="paired-replay.js"></script>
+  <script defer src="paired.js"></script>
+</head>
+<body>
+<header class="wrap masthead">
+  <div class="brand">
+    <svg viewBox="0 0 44 32" width="40" height="32" aria-hidden="true">
+      <path d="M4 7H14C23 7 21 25 31 25H40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M4 25H14C23 25 21 7 31 7H40" fill="none" stroke="var(--indigo)" stroke-width="3"/>
+      <g fill="var(--teal)"><circle cx="4" cy="7" r="4"/><circle cx="40" cy="25" r="4"/></g>
+      <g fill="var(--indigo)"><circle cx="4" cy="25" r="4"/><circle cx="40" cy="7" r="4"/></g>
+    </svg>
+    <strong>Counterpoint</strong><span class="byline">V11 · Follow-up</span>
+  </div>
+  <nav class="edition" aria-label="Studies">
+    <a href="index.html">All studies</a><a href="sentinel.html">Main study</a><a href="live.html">Live lab ↗</a>
+  </nav>
+</header>
+<main class="wrap">
+  <noscript>Enable JavaScript to view this offline report.</noscript>
+  <p id="loading" role="status">Reading the paired study…</p>
+  <div id="study" hidden>
+    <section class="lead">
+      <div>
+        <p class="kicker" id="scope"></p>
+        <h1>What changes with two checks?</h1>
+        <p id="lede">Keep the device, paid questions and controllers fixed. Require two extra write checks before the final job and see who loses more complete pairs.</p>
+      </div>
+      <p class="contract">Same V5 predictor<br>Two answers per replay<br>476 bytes per controller</p>
+    </section>
+    <section aria-label="Registered follow-up results">
+      <div class="twin" id="headline"></div>
+      <p class="legend">The follow-up uses fresh seeds and cases. Choose a buyer below to compare it on both versions of the same jobs.</p>
+    </section>
+    <section class="surface">
+      <div class="band">
+        <h2>Check each condition</h2>
+        <button class="outline" id="copy" type="button">Copy link</button>
+      </div>
+      <div class="filters">
+        <label>Buyer<select id="buyer"></select></label>
+        <label>Compare with<select id="peer"></select></label>
+        <label>Schedule<select id="panel"></select></label>
+        <label>Jobs<select id="length"><option value="double">Two jobs</option><option value="single">One job</option></select></label>
+        <label>Replays<select id="budget"><option value="1">1</option><option value="2">2</option></select></label>
+      </div>
+      <p class="note" id="buyerInfo"></p>
+      <div class="twin" id="overview"></div>
+      <p class="note">Select a cell to inspect that condition on both sides. Each number is the gain in complete pairs in percentage points. <strong class="pass-text">✓ Passed</strong> &nbsp; <strong class="low-text">× Missed</strong></p>
+      <div id="comparison" class="comparison" aria-live="polite"></div>
+      <div class="band"><h3 id="effect"></h3><button class="outline" id="export" type="button">All conditions CSV ↓</button></div>
+      <p id="penalty"></p>
+      <details id="mixture">
+        <summary>What if only some jobs are inspected?</summary>
+        <label for="rate">Jobs with both checks <output id="mixOutput" for="rate"></output></label>
+        <input id="rate" type="range" min="0" max="100" step="1" value="50">
+        <p id="mixContext"></p>
+        <div class="tableWrap"><table id="mixtureTable" aria-label="Buyer gains at the chosen inspection rate"></table></div>
+        <p class="note">The range in the last column gives the inspection rates where all four family gains are positive. Endpoints are rounded. This calculation weights jobs equally within each version and leaves the buyer fixed. It gives no new confidence interval or consistency verdict.</p>
+      </details>
+      <details>
+        <summary>Family scores and pass conditions</summary>
+        <div class="tableWrap"><table id="families" aria-label="Family gains in percentage points"></table></div>
+        <p id="criteria"></p>
+        <p id="strict"></p>
+      </details>
+    </section>
+    <section class="surface">
+      <div class="band"><h2>Which devices changed outcome?</h2><button class="outline" id="download" type="button">Seed counts CSV ↓</button></div>
+      <p class="note">Read across from the original outcome to the outcome with checks. Select a count to explore those devices. A seed wins when the buyer completes more pairs across the four families.</p>
+      <div class="twin explore">
+        <div>
+          <table id="matrix" aria-label="Original outcome in rows and inspected outcome in columns"></table>
+          <p id="differences"></p>
+        </div>
+        <div class="seedPanel">
+          <div class="seedControls">
+            <label>Device seed<input type="number" id="seed" required step="1"></label>
+            <button class="outline" id="previous" type="button" aria-label="Previous seed in this cell">←</button>
+            <button class="outline" id="next" type="button" aria-label="Next seed in this cell">→</button>
+          </div>
+          <p id="selection" role="status"></p>
+          <div class="tableWrap"><table id="seedScores" aria-label="Complete pairs for this device"></table></div>
+          <label class="pin"><input type="checkbox" id="hold">Keep this seed when comparing</label>
+        </div>
+      </div>
+      <details id="pairedLab">
+        <summary>Inspect the paid questions and replay a matched job</summary>
+        <p id="labStatus" role="status"></p>
+        <div id="labPanel" hidden>
+          <h3>What did each buyer ask?</h3>
+          <p>The buyers start with the same 840 hypotheses after setup. Each line shows the input, the physical command in bold, the answer and how many hypotheses remain. Each replay buys two answers.</p>
+          <div id="purchases" class="twin"></div>
+          <div class="band">
+            <h3>Follow one pair</h3>
+            <label>Job family<select id="jobFamily"></select></label>
+          </div>
+          <p id="jobHint"></p>
+          <div class="tableWrap"><table id="caseGrid" aria-label="Buyer outcomes in rows and comparator outcomes in columns"></table></div>
+          <p class="note">Choose a count to open its first archived pair. “Lost at checks” means both histories passed without inspections and at least one failed with inspections. “Failed original” includes any earlier or later failure even if a check also failed.</p>
+          <div class="band">
+            <div class="toggle" id="jobMode" role="group" aria-label="Job version">
+              <button type="button" id="jobOff">No checks</button>
+              <button type="button" id="jobOn">Two checks</button>
+            </div>
+            <button type="button" class="outline" id="traceExport">Both traces CSV ↓</button>
+          </div>
+          <p id="jobLabel"></p>
+          <div class="band">
+            <h3 id="tickLabel"></h3>
+            <div class="exports">
+              <button type="button" class="outline" id="backTick" aria-label="Previous tick">←</button>
+              <button type="button" class="outline" id="firstMiss">First error</button>
+              <button type="button" class="outline" id="nextTick" aria-label="Next tick">→</button>
+            </div>
+          </div>
+          <input type="range" min="1" max="279" step="1" id="frame" aria-label="Pair tick">
+          <div class="tableWrap" aria-live="polite"><table id="pairTrace" aria-label="Actions and state changes for both histories"></table></div>
+          <p class="note" id="jobSummary"></p>
+        </div>
+      </details>
+    </section>
+    <details class="surface">
+      <summary>Design and limitations</summary>
+      <p id="design"></p>
+      <p>The four possible connector placements are equally likely in the public forecast. A planner may use its own paid answers and the public schedule. The final programs use the same likelihoods and tie order. Each inspected job adds two immediate checks separated by resets. An otherwise correct pair can fail a check. An existing error remains an error.</p>
+      <p>The registered consistency result compares Targeted on inspected jobs and Pooled on original jobs to Guarded and Local. The other comparisons and the change in the gap are diagnostics. The same 24 possible programs recur across devices. These are synthetic jobs from a known family.</p>
+      <p id="source"></p>
+    </details>
+    <footer><span>SONAPSE × SUPERMIX · Paired follow-up</span><a href="sentinel.html">Back to the main study ↗</a></footer>
+  </div>
+  <p id="notice" role="status" hidden></p>
+</main>
+</body>
+</html>

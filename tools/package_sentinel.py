@@ -80,7 +80,8 @@ class Links(HTMLParser):
 def check_demo(archive,prefix,files):
     required = {"demo/sentinel-"+name+".js" for name in ("models","data","traces","library")}
     required.update({"demo/sentinel.html","demo/live.html","demo/index.html","demo/paired.html",
-                     "demo/paired-data.js","demo/paired.js","demo/paired.css"})
+                     "demo/paired-data.js","demo/paired.js","demo/paired.css",
+                     "demo/paired-replay.js","demo/paired-examples.js","demo/live-engine.js"})
     check(required<=files.keys(),"missing viewer files")
     count = 0
     for name in files:

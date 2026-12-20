@@ -195,7 +195,7 @@ def check_followup():
     for name,pin_value in bounds["dependencies"].items():
         pin(ROOT/("tools/"+name+".py"),pin_value)
     for record in bounds["panels"].values():
-        require(set(record["budgets"])=={"1","2"} and
+        require(set(record["budgets"])=={"1","2"} and len(record["shared_workload_plan"])==3 and
                 all(len(row["tests"])==15 for group in record["simultaneous"].values()
                     for row in group.values()),"incomplete bound calculation")
     field = report("field","pooled_field")
@@ -208,7 +208,19 @@ def check_followup():
     pin(ROOT/"demo/paired.js",js["reader"])
     require(js["data"]==effects["viewer"] and js["receipt"]==stamp and js["views"]==80
             and js["seed_comparisons"]==5242880 and js["deployments"]==buyers["deployments"]
-            and js["seed_csv_rows"]==131072,"paired browser coverage")
+            and js["seed_csv_rows"]==131072 and js["mixtures"]==8080,"paired browser coverage")
+    playback = read(reports/"traces.json")
+    pin(ROOT/"tools/paired_traces_check.cjs",playback["checker"])
+    pin(ROOT/"demo/paired-replay.js",playback["reader"])
+    pin(ROOT/"demo/live-engine.js",playback["engine"])
+    pin(ROOT/"demo/paired-examples.js",playback["data"])
+    pin(ROOT/"tools/pooled_examples.py",playback["export"])
+    require(playback["receipt"]==stamp and playback["study"]==effects["viewer"] and
+            playback["questions"]==buyers["answers"] and
+            playback["deployments"]==buyers["deployments"] and playback["matrices"]==8*24*24 and
+            playback["projected"]==24*24*jobs["matched"] and playback["examples"]>0 and
+            playback["replayed"]==playback["examples"]*96 and
+            playback["matrices"]<=playback["filled"]<=9*playback["matrices"],"paired replay coverage")
     builds = []
     steps = 48*sum(x["ticks"]+2*x["pairs"] for x in read(run/"jobs.json")["blocks"].values())
     for arch in ("arm64","x64"):
@@ -248,7 +260,7 @@ def index():
     paired = check_followup()
     paths = set()
     for pattern in ("docs/pooled*","docs/pooled/*","tools/*pooled*.py",
-                    "tools/paired_browser_check.cjs","tests/test_pooled*.py","prepared_pooled.py",
+                    "tools/paired_browser_check.cjs","tools/paired_traces_check.cjs","tests/test_pooled*.py","prepared_pooled.py",
                     "configs/freeze-pooled.json","configs/pooled*.json","PROTOCOL-pooled.md",
                     "demo/paired*","REPRODUCE.md","README.md","docs/v11-*","docs/v11/*","examples/v11/**/*","tools/*sentinel*.py",
                     "tools/*sentinel*.cjs","tools/publish_local_v11.py","demo/sentinel*",
