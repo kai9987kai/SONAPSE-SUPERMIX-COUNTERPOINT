@@ -1,0 +1,404 @@
+{
+  "groups": 1081344,
+  "episodes": 2162688,
+  "ticks": 356122516,
+  "counts": {
+    "id": 16384,
+    "unknown": 16384,
+    "chain": 16384,
+    "interrupt": 16384,
+    "transfer": 16384,
+    "cascade": 16384,
+    "relay": 16384,
+    "rearm": 16384,
+    "recovery": 16384,
+    "masked": 16384,
+    "braid": 16384,
+    "burst": 16384,
+    "latch": 16384,
+    "partial": 16384,
+    "mirror": 16384,
+    "vacancy": 16384,
+    "echo": 16384,
+    "splice": 16384,
+    "handoff": 16384,
+    "orbit": 16384,
+    "occlusion": 16384,
+    "residue": 16384,
+    "crossing": 16384,
+    "veto": 16384,
+    "shadow": 16384,
+    "detour": 16384,
+    "curtain": 16384,
+    "hinge": 16384,
+    "fuse": 16384,
+    "phantom": 16384,
+    "parcel": 16384,
+    "switch": 16384,
+    "overwrite": 16384,
+    "blank": 16384,
+    "dispatch": 65536,
+    "interlock": 65536,
+    "amend": 65536,
+    "unfilled": 65536,
+    "ticket": 65536,
+    "release": 65536,
+    "rewrite": 65536,
+    "absent": 65536
+  },
+  "distinct": {
+    "prior_entries": 2574080,
+    "fresh_distinct": 3678208,
+    "sha256": "75ca6271dee0920b53fa8fbb6c79522b714a6b77629c58a73374a38f50e12d97"
+  },
+  "blocks": {
+    "prior-0": {
+      "groups": 139264,
+      "episodes": 278528,
+      "ticks": 34566842,
+      "counts": {
+        "id": 4096,
+        "unknown": 4096,
+        "chain": 4096,
+        "interrupt": 4096,
+        "transfer": 4096,
+        "cascade": 4096,
+        "relay": 4096,
+        "rearm": 4096,
+        "recovery": 4096,
+        "masked": 4096,
+        "braid": 4096,
+        "burst": 4096,
+        "latch": 4096,
+        "partial": 4096,
+        "mirror": 4096,
+        "vacancy": 4096,
+        "echo": 4096,
+        "splice": 4096,
+        "handoff": 4096,
+        "orbit": 4096,
+        "occlusion": 4096,
+        "residue": 4096,
+        "crossing": 4096,
+        "veto": 4096,
+        "shadow": 4096,
+        "detour": 4096,
+        "curtain": 4096,
+        "hinge": 4096,
+        "fuse": 4096,
+        "phantom": 4096,
+        "parcel": 4096,
+        "switch": 4096,
+        "overwrite": 4096,
+        "blank": 4096
+      },
+      "sha256": "c578bdd48837c97c39db69dbbf247c606881f79391299afd9be627ee01869f29",
+      "distinct_jobs": 49152
+    },
+    "prior-1": {
+      "groups": 139264,
+      "episodes": 278528,
+      "ticks": 34569506,
+      "counts": {
+        "id": 4096,
+        "unknown": 4096,
+        "chain": 4096,
+        "interrupt": 4096,
+        "transfer": 4096,
+        "cascade": 4096,
+        "relay": 4096,
+        "rearm": 4096,
+        "recovery": 4096,
+        "masked": 4096,
+        "braid": 4096,
+        "burst": 4096,
+        "latch": 4096,
+        "partial": 4096,
+        "mirror": 4096,
+        "vacancy": 4096,
+        "echo": 4096,
+        "splice": 4096,
+        "handoff": 4096,
+        "orbit": 4096,
+        "occlusion": 4096,
+        "residue": 4096,
+        "crossing": 4096,
+        "veto": 4096,
+        "shadow": 4096,
+        "detour": 4096,
+        "curtain": 4096,
+        "hinge": 4096,
+        "fuse": 4096,
+        "phantom": 4096,
+        "parcel": 4096,
+        "switch": 4096,
+        "overwrite": 4096,
+        "blank": 4096
+      },
+      "sha256": "ca5fbad28ad54c2be783c51ce0d9934dd2a7d53360e0d693b6bb37e9abbecf3f",
+      "distinct_jobs": 49152
+    },
+    "prior-2": {
+      "groups": 139264,
+      "episodes": 278528,
+      "ticks": 34563160,
+      "counts": {
+        "id": 4096,
+        "unknown": 4096,
+        "chain": 4096,
+        "interrupt": 4096,
+        "transfer": 4096,
+        "cascade": 4096,
+        "relay": 4096,
+        "rearm": 4096,
+        "recovery": 4096,
+        "masked": 4096,
+        "braid": 4096,
+        "burst": 4096,
+        "latch": 4096,
+        "partial": 4096,
+        "mirror": 4096,
+        "vacancy": 4096,
+        "echo": 4096,
+        "splice": 4096,
+        "handoff": 4096,
+        "orbit": 4096,
+        "occlusion": 4096,
+        "residue": 4096,
+        "crossing": 4096,
+        "veto": 4096,
+        "shadow": 4096,
+        "detour": 4096,
+        "curtain": 4096,
+        "hinge": 4096,
+        "fuse": 4096,
+        "phantom": 4096,
+        "parcel": 4096,
+        "switch": 4096,
+        "overwrite": 4096,
+        "blank": 4096
+      },
+      "sha256": "1e442690f9e62b6ef8cbd58e879f3cda2cae89dd60a402b8fc5c7343d8d9a3d5",
+      "distinct_jobs": 49152
+    },
+    "prior-3": {
+      "groups": 139264,
+      "episodes": 278528,
+      "ticks": 34564866,
+      "counts": {
+        "id": 4096,
+        "unknown": 4096,
+        "chain": 4096,
+        "interrupt": 4096,
+        "transfer": 4096,
+        "cascade": 4096,
+        "relay": 4096,
+        "rearm": 4096,
+        "recovery": 4096,
+        "masked": 4096,
+        "braid": 4096,
+        "burst": 4096,
+        "latch": 4096,
+        "partial": 4096,
+        "mirror": 4096,
+        "vacancy": 4096,
+        "echo": 4096,
+        "splice": 4096,
+        "handoff": 4096,
+        "orbit": 4096,
+        "occlusion": 4096,
+        "residue": 4096,
+        "crossing": 4096,
+        "veto": 4096,
+        "shadow": 4096,
+        "detour": 4096,
+        "curtain": 4096,
+        "hinge": 4096,
+        "fuse": 4096,
+        "phantom": 4096,
+        "parcel": 4096,
+        "switch": 4096,
+        "overwrite": 4096,
+        "blank": 4096
+      },
+      "sha256": "9c75fa80c3d5affcf819ce270e19b232e149b1d2358fe675613884d0abf95542",
+      "distinct_jobs": 49152
+    },
+    "dispatch-0": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 17696662,
+      "counts": {
+        "dispatch": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 98304,
+      "sha256": "7467fd17b9c0bff64fae95ab54682f1a5ad84439c172f893da5b1618b57fd4b5"
+    },
+    "dispatch-1": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 17696918,
+      "counts": {
+        "dispatch": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 98304,
+      "sha256": "bbb35e5f49ecdbf831127fd64475a5f80cf3d3743b1dc5ec1ebe57516ea93069"
+    },
+    "interlock-0": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 17717598,
+      "counts": {
+        "interlock": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 98304,
+      "sha256": "f5cc321fa3856950c251e2d9be8fe3ae419392a37459b22fbb0a675e9bf5315c"
+    },
+    "interlock-1": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 17716630,
+      "counts": {
+        "interlock": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 98304,
+      "sha256": "3530bbb8aace5e497372e8e9b53b4125929e5b99856d41c691d6dd89b9ad70b0"
+    },
+    "amend-0": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 17716452,
+      "counts": {
+        "amend": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 98304,
+      "sha256": "bbc99afb73a9b5a1d357294134de64b7cf94a7a20a1c031bf978136805515979"
+    },
+    "amend-1": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 17717150,
+      "counts": {
+        "amend": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 98304,
+      "sha256": "b423f8f030eb45a51bebb52a16786dac085549350b0c908e96223ee515fd16ff"
+    },
+    "unfilled-0": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 17696268,
+      "counts": {
+        "unfilled": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 98304,
+      "sha256": "0c24b8e73fa8f71385f46c2ac79191e6614d7fe4c338509adfc7d2cb872078be"
+    },
+    "unfilled-1": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 17699308,
+      "counts": {
+        "unfilled": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 98304,
+      "sha256": "5090f61707b4bfc03698a3a195df8eeb3cf5b3ddbae263206fd63e78cb884b4d"
+    },
+    "ticket-0": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 9514824,
+      "counts": {
+        "ticket": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 65536,
+      "sha256": "9ed7b092124756261107fbd184d344d5b69f1b594ce5fb9414137699df1db996"
+    },
+    "ticket-1": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 9514562,
+      "counts": {
+        "ticket": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 65536,
+      "sha256": "3df9a36e5bf614e921986fe579430554d4bc14723583a8044e70adfc59992c11"
+    },
+    "release-0": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 9535682,
+      "counts": {
+        "release": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 65536,
+      "sha256": "57c9e0e33435b7411627b88592f3a4da9a19287bb8e72957e405e34f2e5b1903"
+    },
+    "release-1": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 9536392,
+      "counts": {
+        "release": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 65536,
+      "sha256": "5bb7d70671d51a9ac9bd0ad3e6d52a7efea76f55cc8867c6442b15c0aefa8d70"
+    },
+    "rewrite-0": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 9534944,
+      "counts": {
+        "rewrite": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 65536,
+      "sha256": "45611433607a45b08d07c8385679c089202ebeec2f789270274d13db0b8d39de"
+    },
+    "rewrite-1": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 9534194,
+      "counts": {
+        "rewrite": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 65536,
+      "sha256": "23fa376f52a43839b2de2dc28ece9b15f37e1cecccb7fbbd08feb2bf846a0868"
+    },
+    "absent-0": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 9515430,
+      "counts": {
+        "absent": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 65536,
+      "sha256": "a5941c972d75c1c2aca4b690407a137da70512579ad3ad6cefdc22cb976cb4ad"
+    },
+    "absent-1": {
+      "groups": 32768,
+      "episodes": 65536,
+      "ticks": 9515128,
+      "counts": {
+        "absent": 32768
+      },
+      "ordered_checks": 32768,
+      "distinct_jobs": 65536,
+      "sha256": "381aba9a2d38dc0abb80788b9db4c89d6b6f647ac5d3ebd2d6a2ec79fc9085da"
+    }
+  }
+}
