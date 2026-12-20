@@ -1,0 +1,2629 @@
+{
+  "format": "counterpoint.placement.verification.v1",
+  "checker": "92101322ed2d39e98a0806cc422202049f5cee4a742818b3b5f6dda1388f2361",
+  "source": "8fa800affc0ff7c0baa06f23c93bfd7a6d1dffa7c866ea52eebe7b6634d49998",
+  "main": [
+    {
+      "key": [
+        "long",
+        "pulse",
+        1,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "dispatch": [
+          645,
+          -27
+        ],
+        "interlock": [
+          900,
+          -46
+        ],
+        "amend": [
+          542,
+          -296
+        ],
+        "unfilled": [
+          332,
+          -1205
+        ],
+        "mean": [
+          2299,
+          -654
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          2,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "long",
+        "pulse",
+        1,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "dispatch": [
+          216,
+          -267
+        ],
+        "interlock": [
+          644,
+          -153
+        ],
+        "amend": [
+          21,
+          -393
+        ],
+        "unfilled": [
+          196,
+          -197
+        ],
+        "mean": [
+          435,
+          -1260
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          2,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "long",
+        "pulse",
+        2,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "dispatch": [
+          541,
+          0
+        ],
+        "interlock": [
+          245,
+          0
+        ],
+        "amend": [
+          1166,
+          -163
+        ],
+        "unfilled": [
+          774,
+          -203
+        ],
+        "mean": [
+          2440,
+          0
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "long",
+        "pulse",
+        2,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "dispatch": [
+          4054,
+          -60588
+        ],
+        "interlock": [
+          495,
+          -332
+        ],
+        "amend": [
+          139,
+          0
+        ],
+        "unfilled": [
+          30788,
+          -32659
+        ],
+        "mean": [
+          2332,
+          -360
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          4,
+          -1
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "pulse",
+        1,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "ticket": [
+          59,
+          -2560
+        ],
+        "release": [
+          270,
+          -2012
+        ],
+        "rewrite": [
+          1302,
+          -2993
+        ],
+        "absent": [
+          364,
+          -5100
+        ],
+        "mean": [
+          131,
+          -10184
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          2,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "pulse",
+        1,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "ticket": [
+          1247,
+          -1372
+        ],
+        "release": [
+          2038,
+          -244
+        ],
+        "rewrite": [
+          518,
+          -1095
+        ],
+        "absent": [
+          2588,
+          -2428
+        ],
+        "mean": [
+          3440,
+          -2630
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          2,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "pulse",
+        2,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "ticket": [
+          332,
+          0
+        ],
+        "release": [
+          418,
+          0
+        ],
+        "rewrite": [
+          2879,
+          -987
+        ],
+        "absent": [
+          200,
+          -7880
+        ],
+        "mean": [
+          2766,
+          0
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "short",
+        "pulse",
+        2,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "ticket": [
+          16270,
+          -45322
+        ],
+        "release": [
+          520,
+          -1315
+        ],
+        "rewrite": [
+          463,
+          0
+        ],
+        "absent": [
+          52496,
+          -3274
+        ],
+        "mean": [
+          161282,
+          -85173
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          4,
+          -1
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "pulse",
+        1,
+        "standard",
+        "guarded"
+      ],
+      "boundary": {
+        "parcel": [
+          51,
+          -334
+        ],
+        "switch": null,
+        "overwrite": [
+          226,
+          -1313
+        ],
+        "blank": [
+          423,
+          -403
+        ],
+        "mean": [
+          2295,
+          -50
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "pulse",
+        1,
+        "standard",
+        "local"
+      ],
+      "boundary": {
+        "parcel": [
+          241,
+          -53
+        ],
+        "switch": [
+          330,
+          -213
+        ],
+        "overwrite": [
+          232,
+          -362
+        ],
+        "blank": [
+          351,
+          -361
+        ],
+        "mean": [
+          500,
+          -1633
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          4,
+          -1
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "pulse",
+        2,
+        "standard",
+        "guarded"
+      ],
+      "boundary": {
+        "parcel": [
+          304,
+          -602
+        ],
+        "switch": [
+          21,
+          0
+        ],
+        "overwrite": [
+          2,
+          -946
+        ],
+        "blank": [
+          48,
+          0
+        ],
+        "mean": [
+          51,
+          0
+        ],
+        "coverage": null,
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "double",
+        "pulse",
+        2,
+        "standard",
+        "local"
+      ],
+      "boundary": {
+        "parcel": [
+          2,
+          -192
+        ],
+        "switch": [
+          21,
+          0
+        ],
+        "overwrite": [
+          200,
+          -182
+        ],
+        "blank": [
+          546,
+          -75
+        ],
+        "mean": [
+          51,
+          0
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "single",
+        "pulse",
+        1,
+        "standard",
+        "guarded"
+      ],
+      "boundary": {
+        "curtain": [
+          210,
+          -856
+        ],
+        "hinge": null,
+        "fuse": [
+          1218,
+          -3666
+        ],
+        "phantom": [
+          186,
+          -1355
+        ],
+        "mean": [
+          2449,
+          -2581
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "pulse",
+        1,
+        "standard",
+        "local"
+      ],
+      "boundary": {
+        "curtain": [
+          62,
+          -1676
+        ],
+        "hinge": [
+          1879,
+          -107
+        ],
+        "fuse": [
+          351,
+          -1796
+        ],
+        "phantom": [
+          693,
+          -938
+        ],
+        "mean": [
+          1043,
+          -4256
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          4,
+          -1
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "pulse",
+        2,
+        "standard",
+        "guarded"
+      ],
+      "boundary": {
+        "curtain": [
+          171,
+          0
+        ],
+        "hinge": [
+          80,
+          0
+        ],
+        "fuse": [
+          648,
+          -1611
+        ],
+        "phantom": [
+          249,
+          0
+        ],
+        "mean": [
+          455,
+          0
+        ],
+        "coverage": null,
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "single",
+        "pulse",
+        2,
+        "standard",
+        "local"
+      ],
+      "boundary": {
+        "curtain": [
+          92,
+          -42
+        ],
+        "hinge": [
+          80,
+          0
+        ],
+        "fuse": [
+          1053,
+          -588
+        ],
+        "phantom": [
+          185,
+          -584
+        ],
+        "mean": [
+          455,
+          0
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "long",
+        "blackout",
+        1,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "dispatch": [
+          7,
+          -84
+        ],
+        "interlock": [
+          303,
+          -362
+        ],
+        "amend": [
+          217,
+          -352
+        ],
+        "unfilled": [
+          198,
+          -195
+        ],
+        "mean": [
+          114,
+          -746
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          0,
+          -1
+        ],
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "long",
+        "blackout",
+        1,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "dispatch": [
+          267,
+          -189
+        ],
+        "interlock": [
+          67,
+          -71
+        ],
+        "amend": [
+          24,
+          -62
+        ],
+        "unfilled": [
+          398,
+          -394
+        ],
+        "mean": [
+          985,
+          -402
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          2,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "long",
+        "blackout",
+        2,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "dispatch": [
+          267,
+          -560
+        ],
+        "interlock": [
+          173,
+          -654
+        ],
+        "amend": [
+          63,
+          -1266
+        ],
+        "unfilled": [
+          529,
+          -421
+        ],
+        "mean": [
+          1642,
+          -2225
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          1,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "long",
+        "blackout",
+        2,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "dispatch": [
+          50033,
+          -14609
+        ],
+        "interlock": [
+          547,
+          -280
+        ],
+        "amend": [
+          40,
+          -1289
+        ],
+        "unfilled": [
+          35861,
+          -27591
+        ],
+        "mean": [
+          3831,
+          -36
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          3,
+          -2
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "blackout",
+        1,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "ticket": [
+          74,
+          -65
+        ],
+        "release": [
+          1702,
+          -1106
+        ],
+        "rewrite": [
+          580,
+          -1567
+        ],
+        "absent": [
+          134,
+          -903
+        ],
+        "mean": [
+          1815,
+          -2416
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          0,
+          -1
+        ],
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "short",
+        "blackout",
+        1,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "ticket": [
+          671,
+          -1478
+        ],
+        "release": [
+          183,
+          -356
+        ],
+        "rewrite": [
+          124,
+          -216
+        ],
+        "absent": [
+          869,
+          -3385
+        ],
+        "mean": [
+          5691,
+          -379
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          2,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "blackout",
+        2,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "ticket": [
+          1428,
+          -721
+        ],
+        "release": [
+          277,
+          -2135
+        ],
+        "rewrite": [
+          965,
+          -2901
+        ],
+        "absent": [
+          3546,
+          -708
+        ],
+        "mean": [
+          2456,
+          -5692
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          1,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "blackout",
+        2,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "ticket": [
+          16423,
+          -45169
+        ],
+        "release": [
+          269,
+          -1566
+        ],
+        "rewrite": [
+          2583,
+          -1283
+        ],
+        "absent": [
+          30002,
+          -29035
+        ],
+        "mean": [
+          174237,
+          -72218
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          3,
+          -2
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "blackout",
+        1,
+        "standard",
+        "guarded"
+      ],
+      "boundary": {
+        "parcel": [
+          161,
+          0
+        ],
+        "switch": [
+          268,
+          -171
+        ],
+        "overwrite": [
+          374,
+          -27
+        ],
+        "blank": [
+          258,
+          0
+        ],
+        "mean": [
+          270,
+          0
+        ],
+        "coverage": null,
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "double",
+        "blackout",
+        1,
+        "standard",
+        "local"
+      ],
+      "boundary": {
+        "parcel": [
+          167,
+          -104
+        ],
+        "switch": [
+          7,
+          -432
+        ],
+        "overwrite": [
+          103,
+          -285
+        ],
+        "blank": [
+          176,
+          -234
+        ],
+        "mean": [
+          109,
+          -161
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          0,
+          -1
+        ],
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "double",
+        "blackout",
+        2,
+        "standard",
+        "guarded"
+      ],
+      "boundary": {
+        "parcel": [
+          9668,
+          -6856
+        ],
+        "switch": [
+          5029,
+          -11759
+        ],
+        "overwrite": [
+          4906,
+          -12220
+        ],
+        "blank": [
+          662,
+          -14624
+        ],
+        "mean": [
+          41295,
+          -24429
+        ],
+        "coverage": null,
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "blackout",
+        2,
+        "standard",
+        "local"
+      ],
+      "boundary": {
+        "parcel": [
+          13693,
+          -2112
+        ],
+        "switch": [
+          320,
+          -639
+        ],
+        "overwrite": [
+          11890,
+          -4483
+        ],
+        "blank": [
+          6570,
+          -8506
+        ],
+        "mean": [
+          62932,
+          -435
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          1,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "blackout",
+        1,
+        "standard",
+        "guarded"
+      ],
+      "boundary": {
+        "curtain": [
+          451,
+          0
+        ],
+        "hinge": [
+          492,
+          -914
+        ],
+        "fuse": [
+          798,
+          -462
+        ],
+        "phantom": [
+          691,
+          0
+        ],
+        "mean": [
+          868,
+          0
+        ],
+        "coverage": null,
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "single",
+        "blackout",
+        1,
+        "standard",
+        "local"
+      ],
+      "boundary": {
+        "curtain": [
+          945,
+          -366
+        ],
+        "hinge": [
+          268,
+          -1138
+        ],
+        "fuse": [
+          971,
+          -263
+        ],
+        "phantom": [
+          1047,
+          -1301
+        ],
+        "mean": [
+          147,
+          0
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "single",
+        "blackout",
+        2,
+        "standard",
+        "guarded"
+      ],
+      "boundary": {
+        "curtain": [
+          10008,
+          -5310
+        ],
+        "hinge": [
+          721,
+          -1932
+        ],
+        "fuse": [
+          15646,
+          -2510
+        ],
+        "phantom": [
+          1069,
+          -8516
+        ],
+        "mean": [
+          54103,
+          -5715
+        ],
+        "coverage": null,
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "blackout",
+        2,
+        "standard",
+        "local"
+      ],
+      "boundary": {
+        "curtain": [
+          12955,
+          -883
+        ],
+        "hinge": [
+          67,
+          -2358
+        ],
+        "fuse": [
+          3787,
+          -158
+        ],
+        "phantom": [
+          3014,
+          -7145
+        ],
+        "mean": [
+          31245,
+          -24340
+        ],
+        "coverage": [
+          1639,
+          1638
+        ],
+        "share": [
+          1,
+          -3
+        ],
+        "loss_upper": [
+          -773,
+          -774
+        ]
+      }
+    }
+  ],
+  "paired": [
+    {
+      "key": [
+        "long",
+        "pulse",
+        1,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "dispatch": [
+          203,
+          -108
+        ],
+        "interlock": [
+          45,
+          -439
+        ],
+        "amend": [
+          387,
+          -15
+        ],
+        "unfilled": [
+          92,
+          -684
+        ],
+        "mean": [
+          1076,
+          -381
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          0,
+          -5
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "long",
+        "pulse",
+        1,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "dispatch": [
+          175,
+          -74
+        ],
+        "interlock": [
+          269,
+          -142
+        ],
+        "amend": [
+          165,
+          -35
+        ],
+        "unfilled": [
+          191,
+          -65
+        ],
+        "mean": [
+          507,
+          -335
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          4,
+          -1
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "long",
+        "pulse",
+        2,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "dispatch": [
+          288,
+          0
+        ],
+        "interlock": [
+          138,
+          0
+        ],
+        "amend": [
+          177,
+          -432
+        ],
+        "unfilled": [
+          60,
+          0
+        ],
+        "mean": [
+          1190,
+          0
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "long",
+        "pulse",
+        2,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "dispatch": [
+          12029,
+          -20292
+        ],
+        "interlock": [
+          84,
+          -335
+        ],
+        "amend": [
+          64,
+          0
+        ],
+        "unfilled": [
+          27302,
+          -4448
+        ],
+        "mean": [
+          290,
+          -1086
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "pulse",
+        1,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "ticket": [
+          883,
+          -483
+        ],
+        "release": [
+          861,
+          -753
+        ],
+        "rewrite": [
+          1292,
+          -836
+        ],
+        "absent": [
+          1206,
+          -1496
+        ],
+        "mean": [
+          4326,
+          -781
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          0,
+          -5
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "pulse",
+        1,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "ticket": [
+          334,
+          -1032
+        ],
+        "release": [
+          638,
+          -536
+        ],
+        "rewrite": [
+          164,
+          -666
+        ],
+        "absent": [
+          1520,
+          -989
+        ],
+        "mean": [
+          325,
+          -2771
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          4,
+          -1
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "pulse",
+        2,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "ticket": [
+          35,
+          0
+        ],
+        "release": [
+          212,
+          0
+        ],
+        "rewrite": [
+          1077,
+          -819
+        ],
+        "absent": [
+          2391,
+          -1588
+        ],
+        "mean": [
+          1244,
+          0
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "short",
+        "pulse",
+        2,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "ticket": [
+          6675,
+          -24080
+        ],
+        "release": [
+          124,
+          -825
+        ],
+        "rewrite": [
+          231,
+          0
+        ],
+        "absent": [
+          15325,
+          -12616
+        ],
+        "mean": [
+          20722,
+          -102544
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "pulse",
+        1,
+        "pooled",
+        "guarded"
+      ],
+      "boundary": {
+        "parcel": [
+          325,
+          -375
+        ],
+        "switch": [
+          2755,
+          -280
+        ],
+        "overwrite": [
+          2099,
+          -810
+        ],
+        "blank": [
+          450,
+          -1301
+        ],
+        "mean": [
+          3382,
+          -653
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "pulse",
+        1,
+        "pooled",
+        "local"
+      ],
+      "boundary": {
+        "parcel": [
+          526,
+          -355
+        ],
+        "switch": [
+          891,
+          -221
+        ],
+        "overwrite": [
+          1112,
+          -58
+        ],
+        "blank": [
+          496,
+          -852
+        ],
+        "mean": [
+          2687,
+          -1381
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "pulse",
+        2,
+        "pooled",
+        "guarded"
+      ],
+      "boundary": {
+        "parcel": [
+          349,
+          -1422
+        ],
+        "switch": [
+          353,
+          -1587
+        ],
+        "overwrite": [
+          1130,
+          -1426
+        ],
+        "blank": [
+          1257,
+          -425
+        ],
+        "mean": [
+          6786,
+          -1219
+        ],
+        "coverage": null,
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "double",
+        "pulse",
+        2,
+        "pooled",
+        "local"
+      ],
+      "boundary": {
+        "parcel": [
+          131,
+          -180
+        ],
+        "switch": [
+          208,
+          -136
+        ],
+        "overwrite": [
+          586,
+          -186
+        ],
+        "blank": [
+          644,
+          -568
+        ],
+        "mean": [
+          493,
+          -428
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          0,
+          -1
+        ],
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "single",
+        "pulse",
+        1,
+        "pooled",
+        "guarded"
+      ],
+      "boundary": {
+        "curtain": [
+          38,
+          -2194
+        ],
+        "hinge": null,
+        "fuse": [
+          2831,
+          -6680
+        ],
+        "phantom": [
+          3588,
+          -1038
+        ],
+        "mean": [
+          514,
+          -9363
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "pulse",
+        1,
+        "pooled",
+        "local"
+      ],
+      "boundary": {
+        "curtain": [
+          1077,
+          -2167
+        ],
+        "hinge": [
+          648,
+          -3328
+        ],
+        "fuse": [
+          3946,
+          -336
+        ],
+        "phantom": [
+          3424,
+          -1841
+        ],
+        "mean": [
+          1784,
+          -8325
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "pulse",
+        2,
+        "pooled",
+        "guarded"
+      ],
+      "boundary": {
+        "curtain": [
+          622,
+          -1756
+        ],
+        "hinge": [
+          732,
+          -4312
+        ],
+        "fuse": [
+          3355,
+          -4237
+        ],
+        "phantom": [
+          358,
+          -2268
+        ],
+        "mean": [
+          6667,
+          -9708
+        ],
+        "coverage": null,
+        "share": null,
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "single",
+        "pulse",
+        2,
+        "pooled",
+        "local"
+      ],
+      "boundary": {
+        "curtain": [
+          340,
+          -83
+        ],
+        "hinge": [
+          338,
+          -1071
+        ],
+        "fuse": [
+          1131,
+          -2158
+        ],
+        "phantom": [
+          917,
+          -369
+        ],
+        "mean": [
+          1053,
+          -1047
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          0,
+          -1
+        ],
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "long",
+        "blackout",
+        1,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "dispatch": [
+          21,
+          -38
+        ],
+        "interlock": [
+          110,
+          -235
+        ],
+        "amend": [
+          211,
+          -57
+        ],
+        "unfilled": [
+          61,
+          -111
+        ],
+        "mean": [
+          349,
+          -78
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          0,
+          -1
+        ],
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "long",
+        "blackout",
+        1,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "dispatch": [
+          152,
+          -68
+        ],
+        "interlock": [
+          59,
+          -10
+        ],
+        "amend": [
+          47,
+          -21
+        ],
+        "unfilled": [
+          384,
+          -9
+        ],
+        "mean": [
+          47,
+          -647
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          2,
+          -3
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "long",
+        "blackout",
+        2,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "dispatch": [
+          187,
+          -242
+        ],
+        "interlock": [
+          289,
+          -130
+        ],
+        "amend": [
+          57,
+          -552
+        ],
+        "unfilled": [
+          159,
+          -293
+        ],
+        "mean": [
+          1094,
+          -844
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "long",
+        "blackout",
+        2,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "dispatch": [
+          165,
+          -264
+        ],
+        "interlock": [
+          303,
+          -116
+        ],
+        "amend": [
+          412,
+          -197
+        ],
+        "unfilled": [
+          17433,
+          -14317
+        ],
+        "mean": [
+          250,
+          -1688
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          0,
+          -5
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "blackout",
+        1,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "ticket": [
+          101,
+          -9
+        ],
+        "release": [
+          154,
+          -1256
+        ],
+        "rewrite": [
+          716,
+          -379
+        ],
+        "absent": [
+          328,
+          -175
+        ],
+        "mean": [
+          148,
+          -2031
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          0,
+          -1
+        ],
+        "loss_upper": null
+      }
+    },
+    {
+      "key": [
+        "short",
+        "blackout",
+        1,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "ticket": [
+          166,
+          -973
+        ],
+        "release": [
+          155,
+          -100
+        ],
+        "rewrite": [
+          208,
+          -60
+        ],
+        "absent": [
+          1707,
+          -378
+        ],
+        "mean": [
+          271,
+          -2825
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          2,
+          -3
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "blackout",
+        2,
+        "targeted",
+        "guarded"
+      ],
+      "boundary": {
+        "ticket": [
+          900,
+          -239
+        ],
+        "release": [
+          714,
+          -541
+        ],
+        "rewrite": [
+          380,
+          -1516
+        ],
+        "absent": [
+          2073,
+          -76
+        ],
+        "mean": [
+          399,
+          -3490
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "short",
+        "blackout",
+        2,
+        "targeted",
+        "local"
+      ],
+      "boundary": {
+        "ticket": [
+          28700,
+          -2055
+        ],
+        "release": [
+          779,
+          -170
+        ],
+        "rewrite": [
+          1813,
+          -83
+        ],
+        "absent": [
+          9773,
+          -19804
+        ],
+        "mean": [
+          70792,
+          -52474
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          0,
+          -5
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "blackout",
+        1,
+        "pooled",
+        "guarded"
+      ],
+      "boundary": {
+        "parcel": [
+          460,
+          -366
+        ],
+        "switch": [
+          525,
+          -1073
+        ],
+        "overwrite": [
+          74,
+          -777
+        ],
+        "blank": [
+          303,
+          -1325
+        ],
+        "mean": [
+          228,
+          -3930
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "blackout",
+        1,
+        "pooled",
+        "local"
+      ],
+      "boundary": {
+        "parcel": [
+          177,
+          -649
+        ],
+        "switch": [
+          221,
+          -876
+        ],
+        "overwrite": [
+          703,
+          -136
+        ],
+        "blank": [
+          895,
+          -453
+        ],
+        "mean": [
+          1416,
+          -2619
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          3,
+          -1
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "blackout",
+        2,
+        "pooled",
+        "guarded"
+      ],
+      "boundary": {
+        "parcel": [
+          5212,
+          -26078
+        ],
+        "switch": [
+          17801,
+          -13832
+        ],
+        "overwrite": [
+          9108,
+          -22482
+        ],
+        "blank": [
+          2088,
+          -26833
+        ],
+        "mean": [
+          85284,
+          -38150
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          4,
+          -1
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "double",
+        "blackout",
+        2,
+        "pooled",
+        "local"
+      ],
+      "boundary": {
+        "parcel": [
+          6072,
+          -25529
+        ],
+        "switch": [
+          7043,
+          -25181
+        ],
+        "overwrite": [
+          19012,
+          -13742
+        ],
+        "blank": [
+          6649,
+          -23484
+        ],
+        "mean": [
+          123587,
+          -3125
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -3
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "blackout",
+        1,
+        "pooled",
+        "guarded"
+      ],
+      "boundary": {
+        "curtain": [
+          65,
+          -2090
+        ],
+        "hinge": [
+          4812,
+          -1702
+        ],
+        "fuse": [
+          2274,
+          -1040
+        ],
+        "phantom": [
+          2953,
+          -285
+        ],
+        "mean": [
+          2440,
+          -7858
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          1,
+          -4
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "blackout",
+        1,
+        "pooled",
+        "local"
+      ],
+      "boundary": {
+        "curtain": [
+          527,
+          -2297
+        ],
+        "hinge": [
+          3083,
+          -800
+        ],
+        "fuse": [
+          1906,
+          -1408
+        ],
+        "phantom": [
+          1175,
+          -4289
+        ],
+        "mean": [
+          6645,
+          -3232
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          3,
+          -1
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "blackout",
+        2,
+        "pooled",
+        "guarded"
+      ],
+      "boundary": {
+        "curtain": [
+          2851,
+          -15
+        ],
+        "hinge": [
+          12551,
+          -16113
+        ],
+        "fuse": [
+          14973,
+          -13464
+        ],
+        "phantom": [
+          11118,
+          -7989
+        ],
+        "mean": [
+          851,
+          -102774
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          4,
+          -1
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    },
+    {
+      "key": [
+        "single",
+        "blackout",
+        2,
+        "pooled",
+        "local"
+      ],
+      "boundary": {
+        "curtain": [
+          5750,
+          -21811
+        ],
+        "hinge": [
+          1411,
+          -3452
+        ],
+        "fuse": [
+          26729,
+          -5965
+        ],
+        "phantom": [
+          5661,
+          -14680
+        ],
+        "mean": [
+          66670,
+          -44343
+        ],
+        "coverage": [
+          6554,
+          6553
+        ],
+        "share": [
+          0,
+          -5
+        ],
+        "loss_upper": [
+          -3184,
+          -3185
+        ]
+      }
+    }
+  ]
+}

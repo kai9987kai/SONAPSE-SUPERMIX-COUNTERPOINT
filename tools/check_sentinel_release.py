@@ -207,6 +207,27 @@ def check_followup():
                     for row in group.values()),"incomplete bound calculation")
     from tools.pooled_certificates import audit as verify_upper_bounds
     require(read(reports/"certificates.json")==verify_upper_bounds(),"conditional certificates differ")
+    from tools.pooled_sensitivity import audit as verify_sensitivity
+    sensitivity = read(reports/"sensitivity.json")
+    require(sensitivity==verify_sensitivity(),"installation sensitivity changed")
+    restored = read(reports/"reorientation.json")
+    pin(reports/"sensitivity.json",restored["source"])
+    pin(ROOT/"tools/pooled_reorientation.py",restored["checker"])
+    for name in ("main","paired"):
+        require(len(restored[name])==len(sensitivity[name]["comparisons"])==32,"sensitivity coverage")
+        for col,r in zip(restored[name],sensitivity[name]["comparisons"],strict=True):
+            require(col["key"]==[r[k] for k in ("suite","panel","budget","buyer","peer")],
+                    "boundary comparison")
+            expected = {**r["minimum_changes"],"mean":r["nonpositive_mean"]}
+            require(set(col["boundary"])==set(expected),"sensitivity components")
+            for key,n in expected.items():
+                if n:
+                    limit = {"share":-1,"coverage":(sensitivity[name]["seeds"]-1)//10,
+                             "loss_upper":-sensitivity[name]["loss_limit"]-1}.get(key,0)
+                    before,after = col["boundary"][key]
+                    require(before>limit>=after,"installation boundary")
+                else:
+                    require(col["boundary"][key] is None,"unexpected installation change")
     field = report("field","pooled_field")
     pin(ROOT/"prepared_pooled.py",field["reader"])
     pin(ROOT/"tools/audit_pooled.py",field["audit"])

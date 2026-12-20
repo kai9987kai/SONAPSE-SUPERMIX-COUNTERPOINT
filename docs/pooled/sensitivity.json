@@ -1,0 +1,2006 @@
+{
+  "format": "counterpoint.placement.sensitivity.v1",
+  "checker": "645bd266e8f79c4af84b57d395829700ce62de26869b95484cc5e8f2302d0420",
+  "main": {
+    "seeds": 16384,
+    "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+    "placements": "d5c990609df1854035a2b50157d68828b82834a3d8502ae26177a8628ed975a5",
+    "loss_limit": 773,
+    "comparisons": [
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "dispatch": 510500,
+          "interlock": 417949,
+          "amend": 336563,
+          "unfilled": 891662,
+          "coverage": 1832,
+          "share": 432,
+          "loss_upper": -280,
+          "mean": 2156674
+        },
+        "minimum_changes": {
+          "dispatch": 514,
+          "interlock": 369,
+          "amend": 233,
+          "unfilled": 478,
+          "coverage": 194,
+          "share": 87,
+          "loss_upper": 494
+        },
+        "first_failure": 87,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 521
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "dispatch": 644491,
+          "interlock": 2107180,
+          "amend": 1237213,
+          "unfilled": 1584449,
+          "coverage": 3837,
+          "share": 2437,
+          "loss_upper": -280,
+          "mean": 5573333
+        },
+        "minimum_changes": {
+          "dispatch": 742,
+          "interlock": 2484,
+          "amend": 2326,
+          "unfilled": 1375,
+          "coverage": 2199,
+          "share": 488,
+          "loss_upper": 494
+        },
+        "first_failure": 488,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 2407
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "dispatch": 1226172,
+          "interlock": 582405,
+          "amend": 191213,
+          "unfilled": 2435482,
+          "coverage": 1761,
+          "share": 1761,
+          "loss_upper": 0,
+          "mean": 4435272
+        },
+        "minimum_changes": {
+          "dispatch": 1761,
+          "interlock": 1761,
+          "amend": 144,
+          "unfilled": 1524,
+          "coverage": 123,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 123,
+        "first_criteria": [
+          "coverage"
+        ],
+        "nonpositive_mean": 1761
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "dispatch": 134674530,
+          "interlock": 136234673,
+          "amend": 137705611,
+          "unfilled": 131218301,
+          "coverage": 3619,
+          "share": 1279,
+          "loss_upper": -468,
+          "mean": 539833115
+        },
+        "minimum_changes": {
+          "dispatch": 2079,
+          "interlock": 2867,
+          "amend": 3619,
+          "unfilled": 2056,
+          "coverage": 1981,
+          "share": 256,
+          "loss_upper": 306
+        },
+        "first_failure": 256,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 2281
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "ticket": 1728768,
+          "release": 1490432,
+          "rewrite": 980772,
+          "absent": 3336204,
+          "coverage": 1832,
+          "share": 432,
+          "loss_upper": -280,
+          "mean": 7536176
+        },
+        "minimum_changes": {
+          "ticket": 493,
+          "release": 401,
+          "rewrite": 227,
+          "absent": 430,
+          "coverage": 194,
+          "share": 87,
+          "loss_upper": 494
+        },
+        "first_failure": 87,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 521
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "ticket": 1743051,
+          "release": 8393269,
+          "rewrite": 4503525,
+          "absent": 4791783,
+          "coverage": 3837,
+          "share": 2437,
+          "loss_upper": -280,
+          "mean": 19431628
+        },
+        "minimum_changes": {
+          "ticket": 498,
+          "release": 2515,
+          "rewrite": 2316,
+          "absent": 706,
+          "coverage": 2199,
+          "share": 488,
+          "loss_upper": 494
+        },
+        "first_failure": 488,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 2334
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "ticket": 5007238,
+          "release": 2472603,
+          "rewrite": 439737,
+          "absent": 11045560,
+          "coverage": 1761,
+          "share": 1761,
+          "loss_upper": 0,
+          "mean": 18965138
+        },
+        "minimum_changes": {
+          "ticket": 1761,
+          "release": 1761,
+          "rewrite": 114,
+          "absent": 1368,
+          "coverage": 123,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 114,
+        "first_criteria": [
+          "rewrite"
+        ],
+        "nonpositive_mean": 1761
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "ticket": 127020518,
+          "release": 133672609,
+          "rewrite": 140460736,
+          "absent": 109042766,
+          "coverage": 3619,
+          "share": 1279,
+          "loss_upper": -468,
+          "mean": 510196629
+        },
+        "minimum_changes": {
+          "ticket": 2037,
+          "release": 2424,
+          "rewrite": 3619,
+          "absent": 1884,
+          "coverage": 1981,
+          "share": 256,
+          "loss_upper": 306
+        },
+        "first_failure": 256,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 2046
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "guarded",
+        "installed": {
+          "parcel": 817683,
+          "switch": -244651,
+          "overwrite": 464589,
+          "blank": 1495428,
+          "coverage": 3146,
+          "share": 756,
+          "loss_upper": -478,
+          "mean": 2533049
+        },
+        "minimum_changes": {
+          "parcel": 1381,
+          "switch": 0,
+          "overwrite": 265,
+          "blank": 1620,
+          "coverage": 1508,
+          "share": 152,
+          "loss_upper": 296
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "switch"
+        ],
+        "nonpositive_mean": 569
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "local",
+        "installed": {
+          "parcel": 586054,
+          "switch": 1566105,
+          "overwrite": 1328259,
+          "blank": 1237174,
+          "coverage": 3689,
+          "share": 1679,
+          "loss_upper": -402,
+          "mean": 4717592
+        },
+        "minimum_changes": {
+          "parcel": 793,
+          "switch": 1817,
+          "overwrite": 1448,
+          "blank": 1419,
+          "coverage": 2051,
+          "share": 336,
+          "loss_upper": 372
+        },
+        "first_failure": 336,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1595
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "guarded",
+        "installed": {
+          "parcel": 85042,
+          "switch": 84994,
+          "overwrite": 116830,
+          "blank": 87456,
+          "coverage": 178,
+          "share": 178,
+          "loss_upper": 0,
+          "mean": 374322
+        },
+        "minimum_changes": {
+          "parcel": 92,
+          "switch": 178,
+          "overwrite": 92,
+          "blank": 178,
+          "coverage": 0,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "coverage"
+        ],
+        "nonpositive_mean": 178
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "local",
+        "installed": {
+          "parcel": 33980021,
+          "switch": 34909531,
+          "overwrite": 36312247,
+          "blank": 33254457,
+          "coverage": 4990,
+          "share": 4990,
+          "loss_upper": 0,
+          "mean": 138456256
+        },
+        "minimum_changes": {
+          "parcel": 4759,
+          "switch": 4990,
+          "overwrite": 4902,
+          "blank": 4815,
+          "coverage": 3352,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 3352,
+        "first_criteria": [
+          "coverage"
+        ],
+        "nonpositive_mean": 4990
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "guarded",
+        "installed": {
+          "curtain": 2204163,
+          "hinge": -1287752,
+          "fuse": 1092324,
+          "phantom": 4116170,
+          "coverage": 3146,
+          "share": 756,
+          "loss_upper": -478,
+          "mean": 6124905
+        },
+        "minimum_changes": {
+          "curtain": 1658,
+          "hinge": 0,
+          "fuse": 188,
+          "phantom": 1679,
+          "coverage": 1508,
+          "share": 152,
+          "loss_upper": 296
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "hinge"
+        ],
+        "nonpositive_mean": 672
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "local",
+        "installed": {
+          "curtain": 448750,
+          "hinge": 5683889,
+          "fuse": 4803750,
+          "phantom": 508491,
+          "coverage": 3689,
+          "share": 1679,
+          "loss_upper": -402,
+          "mean": 11444880
+        },
+        "minimum_changes": {
+          "curtain": 257,
+          "hinge": 2011,
+          "fuse": 1606,
+          "phantom": 205,
+          "coverage": 2051,
+          "share": 336,
+          "loss_upper": 372
+        },
+        "first_failure": 205,
+        "first_criteria": [
+          "phantom"
+        ],
+        "nonpositive_mean": 1676
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "guarded",
+        "installed": {
+          "curtain": 190110,
+          "hinge": 212020,
+          "fuse": 335238,
+          "phantom": 78346,
+          "coverage": 178,
+          "share": 178,
+          "loss_upper": 0,
+          "mean": 815714
+        },
+        "minimum_changes": {
+          "curtain": 178,
+          "hinge": 178,
+          "fuse": 91,
+          "phantom": 178,
+          "coverage": 0,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "coverage"
+        ],
+        "nonpositive_mean": 178
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "local",
+        "installed": {
+          "curtain": 30460340,
+          "hinge": 35506250,
+          "fuse": 41441965,
+          "phantom": 22896354,
+          "coverage": 4990,
+          "share": 4990,
+          "loss_upper": 0,
+          "mean": 130304909
+        },
+        "minimum_changes": {
+          "curtain": 3292,
+          "hinge": 4990,
+          "fuse": 4902,
+          "phantom": 4010,
+          "coverage": 3352,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 3292,
+        "first_criteria": [
+          "curtain"
+        ],
+        "nonpositive_mean": 4990
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "dispatch": 659653,
+          "interlock": 956296,
+          "amend": 344462,
+          "unfilled": 1844763,
+          "coverage": 2992,
+          "share": 2367,
+          "loss_upper": -125,
+          "mean": 3805174
+        },
+        "minimum_changes": {
+          "dispatch": 2649,
+          "interlock": 1102,
+          "amend": 606,
+          "unfilled": 2716,
+          "coverage": 1354,
+          "share": 1219,
+          "loss_upper": null
+        },
+        "first_failure": 606,
+        "first_criteria": [
+          "amend"
+        ],
+        "nonpositive_mean": 2692
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "dispatch": 422554,
+          "interlock": 1575355,
+          "amend": 806032,
+          "unfilled": 1342202,
+          "coverage": 3902,
+          "share": 712,
+          "loss_upper": -638,
+          "mean": 4146143
+        },
+        "minimum_changes": {
+          "dispatch": 871,
+          "interlock": 2089,
+          "amend": 2138,
+          "unfilled": 1198,
+          "coverage": 2264,
+          "share": 143,
+          "loss_upper": 136
+        },
+        "first_failure": 136,
+        "first_criteria": [
+          "loss_upper"
+        ],
+        "nonpositive_mean": 2193
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "dispatch": 24077435,
+          "interlock": 24252982,
+          "amend": 24352383,
+          "unfilled": 24066809,
+          "coverage": 2329,
+          "share": 1219,
+          "loss_upper": -222,
+          "mean": 96749609
+        },
+        "minimum_changes": {
+          "dispatch": 1002,
+          "interlock": 1146,
+          "amend": 977,
+          "unfilled": 954,
+          "coverage": 691,
+          "share": 248,
+          "loss_upper": 552
+        },
+        "first_failure": 248,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1040
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "dispatch": 129838986,
+          "interlock": 130890265,
+          "amend": 131639359,
+          "unfilled": 128172173,
+          "coverage": 3863,
+          "share": 903,
+          "loss_upper": -592,
+          "mean": 520540783
+        },
+        "minimum_changes": {
+          "dispatch": 1987,
+          "interlock": 2782,
+          "amend": 2826,
+          "unfilled": 1974,
+          "coverage": 2225,
+          "share": 181,
+          "loss_upper": 182
+        },
+        "first_failure": 181,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 2280
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "ticket": 3042146,
+          "release": 4070164,
+          "rewrite": 1400424,
+          "absent": 8237915,
+          "coverage": 2992,
+          "share": 2367,
+          "loss_upper": -125,
+          "mean": 16750649
+        },
+        "minimum_changes": {
+          "ticket": 2666,
+          "release": 1164,
+          "rewrite": 653,
+          "absent": 2642,
+          "coverage": 1354,
+          "share": 1219,
+          "loss_upper": null
+        },
+        "first_failure": 653,
+        "first_criteria": [
+          "rewrite"
+        ],
+        "nonpositive_mean": 2715
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "ticket": 1432145,
+          "release": 6504580,
+          "rewrite": 3103021,
+          "absent": 5045758,
+          "coverage": 3902,
+          "share": 712,
+          "loss_upper": -638,
+          "mean": 16085504
+        },
+        "minimum_changes": {
+          "ticket": 633,
+          "release": 2061,
+          "rewrite": 2088,
+          "absent": 986,
+          "coverage": 2264,
+          "share": 143,
+          "loss_upper": 136
+        },
+        "first_failure": 136,
+        "first_criteria": [
+          "loss_upper"
+        ],
+        "nonpositive_mean": 2218
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "ticket": 25210270,
+          "release": 26211816,
+          "rewrite": 26419880,
+          "absent": 24205518,
+          "coverage": 2329,
+          "share": 1219,
+          "loss_upper": -222,
+          "mean": 102047484
+        },
+        "minimum_changes": {
+          "ticket": 972,
+          "release": 1209,
+          "rewrite": 978,
+          "absent": 696,
+          "coverage": 691,
+          "share": 248,
+          "loss_upper": 552
+        },
+        "first_failure": 248,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1097
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "ticket": 126459954,
+          "release": 131123903,
+          "rewrite": 134474835,
+          "absent": 117188831,
+          "coverage": 3863,
+          "share": 903,
+          "loss_upper": -592,
+          "mean": 509247523
+        },
+        "minimum_changes": {
+          "ticket": 1961,
+          "release": 2747,
+          "rewrite": 2858,
+          "absent": 1812,
+          "coverage": 2225,
+          "share": 181,
+          "loss_upper": 182
+        },
+        "first_failure": 181,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1976
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "guarded",
+        "installed": {
+          "parcel": 234832,
+          "switch": 115286,
+          "overwrite": 82978,
+          "blank": 391024,
+          "coverage": 762,
+          "share": 762,
+          "loss_upper": 0,
+          "mean": 824120
+        },
+        "minimum_changes": {
+          "parcel": 762,
+          "switch": 263,
+          "overwrite": 205,
+          "blank": 762,
+          "coverage": 0,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "coverage"
+        ],
+        "nonpositive_mean": 762
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "local",
+        "installed": {
+          "parcel": 461289,
+          "switch": 1363480,
+          "overwrite": 1194160,
+          "blank": 1237888,
+          "coverage": 2930,
+          "share": 2035,
+          "loss_upper": -179,
+          "mean": 4256817
+        },
+        "minimum_changes": {
+          "parcel": 1334,
+          "switch": 2295,
+          "overwrite": 2279,
+          "blank": 1709,
+          "coverage": 1292,
+          "share": 518,
+          "loss_upper": null
+        },
+        "first_failure": 518,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 2739
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "guarded",
+        "installed": {
+          "parcel": 3562328,
+          "switch": 3765541,
+          "overwrite": 3344476,
+          "blank": 3302438,
+          "coverage": 1511,
+          "share": 401,
+          "loss_upper": -222,
+          "mean": 13974783
+        },
+        "minimum_changes": {
+          "parcel": 216,
+          "switch": 225,
+          "overwrite": 196,
+          "blank": 217,
+          "coverage": 0,
+          "share": 81,
+          "loss_upper": 552
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "coverage"
+        ],
+        "nonpositive_mean": 213
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "local",
+        "installed": {
+          "parcel": 29452698,
+          "switch": 30688832,
+          "overwrite": 30754378,
+          "blank": 28199409,
+          "coverage": 3009,
+          "share": 1899,
+          "loss_upper": -222,
+          "mean": 119095317
+        },
+        "minimum_changes": {
+          "parcel": 1837,
+          "switch": 2024,
+          "overwrite": 1859,
+          "blank": 1844,
+          "coverage": 1371,
+          "share": 418,
+          "loss_upper": 552
+        },
+        "first_failure": 418,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1856
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "guarded",
+        "installed": {
+          "curtain": 728022,
+          "hinge": 315436,
+          "fuse": 180978,
+          "phantom": 831950,
+          "coverage": 762,
+          "share": 762,
+          "loss_upper": 0,
+          "mean": 2056386
+        },
+        "minimum_changes": {
+          "curtain": 762,
+          "hinge": 225,
+          "fuse": 144,
+          "phantom": 762,
+          "coverage": 0,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "coverage"
+        ],
+        "nonpositive_mean": 762
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "standard",
+        "peer": "local",
+        "installed": {
+          "curtain": 223815,
+          "hinge": 4986971,
+          "fuse": 4381005,
+          "phantom": 878401,
+          "coverage": 2930,
+          "share": 2930,
+          "loss_upper": 0,
+          "mean": 10470192
+        },
+        "minimum_changes": {
+          "curtain": 171,
+          "hinge": 2288,
+          "fuse": 2263,
+          "phantom": 274,
+          "coverage": 1292,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 171,
+        "first_criteria": [
+          "curtain"
+        ],
+        "nonpositive_mean": 2930
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "guarded",
+        "installed": {
+          "curtain": 3456558,
+          "hinge": 3860597,
+          "fuse": 2339614,
+          "phantom": 2061844,
+          "coverage": 1511,
+          "share": 401,
+          "loss_upper": -222,
+          "mean": 11718613
+        },
+        "minimum_changes": {
+          "curtain": 226,
+          "hinge": 233,
+          "fuse": 129,
+          "phantom": 216,
+          "coverage": 0,
+          "share": 81,
+          "loss_upper": 552
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "coverage"
+        ],
+        "nonpositive_mean": 196
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "standard",
+        "peer": "local",
+        "installed": {
+          "curtain": 25297709,
+          "hinge": 31023533,
+          "fuse": 31596720,
+          "phantom": 18215352,
+          "coverage": 3009,
+          "share": 1899,
+          "loss_upper": -222,
+          "mean": 106133314
+        },
+        "minimum_changes": {
+          "curtain": 1764,
+          "hinge": 2221,
+          "fuse": 1916,
+          "phantom": 1704,
+          "coverage": 1371,
+          "share": 418,
+          "loss_upper": 552
+        },
+        "first_failure": 418,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1852
+      }
+    ]
+  },
+  "paired": {
+    "seeds": 65536,
+    "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+    "placements": "e562898d7247be8d3a42eff0a4566714dc851857ef3cef9ecd23ea0dde7a18f2",
+    "loss_limit": 3184,
+    "comparisons": [
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "dispatch": 985653,
+          "interlock": 834694,
+          "amend": 602442,
+          "unfilled": 1666377,
+          "coverage": 7040,
+          "share": 1460,
+          "loss_upper": -1116,
+          "mean": 4089166
+        },
+        "minimum_changes": {
+          "dispatch": 1943,
+          "interlock": 1405,
+          "amend": 918,
+          "unfilled": 1757,
+          "coverage": 487,
+          "share": 293,
+          "loss_upper": 2069
+        },
+        "first_failure": 293,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1915
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "dispatch": 1364329,
+          "interlock": 4248943,
+          "amend": 2318251,
+          "unfilled": 2840013,
+          "coverage": 14929,
+          "share": 9349,
+          "loss_upper": -1116,
+          "mean": 10771536
+        },
+        "minimum_changes": {
+          "dispatch": 3270,
+          "interlock": 9667,
+          "amend": 9147,
+          "unfilled": 4178,
+          "coverage": 8376,
+          "share": 1870,
+          "loss_upper": 2069
+        },
+        "first_failure": 1870,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 9275
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "dispatch": 2587602,
+          "interlock": 1263820,
+          "amend": 228552,
+          "unfilled": 4926556,
+          "coverage": 7315,
+          "share": 7315,
+          "loss_upper": 0,
+          "mean": 9006530
+        },
+        "minimum_changes": {
+          "dispatch": 7315,
+          "interlock": 7315,
+          "amend": 376,
+          "unfilled": 7315,
+          "coverage": 762,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 376,
+        "first_criteria": [
+          "amend"
+        ],
+        "nonpositive_mean": 7315
+      },
+      {
+        "suite": "long",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "dispatch": 264160004,
+          "interlock": 267029000,
+          "amend": 269818796,
+          "unfilled": 257882514,
+          "coverage": 14111,
+          "share": 4046,
+          "loss_upper": -2013,
+          "mean": 1058890314
+        },
+        "minimum_changes": {
+          "dispatch": 8152,
+          "interlock": 10785,
+          "amend": 14111,
+          "unfilled": 8075,
+          "coverage": 7558,
+          "share": 810,
+          "loss_upper": 1172
+        },
+        "first_failure": 810,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 8649
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "ticket": 3283089,
+          "release": 2815357,
+          "rewrite": 1905364,
+          "absent": 5863397,
+          "coverage": 7040,
+          "share": 1460,
+          "loss_upper": -1116,
+          "mean": 13867207
+        },
+        "minimum_changes": {
+          "ticket": 1837,
+          "release": 1433,
+          "rewrite": 891,
+          "absent": 1511,
+          "coverage": 487,
+          "share": 293,
+          "loss_upper": 2069
+        },
+        "first_failure": 293,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1883
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "ticket": 3636334,
+          "release": 16510004,
+          "rewrite": 9045445,
+          "absent": 8646598,
+          "coverage": 14929,
+          "share": 9349,
+          "loss_upper": -1116,
+          "mean": 37838381
+        },
+        "minimum_changes": {
+          "ticket": 2096,
+          "release": 9755,
+          "rewrite": 9081,
+          "absent": 2596,
+          "coverage": 8376,
+          "share": 1870,
+          "loss_upper": 2069
+        },
+        "first_failure": 1870,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 9027
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "ticket": 10757792,
+          "release": 5016450,
+          "rewrite": 459909,
+          "absent": 23562050,
+          "coverage": 7315,
+          "share": 7315,
+          "loss_upper": 0,
+          "mean": 39796201
+        },
+        "minimum_changes": {
+          "ticket": 7315,
+          "release": 7315,
+          "rewrite": 243,
+          "absent": 5922,
+          "coverage": 762,
+          "share": null,
+          "loss_upper": null
+        },
+        "first_failure": 243,
+        "first_criteria": [
+          "rewrite"
+        ],
+        "nonpositive_mean": 7315
+      },
+      {
+        "suite": "short",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "ticket": 247937793,
+          "release": 262263961,
+          "rewrite": 274971317,
+          "absent": 214250055,
+          "coverage": 14111,
+          "share": 4046,
+          "loss_upper": -2013,
+          "mean": 999423126
+        },
+        "minimum_changes": {
+          "ticket": 7955,
+          "release": 9270,
+          "rewrite": 14111,
+          "absent": 7387,
+          "coverage": 7558,
+          "share": 810,
+          "loss_upper": 1172
+        },
+        "first_failure": 810,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 8011
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "installed": {
+          "parcel": 8137543,
+          "switch": 121120,
+          "overwrite": 5754593,
+          "blank": 13739257,
+          "coverage": 14736,
+          "share": 1561,
+          "loss_upper": -2635,
+          "mean": 27752513
+        },
+        "minimum_changes": {
+          "parcel": 6609,
+          "switch": 40,
+          "overwrite": 1814,
+          "blank": 6895,
+          "coverage": 8183,
+          "share": 313,
+          "loss_upper": 550
+        },
+        "first_failure": 40,
+        "first_criteria": [
+          "switch"
+        ],
+        "nonpositive_mean": 3245
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "local",
+        "installed": {
+          "parcel": 5804050,
+          "switch": 13656542,
+          "overwrite": 12551842,
+          "blank": 10319259,
+          "coverage": 16841,
+          "share": 5226,
+          "loss_upper": -2323,
+          "mean": 42331693
+        },
+        "minimum_changes": {
+          "parcel": 3484,
+          "switch": 8059,
+          "overwrite": 6531,
+          "blank": 5360,
+          "coverage": 10288,
+          "share": 1046,
+          "loss_upper": 862
+        },
+        "first_failure": 862,
+        "first_criteria": [
+          "loss_upper"
+        ],
+        "nonpositive_mean": 6862
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "installed": {
+          "parcel": 614886,
+          "switch": 462073,
+          "overwrite": 687370,
+          "blank": 627947,
+          "coverage": 917,
+          "share": -98,
+          "loss_upper": -203,
+          "mean": 2392276
+        },
+        "minimum_changes": {
+          "parcel": 348,
+          "switch": 239,
+          "overwrite": 269,
+          "blank": 362,
+          "coverage": 0,
+          "share": 0,
+          "loss_upper": null
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "coverage",
+          "share"
+        ],
+        "nonpositive_mean": 299
+      },
+      {
+        "suite": "double",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "local",
+        "installed": {
+          "parcel": 265838181,
+          "switch": 273969471,
+          "overwrite": 284885282,
+          "blank": 261116252,
+          "coverage": 20221,
+          "share": 20071,
+          "loss_upper": -30,
+          "mean": 1085809186
+        },
+        "minimum_changes": {
+          "parcel": 19201,
+          "switch": 19660,
+          "overwrite": 19642,
+          "blank": 19436,
+          "coverage": 13668,
+          "share": 19835,
+          "loss_upper": null
+        },
+        "first_failure": 13668,
+        "first_criteria": [
+          "coverage"
+        ],
+        "nonpositive_mean": 19627
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "installed": {
+          "curtain": 23251216,
+          "hinge": -7587175,
+          "fuse": 14669747,
+          "phantom": 29794826,
+          "coverage": 14736,
+          "share": 1561,
+          "loss_upper": -2635,
+          "mean": 60128614
+        },
+        "minimum_changes": {
+          "curtain": 8303,
+          "hinge": 0,
+          "fuse": 1395,
+          "phantom": 6198,
+          "coverage": 8183,
+          "share": 313,
+          "loss_upper": 550
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "hinge"
+        ],
+        "nonpositive_mean": 3185
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "local",
+        "installed": {
+          "curtain": 7623882,
+          "hinge": 47643759,
+          "fuse": 43777756,
+          "phantom": 1885734,
+          "coverage": 16841,
+          "share": 5226,
+          "loss_upper": -2323,
+          "mean": 100931131
+        },
+        "minimum_changes": {
+          "curtain": 2326,
+          "hinge": 8451,
+          "fuse": 6853,
+          "phantom": 347,
+          "coverage": 10288,
+          "share": 1046,
+          "loss_upper": 862
+        },
+        "first_failure": 347,
+        "first_criteria": [
+          "phantom"
+        ],
+        "nonpositive_mean": 7241
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "installed": {
+          "curtain": 1424836,
+          "hinge": 1049884,
+          "fuse": 1885091,
+          "phantom": 690356,
+          "coverage": 917,
+          "share": -98,
+          "loss_upper": -203,
+          "mean": 5050167
+        },
+        "minimum_changes": {
+          "curtain": 468,
+          "hinge": 209,
+          "fuse": 248,
+          "phantom": 214,
+          "coverage": 0,
+          "share": 0,
+          "loss_upper": null
+        },
+        "first_failure": 0,
+        "first_criteria": [
+          "coverage",
+          "share"
+        ],
+        "nonpositive_mean": 309
+      },
+      {
+        "suite": "single",
+        "panel": "pulse",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "local",
+        "installed": {
+          "curtain": 235604342,
+          "hinge": 278107636,
+          "fuse": 325938619,
+          "phantom": 178174261,
+          "coverage": 20221,
+          "share": 20071,
+          "loss_upper": -30,
+          "mean": 1017824858
+        },
+        "minimum_changes": {
+          "curtain": 11779,
+          "hinge": 19692,
+          "fuse": 19640,
+          "phantom": 16493,
+          "coverage": 13668,
+          "share": 19835,
+          "loss_upper": null
+        },
+        "first_failure": 11779,
+        "first_criteria": [
+          "curtain"
+        ],
+        "nonpositive_mean": 19657
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "dispatch": 1582361,
+          "interlock": 2004019,
+          "amend": 673159,
+          "unfilled": 3436272,
+          "coverage": 12274,
+          "share": 9784,
+          "loss_upper": -498,
+          "mean": 7695811
+        },
+        "minimum_changes": {
+          "dispatch": 10965,
+          "interlock": 4544,
+          "amend": 2512,
+          "unfilled": 11062,
+          "coverage": 5721,
+          "share": 5219,
+          "loss_upper": null
+        },
+        "first_failure": 2512,
+        "first_criteria": [
+          "amend"
+        ],
+        "nonpositive_mean": 11024
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "dispatch": 975271,
+          "interlock": 3244866,
+          "amend": 1527562,
+          "unfilled": 2523272,
+          "coverage": 15812,
+          "share": 3017,
+          "loss_upper": -2559,
+          "mean": 8270971
+        },
+        "minimum_changes": {
+          "dispatch": 3725,
+          "interlock": 8616,
+          "amend": 8269,
+          "unfilled": 4836,
+          "coverage": 9259,
+          "share": 604,
+          "loss_upper": 626
+        },
+        "first_failure": 604,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 8910
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "dispatch": 47684090,
+          "interlock": 47989717,
+          "amend": 47924049,
+          "unfilled": 47600780,
+          "coverage": 9011,
+          "share": 4516,
+          "loss_upper": -899,
+          "mean": 191198636
+        },
+        "minimum_changes": {
+          "dispatch": 3966,
+          "interlock": 4557,
+          "amend": 3787,
+          "unfilled": 3709,
+          "coverage": 2458,
+          "share": 904,
+          "loss_upper": 2286
+        },
+        "first_failure": 904,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 4035
+      },
+      {
+        "suite": "long",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "dispatch": 271611183,
+          "interlock": 273596440,
+          "amend": 274902536,
+          "unfilled": 268564414,
+          "coverage": 15680,
+          "share": 4285,
+          "loss_upper": -2279,
+          "mean": 1088674573
+        },
+        "minimum_changes": {
+          "dispatch": 8471,
+          "interlock": 11458,
+          "amend": 11622,
+          "unfilled": 8267,
+          "coverage": 9127,
+          "share": 858,
+          "loss_upper": 906
+        },
+        "first_failure": 858,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 9558
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "ticket": 6814561,
+          "release": 8133038,
+          "rewrite": 2842241,
+          "absent": 17392771,
+          "coverage": 12274,
+          "share": 9784,
+          "loss_upper": -498,
+          "mean": 35182611
+        },
+        "minimum_changes": {
+          "ticket": 11038,
+          "release": 4637,
+          "rewrite": 2596,
+          "absent": 10793,
+          "coverage": 5721,
+          "share": 5219,
+          "loss_upper": null
+        },
+        "first_failure": 2596,
+        "first_criteria": [
+          "rewrite"
+        ],
+        "nonpositive_mean": 11107
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "ticket": 3337793,
+          "release": 12944631,
+          "rewrite": 6307695,
+          "absent": 10348050,
+          "coverage": 15812,
+          "share": 3017,
+          "loss_upper": -2559,
+          "mean": 32938169
+        },
+        "minimum_changes": {
+          "ticket": 2776,
+          "release": 8117,
+          "rewrite": 8221,
+          "absent": 4042,
+          "coverage": 9259,
+          "share": 604,
+          "loss_upper": 626
+        },
+        "first_failure": 604,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 8993
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "guarded",
+        "installed": {
+          "ticket": 49544456,
+          "release": 51651362,
+          "rewrite": 51918824,
+          "absent": 47646367,
+          "coverage": 9011,
+          "share": 4516,
+          "loss_upper": -899,
+          "mean": 200761009
+        },
+        "minimum_changes": {
+          "ticket": 3735,
+          "release": 4574,
+          "rewrite": 3763,
+          "absent": 2693,
+          "coverage": 2458,
+          "share": 904,
+          "loss_upper": 2286
+        },
+        "first_failure": 904,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 4236
+      },
+      {
+        "suite": "short",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "targeted",
+        "peer": "local",
+        "installed": {
+          "ticket": 264217326,
+          "release": 274148979,
+          "rewrite": 280523006,
+          "absent": 246533134,
+          "coverage": 15680,
+          "share": 4285,
+          "loss_upper": -2279,
+          "mean": 1065422445
+        },
+        "minimum_changes": {
+          "ticket": 8198,
+          "release": 11181,
+          "rewrite": 11725,
+          "absent": 7616,
+          "coverage": 9127,
+          "share": 858,
+          "loss_upper": 906
+        },
+        "first_failure": 858,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 8268
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "installed": {
+          "parcel": 1880086,
+          "switch": 1074140,
+          "overwrite": 692103,
+          "blank": 4071927,
+          "coverage": 6836,
+          "share": 416,
+          "loss_upper": -1284,
+          "mean": 7718256
+        },
+        "minimum_changes": {
+          "parcel": 2007,
+          "switch": 621,
+          "overwrite": 661,
+          "blank": 2036,
+          "coverage": 283,
+          "share": 84,
+          "loss_upper": 1901
+        },
+        "first_failure": 84,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1557
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "local",
+        "installed": {
+          "parcel": 3152669,
+          "switch": 11290269,
+          "overwrite": 9799725,
+          "blank": 10555420,
+          "coverage": 14451,
+          "share": 9431,
+          "loss_upper": -1004,
+          "mean": 34798083
+        },
+        "minimum_changes": {
+          "parcel": 3548,
+          "switch": 9057,
+          "overwrite": 8911,
+          "blank": 5744,
+          "coverage": 7898,
+          "share": 2123,
+          "loss_upper": 2181
+        },
+        "first_failure": 2123,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 8115
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "installed": {
+          "parcel": 46518538,
+          "switch": 47249056,
+          "overwrite": 44734318,
+          "blank": 42306084,
+          "coverage": 6829,
+          "share": 699,
+          "loss_upper": -1226,
+          "mean": 180807996
+        },
+        "minimum_changes": {
+          "parcel": 1456,
+          "switch": 1460,
+          "overwrite": 1371,
+          "blank": 1431,
+          "coverage": 276,
+          "share": 140,
+          "loss_upper": 1959
+        },
+        "first_failure": 140,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1429
+      },
+      {
+        "suite": "double",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "local",
+        "installed": {
+          "parcel": 265150255,
+          "switch": 275051715,
+          "overwrite": 276199160,
+          "blank": 252665113,
+          "coverage": 12340,
+          "share": 8020,
+          "loss_upper": -864,
+          "mean": 1069066243
+        },
+        "minimum_changes": {
+          "parcel": 8310,
+          "switch": 8398,
+          "overwrite": 8386,
+          "blank": 8305,
+          "coverage": 5787,
+          "share": 1782,
+          "loss_upper": 2321
+        },
+        "first_failure": 1782,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 8366
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "installed": {
+          "curtain": 5677006,
+          "hinge": 3287816,
+          "fuse": 1613426,
+          "phantom": 10307817,
+          "coverage": 6836,
+          "share": 416,
+          "loss_upper": -1284,
+          "mean": 20886065
+        },
+        "minimum_changes": {
+          "curtain": 2086,
+          "hinge": 459,
+          "fuse": 346,
+          "phantom": 2241,
+          "coverage": 283,
+          "share": 84,
+          "loss_upper": 1901
+        },
+        "first_failure": 84,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1619
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 1,
+        "buyer": "pooled",
+        "peer": "local",
+        "installed": {
+          "curtain": 1321803,
+          "hinge": 41492684,
+          "fuse": 36396152,
+          "phantom": 9843279,
+          "coverage": 14451,
+          "share": 9726,
+          "loss_upper": -945,
+          "mean": 89053918
+        },
+        "minimum_changes": {
+          "curtain": 375,
+          "hinge": 8893,
+          "fuse": 8907,
+          "phantom": 1571,
+          "coverage": 7898,
+          "share": 2215,
+          "loss_upper": 2240
+        },
+        "first_failure": 375,
+        "first_criteria": [
+          "curtain"
+        ],
+        "nonpositive_mean": 8263
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "guarded",
+        "installed": {
+          "curtain": 43007101,
+          "hinge": 43596620,
+          "fuse": 33251360,
+          "phantom": 28700646,
+          "coverage": 6829,
+          "share": 699,
+          "loss_upper": -1226,
+          "mean": 148555727
+        },
+        "minimum_changes": {
+          "curtain": 1525,
+          "hinge": 1426,
+          "fuse": 1018,
+          "phantom": 1492,
+          "coverage": 276,
+          "share": 140,
+          "loss_upper": 1959
+        },
+        "first_failure": 140,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 1349
+      },
+      {
+        "suite": "single",
+        "panel": "blackout",
+        "budget": 2,
+        "buyer": "pooled",
+        "peer": "local",
+        "installed": {
+          "curtain": 227857740,
+          "hinge": 273104102,
+          "fuse": 279320007,
+          "phantom": 165396521,
+          "coverage": 12340,
+          "share": 4810,
+          "loss_upper": -1506,
+          "mean": 945678370
+        },
+        "minimum_changes": {
+          "curtain": 8013,
+          "hinge": 8463,
+          "fuse": 8397,
+          "phantom": 7822,
+          "coverage": 5787,
+          "share": 963,
+          "loss_upper": 1679
+        },
+        "first_failure": 963,
+        "first_criteria": [
+          "share"
+        ],
+        "nonpositive_mean": 8301
+      }
+    ]
+  }
+}

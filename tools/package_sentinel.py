@@ -26,7 +26,8 @@ COMPACT = ("READ-EVIDENCE.md","VERDICT-v11.md","PROTOCOL-v11.md","configs/freeze
            "configs/sentinel-v11.json","configs/sentinel-policy.json","docs/v11-cohort.md",
            "docs/v11-diagnostic-plan.md","docs/v11-transfer-plan.md","docs/v11-planning.md","docs/v11-audit.md",
            "tools/__init__.py","tools/sentinel_summary.py","runs/v11/receipt.json",
-           "tools/pooled_summary.py","tools/pooled_certificates.py","runs/v11-placements.bin.gz",
+           "tools/pooled_summary.py","tools/pooled_certificates.py","tools/pooled_sensitivity.py",
+           "docs/pooled-sensitivity.md","runs/v11-placements.bin.gz",
            "runs/pooled-placements.bin.gz","PROTOCOL-pooled.md","docs/pooled-diagnostics.md",
            "docs/pooled-stability-plan.md",
            "configs/pooled.json","configs/pooled-policy.json","configs/freeze-pooled.json",
@@ -155,7 +156,7 @@ def check_evidence(archive,prefix,files):
     with TemporaryDirectory() as tmp:
         parent = Path(tmp)/prefix
         certificate_data = ("docs/v11/ceiling.json","docs/v11/frontier.json","docs/v11/joint.json",
-                            "docs/pooled/bounds.json","docs/pooled/certificates.json")
+                            "docs/pooled/bounds.json","docs/pooled/certificates.json","docs/pooled/sensitivity.json")
         for name in (*COMPACT,*certificate_data):
             path = parent/name
             path.parent.mkdir(exist_ok=True,parents=True)
@@ -173,8 +174,9 @@ def check_evidence(archive,prefix,files):
         check(rec["checks"]==paired["checks"] and len(rec["rows"])==256 and
               rec["overlap"]==paired["overlap"],"compact follow-up differs")
         verified += len(rec["rows"])
-        cmd = [sys.executable,"-B","-S","-m","tools.pooled_certificates"]
-        subprocess.run(cmd,cwd=parent,env=env,check=True)
+        for name in ("pooled_certificates","pooled_sensitivity"):
+            cmd = [sys.executable,"-B","-S","-m","tools."+name]
+            subprocess.run(cmd,cwd=parent,env=env,check=True)
     return verified
 
 
