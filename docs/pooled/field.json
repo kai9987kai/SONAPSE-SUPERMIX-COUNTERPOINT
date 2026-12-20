@@ -1,0 +1,15 @@
+{
+  "format": "counterpoint.pooled.field.v1",
+  "receipt": "b8a6ed2c530a1ba4fe838e5c1cb5338745a93ab3cdefd0958fb312102b3137b7",
+  "reader": "c429107d9b420f4b61534f17ab15f01dfb8c9dc0b919e3eb2f215e82fdc85e5b",
+  "checker": "22b852a173b4e6518768e30ca84715232c95892ccda4c5c6abf526b241ad5ccc",
+  "audit": "b7cffb8bc52317a498f9afea52a47143540a17394d5b1c6b34b72b51b9050f68",
+  "plans": 131072,
+  "prefixes": 1881039,
+  "block": 256,
+  "installed_tables": 262144,
+  "all_placement_tables": 1048576,
+  "plan_blocks": "51b92bc82839e1fcc020936f9320c9445cfa2171a60cf364a5c76078a59d245e",
+  "smallest": 3169,
+  "largest": 4516
+}

@@ -1,0 +1,38 @@
+{
+  "format": "counterpoint-v11-field",
+  "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+  "checker": "4bb837d3c6f898d6cd0ca0756c81544fc4aa72d1d713588ed327b5ae7e124a4f",
+  "reader": "15d0142b046a713429032d0cc10c8e09a610d8403a26b8ac44e4b1103025cd29",
+  "placements": "d5c990609df1854035a2b50157d68828b82834a3d8502ae26177a8628ed975a5",
+  "plan_hashes_sha256": "9dcba20a168d7f93d3a9634bf10edc60771514d0155862b0c444539bf35b7cb0",
+  "seeds": 16384,
+  "panels": [
+    "pulse",
+    "blackout",
+    "duplex",
+    "rotary",
+    "eclipse",
+    "outage",
+    "ring",
+    "tile",
+    "paired"
+  ],
+  "workloads": [
+    "inspected",
+    "standard"
+  ],
+  "plans": 147456,
+  "smallest_bytes": 2743,
+  "largest_bytes": 6713,
+  "installed_tables": 589824,
+  "hypothetical_schedules": [
+    "pulse",
+    "blackout",
+    "duplex",
+    "rotary",
+    "eclipse",
+    "outage"
+  ],
+  "hypothetical_prefixes": 2746821,
+  "hypothetical_tables": 1572864
+}

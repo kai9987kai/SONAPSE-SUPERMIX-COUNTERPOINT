@@ -34,6 +34,8 @@ All files here describe a local synthetic experiment. Hashes link the released f
 
 | Check | What the independent implementation matched |
 |---|---|
+| [Prepared plans](v11/field.json) | All 147,456 plans on nine supported schedules, 589,824 installed tables and 1,572,864 hypothetical tables on the six timed schedules. The check visited 2,746,821 hypothetical answer prefixes. |
+| [Earlier selectors](v11/continuity.json) | Reused V9 on Pulse and Blackout and V10 on all 15 overlapping schedules. All 28,573,696 paid questions and 7,143,424 deployed controllers matched the original implementations. |
 | [Physical acquisitions](v11/audit.json) | All 44,564,480 device questions, 11,141,120 deployed controllers, 2,040 paired comparisons and 6,120 intervals. There were zero unknown decision contexts. |
 | [Input grammar](v11/inputs.json) | 3,678,208 distinct histories and constituent jobs across the new inputs including validation, with 2,017,024 earlier entries for comparison. The two practice corpora begin with RESET and all evaluation histories and constituent jobs begin differently. |
 | [Component counts](v11/parts.json) | 25,165,824 individual member outcomes, including terminal actions and first faults, over 24 programs and 524,288 inspected pairs. |
@@ -53,6 +55,7 @@ The [independent follow-up reader](../tools/audit_pooled.py) checks setup and fr
 
 | Check | What the independent implementation matched |
 |---|---|
+| [Prepared Pooled plans](pooled/field.json) | 131,072 plans, 1,881,039 answer prefixes and 262,144 recorded deployments. The hypothetical orientation check covered 1,048,576 tables. |
 | [Buyers](pooled/buyers.json) | 3,670,016 paid questions, 1,835,008 deployments and 1,048,576 exact-result protections. All observed public menus were listed. |
 | [Inputs](pooled/jobs.json) | 262,144 original pairs and their 262,144 inspected versions, including the shared jobs, crossing order and 1,441,792 distinct new histories and constituents checked against 6,274,816 earlier entries. |
 | [Statistics](pooled/intervals.json) | 256 contrasts, with all 20,000 shared draws, exact win and loss limits and gate decisions. The 178 distinct device profiles preserve the multiplicity of each assignment. |

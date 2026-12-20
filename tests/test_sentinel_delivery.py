@@ -171,6 +171,22 @@ class Independent(unittest.TestCase):
 
 
 class ReleaseIntegrity(unittest.TestCase):
+    def test_both_rate_checks_per_summary_including_null_results(self):
+        from tools.check_sentinel_release import rate_inventory
+        panels = json.loads((ROOT/"docs/pooled/rate-bound.json").read_bytes())["panels"]
+        rows = [(panel,peer,r["known"]["through"],r["shared"]["through"],"")
+                for panel,settings in panels.items() for peer,r in settings.items()]
+        self.assertEqual(rate_inventory(rows,panels),8)
+        self.assertIn(("blackout","guarded",None,None,""),rows)
+        with self.assertRaisesRegex(ValueError,"missing"):
+            rate_inventory(rows[1:],panels)
+        with self.assertRaisesRegex(ValueError,"duplicate"):
+            rate_inventory(rows[:-1]+[rows[0]],panels)
+        with self.assertRaisesRegex(ValueError,"different"):
+            rate_inventory([("blackout","guarded",None,0,"")],panels)
+        with self.assertRaisesRegex(ValueError,"unexpected"):
+            rate_inventory([("other","guarded",None,None,"")],panels)
+
     def test_sealed_inventory_rejects_added_missing_and_changed_members(self):
         from tools.check_sentinel_release import check_archive
         with TemporaryDirectory() as parent:

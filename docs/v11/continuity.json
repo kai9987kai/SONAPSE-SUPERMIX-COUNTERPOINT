@@ -1,0 +1,60 @@
+{
+  "format": "counterpoint-v11-continuity",
+  "mode": "locked",
+  "checker": "d93d4d821dda186b0a7150b531b36990e2693f6da64945e02146da38f9f6d99f",
+  "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+  "seeds": 16384,
+  "budgets": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "table_ids": "8f3ab912590a068dacb941922036500550a2ede7ba31faa059c2e05b7a080821",
+  "earlier": {
+    "v10": {
+      "source": "3dba615a978e9a1ae35e34e01594d9f90c752a8141a048109dfcddafb3039d7f",
+      "panels": [
+        "pulse",
+        "blackout",
+        "duplex",
+        "rotary",
+        "ring",
+        "tile",
+        "paired",
+        "stress",
+        "scan",
+        "fixture",
+        "open",
+        "burst",
+        "static",
+        "shuffled",
+        "cold"
+      ],
+      "arms": [
+        "targeted",
+        "local",
+        "myopic",
+        "peak",
+        "entropy",
+        "random",
+        "guarded"
+      ],
+      "deployments": 6881280
+    },
+    "v9": {
+      "source": "ce37295e4a138f75d796e00472f8583c0a130d38335891b3ef129f8a4ea9376c",
+      "panels": [
+        "pulse",
+        "blackout"
+      ],
+      "arms": [
+        "targeted",
+        "local"
+      ],
+      "deployments": 262144
+    }
+  },
+  "deployed": 7143424,
+  "purchased_questions": 28573696
+}

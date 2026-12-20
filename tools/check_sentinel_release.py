@@ -159,6 +159,21 @@ def check_matched_exports(run,stamp):
     return len(cases)
 
 
+def rate_inventory(rows,panels):
+    """Each summary row reports two checks. A null exclusion is still a result."""
+    expected = {(panel,peer,mode) for panel in ("pulse","blackout")
+                for peer in ("guarded","both") for mode in ("known","shared")}
+    observed = {}
+    for panel,peer,known,shared,_ in rows:
+        for mode,end in (("known",known),("shared",shared)):
+            key = panel,peer,mode
+            require(key in expected and key not in observed,"unexpected or duplicate rate check")
+            require(panels[panel][peer][mode]["through"]==end,"different rate check")
+            observed[key] = end
+    require(observed.keys()==expected,"missing protected inspection-rate checks")
+    return len(observed)
+
+
 def check_followup():
     """Check the independent follow-up and keep its receipt and decisions distinct."""
     from tools.pooled_summary import summarize as paired_summary
@@ -284,7 +299,7 @@ def check_followup():
     from tools.pooled_rate_bound import verify as verify_limits
     limits = read(reports/"rate-bound.json")
     pin(ROOT/"tools/pooled_rate_search.py",limits["solver"])
-    require(len(verify_limits(limits))==8,"missing protected inspection-rate checks")
+    rate_checks = rate_inventory(verify_limits(limits),limits["panels"])
     playback = read(reports/"traces.json")
     pin(ROOT/"tools/paired_traces_check.cjs",playback["checker"])
     pin(ROOT/"demo/paired-replay.js",playback["reader"])
@@ -322,7 +337,7 @@ def check_followup():
             "paired native architectures disagree")
     return dict(receipt=stamp,registered=len(freeze["files"]),members=count,seeds=paired["seeds"],
                 pairs=paired["pairs"],variants=paired["variants"],checks=paired["checks"],
-                exports=check_matched_exports(run,stamp),
+                exports=check_matched_exports(run,stamp),rate_checks=rate_checks,
                 deployments=buyers["deployments"],steps_per_build=steps,overlap=paired["overlap"])
 
 
