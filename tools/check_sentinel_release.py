@@ -287,6 +287,15 @@ def check_followup():
             playback["projected"]==24*24*jobs["matched"] and playback["examples"]>0 and
             playback["replayed"]==playback["examples"]*96 and
             playback["matrices"]<=playback["filled"]<=9*playback["matrices"],"paired replay coverage")
+    stream = read(reports/"live.json")
+    pin(ROOT/"tools/paired_live_check.cjs",stream["checker"])
+    pin(ROOT/"demo/paired-live.js",stream["library"])
+    pin(ROOT/"demo/live.js",stream["lab"])
+    require(stream["receipt"]==stamp and stream["deployments"]==buyers["deployments"] and
+            stream["aliases"]==65536*2*5*2*3 and stream["transfers"]==160 and
+            stream["ticks"]==62994 and stream["practice"]==560 and stream["engine"]==playback["engine"] and
+            stream["reader"]==playback["reader"] and stream["ids"]==js["data"] and
+            stream["examples"]==playback["data"],"matched Live transfers")
     builds = []
     steps = 48*sum(x["ticks"]+2*x["pairs"] for x in read(run/"jobs.json")["blocks"].values())
     for arch in ("arm64","x64"):
@@ -326,7 +335,7 @@ def index():
     paired = check_followup()
     paths = set()
     for pattern in ("docs/pooled*","docs/pooled/*","tools/*pooled*.py",
-                    "tools/paired_browser_check.cjs","tools/paired_traces_check.cjs","tools/paired_rates_check.cjs",
+                    "tools/paired_browser_check.cjs","tools/paired_traces_check.cjs","tools/paired_rates_check.cjs","tools/paired_live_check.cjs",
                     "tests/test_pooled*.py","prepared_pooled.py","targeted_replay.py","runs/pooled-mixture.bin.gz",
                     "configs/freeze-pooled.json","configs/pooled*.json","PROTOCOL-pooled.md",
                     "demo/paired*","REPRODUCE.md","README.md","docs/v11-*","docs/v11/*","examples/v11/**/*","tools/*sentinel*.py",

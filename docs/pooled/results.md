@@ -74,7 +74,7 @@ Keep Targeted and Guarded fixed in both columns. Adding checks can only take awa
 
 On short Pulse at two replays the checks cost Targeted 3.5668 points and Guarded 4.3563. The **0.7895-point difference** turns a loss into a win. The checks actually reduce Targeted's lead at Pulse 1 and Blackout 2. The associated counts below illustrate why the forecast matters.
 
-* [Pulse 2, device 801005](../../demo/paired.html?buyer=targeted&peer=guarded&panel=pulse&length=double&budget=2&seed=801005&pin=1&inspect=parcel&pattern=7#pairedLab) goes from 3,278 fewer complete pairs to 1,190 more. On Parcel / Dispatch pair 129 both pass the original job. Guarded first misses at tick 130 with the checks.
+* [Pulse 2, device 801005](../../demo/paired.html?buyer=targeted&peer=guarded&panel=pulse&length=double&budget=2&seed=801005&pin=1&inspect=parcel&pattern=7#pairedLab) goes from 3,278 fewer complete pairs to 1,190 more. On Parcel / Dispatch pair 129 both pass the original job. Guarded first misses at [tick 130 in Live](../../demo/live.html?study=paired&buyer=targeted&length=double&archive=paired&inspect=parcel&pattern=7&checks=2&tick=130#v11=801005,2,guarded,pulse) with the checks.
 * [Blackout 2, device 801052](../../demo/paired.html?buyer=targeted&peer=guarded&panel=blackout&length=double&budget=2&seed=801052&inspect=parcel&pattern=2#pairedLab) loses both times. Guarded leads by 7,920 and 1,938. On pair 11 Targeted fails at tick 151 without checks and 134 with them.
 * [Pulse 1, device 801014](../../demo/paired.html?buyer=pooled&peer=guarded&panel=pulse&length=single&budget=1&seed=801014&inspect=hinge&pattern=5#pairedLab) shows the opposite reversal with Pooled, from 5,288 more to 3,857 fewer. On Hinge / Release pair 99 only Pooled misses the second inspection.
 

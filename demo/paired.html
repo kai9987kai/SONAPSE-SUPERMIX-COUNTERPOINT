@@ -13,6 +13,7 @@
   <script defer src="paired-rateview.js"></script>
   <script defer src="live-engine.js"></script>
   <script defer src="paired-replay.js"></script>
+  <script defer src="paired-live.js"></script>
   <script defer src="paired.js"></script>
 </head>
 <body>
@@ -120,6 +121,8 @@
           <p id="selection" role="status"></p>
           <div class="tableWrap"><table id="seedScores" aria-label="Complete pairs for this device"></table></div>
           <label class="pin"><input type="checkbox" id="hold">Keep this seed when comparing</label>
+          <div class="exports"><a class="primary" id="startMatchedLive" hidden>Run this device in Live ↗</a></div>
+          <p class="note">Practice uses the selected controllers on fresh browser examples. It leaves the study unchanged.</p>
         </div>
       </div>
       <details id="profiles">
@@ -174,6 +177,7 @@
           <input type="range" min="1" max="279" step="1" id="frame" aria-label="Pair tick">
           <div class="tableWrap" aria-live="polite"><table id="pairTrace" aria-label="Actions and state changes for both histories"></table></div>
           <p class="note" id="jobSummary"></p>
+          <div class="exports"><a class="primary" id="liveAtTick" hidden>Open this tick in Live ↗</a></div>
         </div>
       </details>
     </section>

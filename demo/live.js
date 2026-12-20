@@ -7,9 +7,10 @@ function startLab(data, preset) {
   const isV11 = data.version === 11;
   const limit = isV11 ? 279 : 256;
   const scenarios = isV11 ? {...E.scenarios, inspections:"Checked writes · practice"} : E.scenarios;
-  const name = arm => isV11 && arm==="targeted" ? (data.workload==="standard" ? "Standard" : "Targeted") :
-    isV11 && arm==="inspected" && data.workload==="standard" ? "Targeted" :
-    arm[0].toUpperCase() + arm.slice(1).replaceAll("_", " ");
+  const formatName = arm => arm[0].toUpperCase() + arm.slice(1).replaceAll("_", " ");
+  const name = arm => data.paired && arm==="targeted" ? formatName(data.buyer) :
+    isV11 && arm==="targeted" ? (data.workload==="standard" ? "Standard" : "Targeted") :
+    isV11 && arm==="inspected" && data.workload==="standard" ? "Targeted" : formatName(arm);
   const title = kind => ({custom: "Custom test", imported: "Imported test", linked: "Linked case",
                          example: "Shortest example"})[kind] || scenarios[kind];
   const make = (parent, tag, text = "", cls = "") => {
@@ -34,13 +35,14 @@ function startLab(data, preset) {
   } else options("seed", data.seeds.map(k => [k, k]));
   options("budget", data.budgets.map(k => [k, k]));
   options("scenario", Object.entries(scenarios));
-  if (isV11 && data.workload === "inspected") $("scenario").value = "inspections";
+  if (isV11 && (data.workload==="inspected" || (data.paired && ["targeted","mean"].includes(data.buyer))))
+    $("scenario").value = "inspections";
   options("peer", available.map(m => [m, name(m)]));
   $("peer").value = "predictive";
   $("budget").value = data.primary;
   if (preset) {
     const [seed,budget,peer] = preset;
-    const edition = "V" + data.version;
+    const edition = data.paired ? "V11 · Matched jobs" : "V" + data.version;
     if (preset.length !== 3 || !data.seeds.map(String).includes(seed) ||
         !data.budgets.map(String).includes(budget) || !available.includes(peer)) {
       throw Error("Invalid " + edition + " model selection. Reopen a seed from " + edition + " results.");
@@ -223,7 +225,13 @@ function startLab(data, preset) {
 
   function mount() {
     const {run, cfg} = view;
-    if (data.version >= 5) {
+    if (data.paired) {
+      const links=data.links(cfg);
+      $("version").textContent="Matched jobs · "+name(data.panel)+" · "+name("targeted");
+      $("swapEdition").textContent="Switch to "+name(links.panel);
+      $("swapEdition").href=links.swap;
+      $("report").href=links.report;
+    } else if (data.version >= 5) {
       const panels = data.version >= 6 ? globalThis["CP_MODELS_V" + data.version].panels : globalThis.CP_MODELS_V5;
       const keys = Object.keys(panels);
       const panel = keys[(keys.indexOf(data.panel)+1)%keys.length];
@@ -510,7 +518,8 @@ function startLab(data, preset) {
         $("report").href = "balance.html?"+query+"#"+data.panel;
       }
       inspect({words:cfg.words,number:cfg.number,kind:"linked"},cfg,cfg.tick);
-      feedback("Archived V" + data.version + " " + archive + " pair " + cfg.number + ". Stream scores are unchanged.");
+      feedback((data.paired ? "Matched job · "+data.description+" ·" : "Archived V" + data.version + " " + archive) +
+        " pair " + cfg.number + ". Stream scores are unchanged.");
     }
   } else if (example === "peer" || example === "target") {
     $("compare").open = true;
@@ -533,7 +542,24 @@ function labFailure(error) {
 
 // Load only the requested edition's controller library.
 const editionHash = /^#v([3-9]|10|11)=/.exec(location.hash);
-if (editionHash) {
+if (new URLSearchParams(location.search).get("study")==="paired") {
+  // The two large matched archives are needed only for this URL.
+  const loadPart=src=>new Promise((resolve,reject)=>{
+    const script=document.createElement("script");
+    script.src=src;
+    script.onload=resolve;
+    script.onerror=()=>reject(Error("Missing "+src));
+    document.head.append(script);
+  });
+  Promise.all(["paired-data.js","paired-examples.js","paired-replay.js"].map(loadPart)).then(()=>{
+    if (editionHash?.[1]!=="11") throw Error("Open a seed from Matched jobs.");
+    const preset=location.hash.slice(editionHash[0].length).split(",");
+    const panel=preset.pop();
+    const registry=MatchedLive.registry(globalThis.PairedStudy,globalThis.PairedExamples,LiveEngine,pairedPlayback);
+    const data=registry.activate(panel,preset,new URLSearchParams(location.search));
+    startLab(data,preset);
+  }).catch(labFailure);
+} else if (editionHash) {
   const version = Number(editionHash[1]);
   const script = document.createElement("script");
   const filename = editions[version] + "-models.js";

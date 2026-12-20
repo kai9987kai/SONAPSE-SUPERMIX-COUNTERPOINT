@@ -227,6 +227,14 @@ function openPaired(data) {
     if ($("mixture").open) q.set("rate",$("rate").value);
     if ($("profiles").open) q.set("profile","1");
     if (lab) lab.save(q);
+    if (typeof MatchedLive!=="undefined") {
+      const selected={...current,seed:data.first+chosen};
+      $("startMatchedLive").href=MatchedLive.href(selected);
+      $("startMatchedLive").hidden=false;
+      const tickLink=$("liveAtTick");
+      tickLink.hidden=!q.has("pattern") || !q.has("tick");
+      if (!tickLink.hidden) tickLink.href=MatchedLive.href(selected,q);
+    }
     const url=new URL(location.href);
     url.search=q.toString();
     try { history.replaceState(null,"",url); } catch (_) { /* file URL in a restricted viewer */ }
