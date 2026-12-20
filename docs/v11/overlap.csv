@@ -1,0 +1,145 @@
+workload,comparator,suites,schedules,checks,seeds,won_all,won_any,won_some_never_lost,tied_all,lost_any,lost_all
+inspected,guarded,long,pulse,2,16384,165,3148,2993,13111,280,0
+inspected,guarded,long,blackout,2,16384,854,4120,3773,12264,347,0
+inspected,guarded,long,pulse blackout,4,16384,0,5837,5324,10433,627,0
+inspected,guarded,short,pulse,2,16384,165,3148,2993,13111,280,0
+inspected,guarded,short,blackout,2,16384,854,4120,3773,12264,347,0
+inspected,guarded,short,pulse blackout,4,16384,0,5837,5324,10433,627,0
+inspected,guarded,long short,pulse,4,16384,165,3148,2993,13111,280,0
+inspected,guarded,long short,blackout,4,16384,854,4120,3773,12264,347,0
+inspected,guarded,long short,pulse blackout,8,16384,0,5837,5324,10433,627,0
+inspected,local,long,pulse,2,16384,2468,4240,4085,11551,748,0
+inspected,local,long,blackout,2,16384,2139,4396,3166,11988,1230,0
+inspected,local,long,pulse blackout,4,16384,1201,6451,4757,9649,1978,0
+inspected,local,short,pulse,2,16384,2468,4240,4085,11551,748,0
+inspected,local,short,blackout,2,16384,2139,4396,3166,11988,1230,0
+inspected,local,short,pulse blackout,4,16384,1201,6451,4757,9649,1978,0
+inspected,local,long short,pulse,4,16384,2468,4240,4085,11551,748,0
+inspected,local,long short,blackout,4,16384,2139,4396,3166,11988,1230,0
+inspected,local,long short,pulse blackout,8,16384,1201,6451,4757,9649,1978,0
+inspected,balanced,long,pulse,2,16384,858,4959,4804,10883,697,0
+inspected,balanced,long,blackout,2,16384,1177,3995,3278,12210,896,0
+inspected,balanced,long,pulse blackout,4,16384,693,5954,4903,9913,1568,0
+inspected,balanced,short,pulse,2,16384,858,4959,4804,10883,697,0
+inspected,balanced,short,blackout,2,16384,1177,3995,3278,12210,896,0
+inspected,balanced,short,pulse blackout,4,16384,693,5954,4903,9913,1568,0
+inspected,balanced,long short,pulse,4,16384,858,4959,4804,10883,697,0
+inspected,balanced,long short,blackout,4,16384,1177,3995,3278,12210,896,0
+inspected,balanced,long short,pulse blackout,8,16384,693,5954,4903,9913,1568,0
+inspected,mean,long,pulse,2,16384,0,703,688,14271,1425,0
+inspected,mean,long,blackout,2,16384,0,913,341,14314,1729,330
+inspected,mean,long,pulse blackout,4,16384,0,1616,988,12631,2765,0
+inspected,mean,short,pulse,2,16384,0,703,688,14271,1425,0
+inspected,mean,short,blackout,2,16384,0,913,341,14314,1729,330
+inspected,mean,short,pulse blackout,4,16384,0,1616,988,12631,2765,0
+inspected,mean,long short,pulse,4,16384,0,703,688,14271,1425,0
+inspected,mean,long short,blackout,4,16384,0,913,341,14314,1729,330
+inspected,mean,long short,pulse blackout,8,16384,0,1616,988,12631,2765,0
+inspected,myopic,long,pulse,2,16384,2651,9913,8519,5353,2512,0
+inspected,myopic,long,blackout,2,16384,4723,10283,8751,4300,3333,892
+inspected,myopic,long,pulse blackout,4,16384,709,13878,9427,1909,5048,0
+inspected,myopic,short,pulse,2,16384,2651,9913,8519,5353,2512,0
+inspected,myopic,short,blackout,2,16384,4723,10283,8751,4300,3333,892
+inspected,myopic,short,pulse blackout,4,16384,709,13878,9427,1909,5048,0
+inspected,myopic,long short,pulse,4,16384,2651,9913,8519,5353,2512,0
+inspected,myopic,long short,blackout,4,16384,4723,10283,8751,4300,3333,892
+inspected,myopic,long short,pulse blackout,8,16384,709,13878,9427,1909,5048,0
+inspected,peak,long,pulse,2,16384,2651,9913,8519,5353,2512,0
+inspected,peak,long,blackout,2,16384,4723,10283,8751,4300,3333,892
+inspected,peak,long,pulse blackout,4,16384,709,13878,9427,1909,5048,0
+inspected,peak,short,pulse,2,16384,2651,9913,8519,5353,2512,0
+inspected,peak,short,blackout,2,16384,4723,10283,8751,4300,3333,892
+inspected,peak,short,pulse blackout,4,16384,709,13878,9427,1909,5048,0
+inspected,peak,long short,pulse,4,16384,2651,9913,8519,5353,2512,0
+inspected,peak,long short,blackout,4,16384,4723,10283,8751,4300,3333,892
+inspected,peak,long short,pulse blackout,8,16384,709,13878,9427,1909,5048,0
+inspected,entropy,long,pulse,2,16384,2928,10331,8855,4748,2781,162
+inspected,entropy,long,blackout,2,16384,7957,10423,9294,4431,2659,464
+inspected,entropy,long,pulse blackout,4,16384,1960,13197,9696,2654,4034,0
+inspected,entropy,short,pulse,2,16384,2928,10331,8855,4748,2781,162
+inspected,entropy,short,blackout,2,16384,7957,10423,9294,4431,2659,464
+inspected,entropy,short,pulse blackout,4,16384,1960,13197,9696,2654,4034,0
+inspected,entropy,long short,pulse,4,16384,2928,10331,8855,4748,2781,162
+inspected,entropy,long short,blackout,4,16384,7957,10423,9294,4431,2659,464
+inspected,entropy,long short,pulse blackout,8,16384,1960,13197,9696,2654,4034,0
+inspected,random,long,pulse,2,16384,8917,14423,13202,1659,1523,45
+inspected,random,long,blackout,2,16384,10574,13887,13026,2244,1114,153
+inspected,random,long,pulse blackout,4,16384,7090,15132,12823,1142,2419,13
+inspected,random,short,pulse,2,16384,8914,14423,13199,1659,1526,45
+inspected,random,short,blackout,2,16384,10574,13887,13026,2244,1114,153
+inspected,random,short,pulse blackout,4,16384,7090,15132,12823,1142,2419,13
+inspected,random,long short,pulse,4,16384,8914,14423,13199,1659,1526,45
+inspected,random,long short,blackout,4,16384,10574,13887,13026,2244,1114,153
+inspected,random,long short,pulse blackout,8,16384,7090,15132,12823,1142,2419,13
+original,guarded,double,pulse,2,16384,80,2766,2754,13152,478,0
+original,guarded,double,blackout,2,16384,0,2051,1829,14333,222,0
+original,guarded,double,pulse blackout,4,16384,0,3827,3593,12091,700,0
+original,guarded,single,pulse,2,16384,80,2766,2754,13152,478,0
+original,guarded,single,blackout,2,16384,0,2051,1829,14333,222,0
+original,guarded,single,pulse blackout,4,16384,0,3827,3593,12091,700,0
+original,guarded,double single,pulse,4,16384,80,2766,2754,13152,478,0
+original,guarded,double single,blackout,4,16384,0,2051,1829,14333,222,0
+original,guarded,double single,pulse blackout,8,16384,0,3827,3593,12091,700,0
+original,local,double,pulse,2,16384,2344,5933,5921,10061,402,0
+original,local,double,blackout,2,16384,1989,3549,3148,12835,401,0
+original,local,double,pulse blackout,4,16384,717,6468,5973,9608,803,0
+original,local,single,pulse,2,16384,2344,5933,5921,10061,402,0
+original,local,single,blackout,2,16384,2168,3549,3327,12835,222,0
+original,local,single,pulse blackout,4,16384,896,6468,6152,9608,624,0
+original,local,double single,pulse,4,16384,2344,5933,5921,10061,402,0
+original,local,double single,blackout,4,16384,1989,3549,3148,12835,401,0
+original,local,double single,pulse blackout,8,16384,717,6468,5973,9608,803,0
+original,balanced,double,pulse,2,16384,773,1588,1576,14074,734,0
+original,balanced,double,blackout,2,16384,536,1145,766,15060,558,0
+original,balanced,double,pulse blackout,4,16384,0,2664,2273,12819,1292,0
+original,balanced,single,pulse,2,16384,773,1588,1576,14074,734,0
+original,balanced,single,blackout,2,16384,536,1145,766,15060,558,0
+original,balanced,single,pulse blackout,4,16384,0,2664,2273,12819,1292,0
+original,balanced,double single,pulse,4,16384,773,1588,1576,14074,734,0
+original,balanced,double single,blackout,4,16384,536,1145,766,15060,558,0
+original,balanced,double single,pulse blackout,8,16384,0,2664,2273,12819,1292,0
+original,mean,double,pulse,2,16384,0,4823,4665,10102,1617,85
+original,mean,double,blackout,2,16384,0,2790,1763,11969,2652,854
+original,mean,double,pulse blackout,4,16384,0,5520,3511,8819,4054,0
+original,mean,single,pulse,2,16384,0,4823,4665,10102,1617,85
+original,mean,single,blackout,2,16384,0,2790,1763,11969,2652,854
+original,mean,single,pulse blackout,4,16384,0,5520,3511,8819,4054,0
+original,mean,double single,pulse,4,16384,0,4823,4665,10102,1617,85
+original,mean,double single,blackout,4,16384,0,2790,1763,11969,2652,854
+original,mean,double single,pulse blackout,8,16384,0,5520,3511,8819,4054,0
+original,myopic,double,pulse,2,16384,3543,11217,10409,4256,1719,0
+original,myopic,double,blackout,2,16384,5019,9681,8899,4172,3313,1307
+original,myopic,double,pulse blackout,4,16384,743,13964,9988,1937,4459,0
+original,myopic,single,pulse,2,16384,3372,11209,10230,4256,1898,0
+original,myopic,single,blackout,2,16384,5019,9681,8899,4172,3313,1307
+original,myopic,single,pulse blackout,4,16384,665,13964,9815,1937,4632,0
+original,myopic,double single,pulse,4,16384,3327,11217,10185,4256,1943,0
+original,myopic,double single,blackout,4,16384,5019,9681,8899,4172,3313,1307
+original,myopic,double single,pulse blackout,8,16384,637,13964,9770,1937,4677,0
+original,peak,double,pulse,2,16384,3543,11217,10409,4256,1719,0
+original,peak,double,blackout,2,16384,5019,9681,8899,4172,3313,1307
+original,peak,double,pulse blackout,4,16384,743,13964,9988,1937,4459,0
+original,peak,single,pulse,2,16384,3372,11209,10230,4256,1898,0
+original,peak,single,blackout,2,16384,5019,9681,8899,4172,3313,1307
+original,peak,single,pulse blackout,4,16384,665,13964,9815,1937,4632,0
+original,peak,double single,pulse,4,16384,3327,11217,10185,4256,1943,0
+original,peak,double single,blackout,4,16384,5019,9681,8899,4172,3313,1307
+original,peak,double single,pulse blackout,8,16384,637,13964,9770,1937,4677,0
+original,entropy,double,pulse,2,16384,3683,11570,9963,4317,2104,0
+original,entropy,double,blackout,2,16384,8360,10077,9494,4362,2528,704
+original,entropy,double,pulse blackout,4,16384,2453,13422,9843,2547,3994,0
+original,entropy,single,pulse,2,16384,3286,11572,9568,4317,2499,0
+original,entropy,single,blackout,2,16384,8196,10077,9330,4362,2692,704
+original,entropy,single,pulse blackout,4,16384,1929,13422,9276,2547,4561,0
+original,entropy,double single,pulse,4,16384,3215,11572,9495,4317,2572,0
+original,entropy,double single,blackout,4,16384,8196,10077,9330,4362,2692,704
+original,entropy,double single,pulse blackout,8,16384,1890,13422,9223,2547,4614,0
+original,random,double,pulse,2,16384,8802,14569,13297,1668,1419,27
+original,random,double,blackout,2,16384,10787,13165,12418,2266,1700,821
+original,random,double,pulse blackout,4,16384,7058,15144,12412,1137,2835,14
+original,random,single,pulse,2,16384,8314,14549,12789,1668,1927,27
+original,random,single,blackout,2,16384,10747,13165,12378,2266,1740,821
+original,random,single,pulse blackout,4,16384,6540,15142,11867,1137,3380,14
+original,random,double single,pulse,4,16384,8275,14569,12750,1668,1966,27
+original,random,double single,blackout,4,16384,10747,13165,12378,2266,1740,821
+original,random,double single,pulse blackout,8,16384,6501,15144,11828,1137,3419,14

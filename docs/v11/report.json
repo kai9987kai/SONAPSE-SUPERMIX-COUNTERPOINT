@@ -1,0 +1,19 @@
+{
+  "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+  "rows": {
+    "curve": 2720,
+    "family": 28560,
+    "comparisons": 2040,
+    "overlap": 144,
+    "decisions": 68
+  },
+  "files": {
+    "curve.csv": "c90ad47153b626f7314734932a25eded19258194361e53e09ef81ac61e8d51a3",
+    "family.csv": "d6ebc909b89075ea9a371821870c589b5f3c5309d95e17823b8099a2e9b0a091",
+    "comparisons.csv": "a5e74b93138421d3bf4e4587901370bd74ef17d589f087482ff037e74e1ffd4a",
+    "overlap.csv": "30e6a31622703cb2e4493227480e19c6c628191321085776164e538f41145c6e",
+    "decisions.csv": "c7909cdcd26b08572707d6790908d6dbaff54460e47b7069cb82f2a313d84457",
+    "results.md": "656cc11e46fc2f7e9f4d5fa430b9624c07bc2b5db991398551a1f02034b8df0d"
+  },
+  "generator": "b8905277ac8ad2adcd7f3df32d7bec20059fdbdd9fa35ef810a34a2b282b9ce6"
+}

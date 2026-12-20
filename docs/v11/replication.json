@@ -1,0 +1,39 @@
+{
+  "analysis": "secondary",
+  "mode": "locked",
+  "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+  "plan": "12328c32e3c76ba6046d01ce793ebcca2a44a6eadb95281ab7b7712ef04a2ecc",
+  "generator": "6939297e2fed345832b90ef0ecd68e8ca0b53d59fbc55ba6973c55230e97f522",
+  "seed": 61379611,
+  "replicates": 20000,
+  "quantiles": [
+    0.00625,
+    0.025,
+    0.975
+  ],
+  "sets": {
+    "full": {
+      "profiles": 125,
+      "seeds": 16384,
+      "first": 401001,
+      "last": 417384,
+      "pairs": 655360
+    },
+    "first": {
+      "profiles": 125,
+      "seeds": 8192,
+      "first": 401001,
+      "last": 409192,
+      "pairs": 327680
+    },
+    "second": {
+      "profiles": 124,
+      "seeds": 8192,
+      "first": 409193,
+      "last": 417384,
+      "pairs": 327680
+    }
+  },
+  "comparisons": 96,
+  "table": "99d356861f69358dd06dfbea4ef1adf7ee75355fb4ded12403e97ff2a3bd2559"
+}

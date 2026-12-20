@@ -1,0 +1,121 @@
+{
+  "analysis": "secondary",
+  "plan": "4425022bd3f2003835c8b6540fd364d83569c93147f4d55c4c0bd317d5d6fade",
+  "checker": "ff2d4940099adff22a9743e07aab9e6b59c9e51391b700a8493fc7bcd4a49df2",
+  "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+  "parts": "83a45fc866df9fe4ee8eefb0a06462db8d03c9436eed659e00108c1d7ca1baa0",
+  "seed": 84126507,
+  "draws": 20000,
+  "programs": 24,
+  "cases": 524288,
+  "settings_per_job": 1024,
+  "script_passes": {
+    "recombined": [
+      32,
+      16,
+      8,
+      10,
+      10,
+      16,
+      0,
+      4,
+      16,
+      12,
+      16,
+      16,
+      8,
+      12,
+      16,
+      18,
+      16,
+      16,
+      4,
+      8,
+      16,
+      20,
+      16,
+      12
+    ],
+    "retry": [
+      32,
+      24,
+      20,
+      12,
+      16,
+      8,
+      8,
+      8,
+      14,
+      14,
+      20,
+      8,
+      12,
+      12,
+      14,
+      14,
+      20,
+      14,
+      12,
+      8,
+      20,
+      8,
+      20,
+      14
+    ],
+    "parity": [
+      32,
+      24,
+      32,
+      24,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      24,
+      16,
+      16,
+      16,
+      16,
+      16,
+      24,
+      16,
+      16,
+      16,
+      24,
+      16,
+      24,
+      16
+    ]
+  },
+  "table": "a38f5fa0cba91d41c69e2f8abd2b87b8fc7dd6fa2e097ce1c69c2338fe09b4b6",
+  "families": {
+    "long": [
+      "dispatch",
+      "interlock",
+      "amend",
+      "unfilled"
+    ],
+    "short": [
+      "ticket",
+      "release",
+      "rewrite",
+      "absent"
+    ]
+  },
+  "results": {
+    "recombined": {
+      "guarded": 8,
+      "local": 8
+    },
+    "retry": {
+      "guarded": 0,
+      "local": 8
+    },
+    "parity": {
+      "guarded": 1,
+      "local": 8
+    }
+  }
+}

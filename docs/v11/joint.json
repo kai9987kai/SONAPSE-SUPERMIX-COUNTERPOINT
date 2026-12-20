@@ -1,0 +1,1415 @@
+{
+  "analysis": "post-hoc conditional upper bounds",
+  "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+  "placements": "d5c990609df1854035a2b50157d68828b82834a3d8502ae26177a8628ed975a5",
+  "checker": "5e403b5446e65f719a5a32106a42dc065935bbdb8ef4a0bef137c690de4362a2",
+  "scale": 4194304,
+  "seeds": 16384,
+  "orientations": 4,
+  "panels": {
+    "pulse": {
+      "contexts": 25,
+      "inspected": {
+        "guarded": {
+          "limit": 4,
+          "open_sets": [
+            "long1,long2,short1,short2"
+          ],
+          "tests": {
+            "long1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 180539471429632,
+              "upper": 180539601407512,
+              "nonzero_weights": {
+                "guarded/long/1/interlock": 4163886,
+                "guarded/long/1/share": 30418
+              }
+            },
+            "long2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 169999952576400,
+              "upper": 170002199628120,
+              "nonzero_weights": {
+                "guarded/long/2/dispatch": 351672,
+                "guarded/long/2/amend": 3838247,
+                "guarded/long/2/coverage": 4385
+              }
+            },
+            "short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 517760060227584,
+              "upper": 517760163025680,
+              "nonzero_weights": {
+                "guarded/short/1/release": 3926356,
+                "guarded/short/1/rewrite": 126748,
+                "guarded/short/1/share": 141200
+              }
+            },
+            "short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 552656850911232,
+              "upper": 552659716532492,
+              "nonzero_weights": {
+                "guarded/short/2/ticket": 303353,
+                "guarded/short/2/rewrite": 3877858,
+                "guarded/short/2/coverage": 12121,
+                "guarded/short/2/share": 972
+              }
+            },
+            "long1,long2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 85702831767552,
+              "upper": 85706331745720,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 531247,
+                "guarded/long/1/share": 25170,
+                "guarded/long/2/amend": 3630187,
+                "guarded/long/2/coverage": 7700
+              }
+            },
+            "long1,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 180539471429632,
+              "upper": 180539601407512,
+              "nonzero_weights": {
+                "guarded/long/1/interlock": 4163886,
+                "guarded/long/1/share": 30418
+              }
+            },
+            "long1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 170613214543872,
+              "upper": 170614357602104,
+              "nonzero_weights": {
+                "guarded/long/1/interlock": 2988328,
+                "guarded/long/1/share": 71589,
+                "guarded/short/2/rewrite": 1126429,
+                "guarded/short/2/coverage": 7958
+              }
+            },
+            "long2,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 91091353206784,
+              "upper": 91093538465968,
+              "nonzero_weights": {
+                "guarded/long/2/amend": 4149188,
+                "guarded/long/2/coverage": 8800,
+                "guarded/short/1/coverage": 2001,
+                "guarded/short/1/share": 34315
+              }
+            },
+            "long2,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 169999952576400,
+              "upper": 170002199628120,
+              "nonzero_weights": {
+                "guarded/long/2/dispatch": 351672,
+                "guarded/long/2/amend": 3838247,
+                "guarded/long/2/coverage": 4385
+              }
+            },
+            "short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 226332284033320,
+              "upper": 226334216085772,
+              "nonzero_weights": {
+                "guarded/short/1/rewrite": 653465,
+                "guarded/short/1/share": 87820,
+                "guarded/short/2/rewrite": 3428795,
+                "guarded/short/2/coverage": 24224
+              }
+            },
+            "long1,long2,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 85702511951872,
+              "upper": 85706331745720,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 531247,
+                "guarded/long/1/share": 25170,
+                "guarded/long/2/amend": 3630187,
+                "guarded/long/2/coverage": 7700
+              }
+            },
+            "long1,long2,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 85702569099264,
+              "upper": 85706331745720,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 531247,
+                "guarded/long/1/share": 25170,
+                "guarded/long/2/amend": 3630187,
+                "guarded/long/2/coverage": 7700
+              }
+            },
+            "long1,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 170613214543872,
+              "upper": 170614357602104,
+              "nonzero_weights": {
+                "guarded/long/1/interlock": 2988328,
+                "guarded/long/1/share": 71589,
+                "guarded/short/2/rewrite": 1126429,
+                "guarded/short/2/coverage": 7958
+              }
+            },
+            "long2,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 91091353206784,
+              "upper": 91093538465968,
+              "nonzero_weights": {
+                "guarded/long/2/amend": 4149188,
+                "guarded/long/2/coverage": 8800,
+                "guarded/short/1/coverage": 2001,
+                "guarded/short/1/share": 34315
+              }
+            },
+            "long1,long2,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 85702831767552,
+              "upper": 85706331745720,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 531247,
+                "guarded/long/1/share": 25170,
+                "guarded/long/2/amend": 3630187,
+                "guarded/long/2/coverage": 7700
+              }
+            }
+          }
+        },
+        "with_local": {
+          "limit": 4,
+          "open_sets": [
+            "long1,long2,short1,short2"
+          ],
+          "tests": {
+            "long1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 180539471429632,
+              "upper": 180539601407512,
+              "nonzero_weights": {
+                "guarded/long/1/interlock": 4163886,
+                "guarded/long/1/share": 30418
+              }
+            },
+            "long2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 113425047879680,
+              "upper": 113428857706908,
+              "nonzero_weights": {
+                "guarded/long/2/amend": 4166537,
+                "local/long/1/share": 16721,
+                "local/long/2/share": 11046
+              }
+            },
+            "short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 250157400343780,
+              "upper": 250157458966912,
+              "nonzero_weights": {
+                "guarded/short/1/share": 61408,
+                "local/long/1/dispatch": 4132896
+              }
+            },
+            "short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 250997568566220,
+              "upper": 250998841405864,
+              "nonzero_weights": {
+                "guarded/short/2/rewrite": 1032509,
+                "local/long/1/dispatch": 3143802,
+                "local/long/1/loss": 8875,
+                "local/long/2/share": 9118
+              }
+            },
+            "long1,long2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 77978118651904,
+              "upper": 77980523407616,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 364091,
+                "guarded/long/1/share": 17250,
+                "guarded/long/2/amend": 3802881,
+                "local/long/2/share": 10082
+              }
+            },
+            "long1,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 180539471429632,
+              "upper": 180539601407512,
+              "nonzero_weights": {
+                "guarded/long/1/interlock": 4163886,
+                "guarded/long/1/share": 30418
+              }
+            },
+            "long1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 163431113496600,
+              "upper": 163432302920592,
+              "nonzero_weights": {
+                "guarded/long/1/interlock": 1707460,
+                "guarded/long/1/share": 40904,
+                "guarded/short/2/rewrite": 2426956,
+                "guarded/short/2/coverage": 9795,
+                "local/long/2/share": 9189
+              }
+            },
+            "long2,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 79656038694912,
+              "upper": 79658577224584,
+              "nonzero_weights": {
+                "guarded/long/2/amend": 4154942,
+                "guarded/short/1/coverage": 3335,
+                "guarded/short/1/share": 25011,
+                "local/long/2/share": 11016
+              }
+            },
+            "long2,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 113424421355520,
+              "upper": 113428857706908,
+              "nonzero_weights": {
+                "guarded/long/2/amend": 4166537,
+                "local/long/1/share": 16721,
+                "local/long/2/share": 11046
+              }
+            },
+            "short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 196680793194496,
+              "upper": 196683012598228,
+              "nonzero_weights": {
+                "guarded/short/1/share": 44105,
+                "guarded/short/2/rewrite": 2400765,
+                "local/long/1/dispatch": 1728233,
+                "local/long/2/share": 21201
+              }
+            },
+            "long1,long2,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 77978118651904,
+              "upper": 77980523407616,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 364091,
+                "guarded/long/1/share": 17250,
+                "guarded/long/2/amend": 3802881,
+                "local/long/2/share": 10082
+              }
+            },
+            "long1,long2,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 77978118651904,
+              "upper": 77980523407616,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 364091,
+                "guarded/long/1/share": 17250,
+                "guarded/long/2/amend": 3802881,
+                "local/long/2/share": 10082
+              }
+            },
+            "long1,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 163430291996672,
+              "upper": 163432302920592,
+              "nonzero_weights": {
+                "guarded/long/1/interlock": 1707460,
+                "guarded/long/1/share": 40904,
+                "guarded/short/2/rewrite": 2426956,
+                "guarded/short/2/coverage": 9795,
+                "local/long/2/share": 9189
+              }
+            },
+            "long2,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 79656038694912,
+              "upper": 79658577224584,
+              "nonzero_weights": {
+                "guarded/long/2/amend": 4154942,
+                "guarded/short/1/coverage": 3335,
+                "guarded/short/1/share": 25011,
+                "local/long/2/share": 11016
+              }
+            },
+            "long1,long2,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 77978118651904,
+              "upper": 77980523407616,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 364091,
+                "guarded/long/1/share": 17250,
+                "guarded/long/2/amend": 3802881,
+                "local/long/2/share": 10082
+              }
+            }
+          }
+        }
+      },
+      "original": {
+        "guarded": {
+          "limit": 2,
+          "open_sets": [
+            "double1,single1"
+          ],
+          "tests": {
+            "double1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 82852751736832,
+              "upper": 82852823529064,
+              "nonzero_weights": {
+                "guarded/double/1/switch": 3845737,
+                "guarded/double/1/share": 348567
+              }
+            },
+            "double2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053167542272,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 153721860017560,
+              "upper": 153722192782652,
+              "nonzero_weights": {
+                "guarded/single/1/hinge": 3190349,
+                "guarded/single/1/coverage": 52536,
+                "guarded/single/1/share": 951419
+              }
+            },
+            "single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053289439232,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/single/2/coverage": 1864135,
+                "guarded/single/2/share": 2330169
+              }
+            },
+            "double1,double2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053359562752,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double1,single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 82852751736832,
+              "upper": 82852823529064,
+              "nonzero_weights": {
+                "guarded/double/1/switch": 3845737,
+                "guarded/double/1/share": 348567
+              }
+            },
+            "double1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053181632512,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/single/2/coverage": 1864135,
+                "guarded/single/2/share": 2330169
+              }
+            },
+            "double2,single1": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053238648832,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double2,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053358907392,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "single1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053168721920,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/single/2/coverage": 1864135,
+                "guarded/single/2/share": 2330169
+              }
+            },
+            "double1,double2,single1": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053248675840,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double1,double2,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053168459776,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double1,single1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053301366784,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/single/2/coverage": 1864135,
+                "guarded/single/2/share": 2330169
+              }
+            },
+            "double2,single1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053218529280,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double1,double2,single1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053189693440,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            }
+          }
+        },
+        "with_local": {
+          "limit": 1,
+          "open_sets": [
+            "double1"
+          ],
+          "tests": {
+            "double1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 35961570590720,
+              "upper": 35961593378368,
+              "nonzero_weights": {
+                "guarded/double/1/switch": 3247336,
+                "guarded/double/1/share": 65078,
+                "local/single/1/phantom": 881890
+              }
+            },
+            "double2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053199130624,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "single1": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -55766642154660,
+              "upper": -55766608759060,
+              "nonzero_weights": {
+                "guarded/single/1/hinge": 2842077,
+                "guarded/single/1/share": 198605,
+                "local/single/1/phantom": 1153622
+              }
+            },
+            "single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053278494720,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/single/2/coverage": 1864135,
+                "guarded/single/2/share": 2330169
+              }
+            },
+            "double1,double2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053223903232,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double1,single1": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -55766967123968,
+              "upper": -55766608759060,
+              "nonzero_weights": {
+                "guarded/double/1/share": 198605,
+                "guarded/single/1/hinge": 2842077,
+                "local/single/1/phantom": 1153622
+              }
+            },
+            "double1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053509967872,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/single/2/coverage": 1864135,
+                "guarded/single/2/share": 2330169
+              }
+            },
+            "double2,single1": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053214072832,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double2,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053430996992,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "single1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053413957632,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/single/2/coverage": 1864135,
+                "guarded/single/2/share": 2330169
+              }
+            },
+            "double1,double2,single1": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053210140672,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double1,double2,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053344358400,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double1,single1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053336494080,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/single/2/coverage": 1864135,
+                "guarded/single/2/share": 2330169
+              }
+            },
+            "double2,single1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053257981952,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            },
+            "double1,double2,single1,single2": {
+              "status": "excluded",
+              "denominator": 90071992547409920,
+              "lower": -3051053333479424,
+              "upper": -3051052938821632,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 1864135,
+                "guarded/double/2/share": 2330169
+              }
+            }
+          }
+        }
+      }
+    },
+    "blackout": {
+      "contexts": 20,
+      "inspected": {
+        "guarded": {
+          "limit": 4,
+          "open_sets": [
+            "long1,long2,short1,short2"
+          ],
+          "tests": {
+            "long1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 153063318443560,
+              "upper": 153063325875160,
+              "nonzero_weights": {
+                "guarded/long/1/dispatch": 421774,
+                "guarded/long/1/amend": 3772530
+              }
+            },
+            "long2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 9479052287670520,
+              "upper": 9479053184885148,
+              "nonzero_weights": {
+                "guarded/long/2/interlock": 9561,
+                "guarded/long/2/unfilled": 1581440,
+                "guarded/long/2/share": 2603303
+              }
+            },
+            "short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 614634146513440,
+              "upper": 614634147020800,
+              "nonzero_weights": {
+                "guarded/short/1/rewrite": 4194304
+              }
+            },
+            "short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 9627186732879500,
+              "upper": 9627187237140236,
+              "nonzero_weights": {
+                "guarded/short/2/absent": 1601563,
+                "guarded/short/2/share": 2592741
+              }
+            },
+            "long1,long2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 153062959188120,
+              "upper": 153063325875160,
+              "nonzero_weights": {
+                "guarded/long/1/dispatch": 421774,
+                "guarded/long/1/amend": 3772530
+              }
+            },
+            "long1,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 153063318443560,
+              "upper": 153063325875160,
+              "nonzero_weights": {
+                "guarded/long/1/dispatch": 421774,
+                "guarded/long/1/amend": 3772530
+              }
+            },
+            "long1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 153062988316672,
+              "upper": 153063325875160,
+              "nonzero_weights": {
+                "guarded/long/1/dispatch": 421774,
+                "guarded/long/1/amend": 3772530
+              }
+            },
+            "long2,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 614073975439360,
+              "upper": 614074925897416,
+              "nonzero_weights": {
+                "guarded/long/2/dispatch": 7762,
+                "guarded/short/1/rewrite": 4186420,
+                "guarded/short/1/share": 122
+              }
+            },
+            "long2,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 9479052287670520,
+              "upper": 9479053184885148,
+              "nonzero_weights": {
+                "guarded/long/2/interlock": 9561,
+                "guarded/long/2/unfilled": 1581440,
+                "guarded/long/2/share": 2603303
+              }
+            },
+            "short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 614367320944000,
+              "upper": 614367676667408,
+              "nonzero_weights": {
+                "guarded/short/1/ticket": 5891,
+                "guarded/short/1/rewrite": 4180696,
+                "guarded/short/2/absent": 7715,
+                "guarded/short/2/share": 2
+              }
+            },
+            "long1,long2,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 153063318443560,
+              "upper": 153063325875160,
+              "nonzero_weights": {
+                "guarded/long/1/dispatch": 421774,
+                "guarded/long/1/amend": 3772530
+              }
+            },
+            "long1,long2,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 153062988316672,
+              "upper": 153063325875160,
+              "nonzero_weights": {
+                "guarded/long/1/dispatch": 421774,
+                "guarded/long/1/amend": 3772530
+              }
+            },
+            "long1,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 153062988316672,
+              "upper": 153063325875160,
+              "nonzero_weights": {
+                "guarded/long/1/dispatch": 421774,
+                "guarded/long/1/amend": 3772530
+              }
+            },
+            "long2,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 614073975439360,
+              "upper": 614074925897416,
+              "nonzero_weights": {
+                "guarded/long/2/dispatch": 7762,
+                "guarded/short/1/rewrite": 4186420,
+                "guarded/short/1/share": 122
+              }
+            },
+            "long1,long2,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 153063211401216,
+              "upper": 153063325875160,
+              "nonzero_weights": {
+                "guarded/long/1/dispatch": 421774,
+                "guarded/long/1/amend": 3772530
+              }
+            }
+          }
+        },
+        "with_local": {
+          "limit": 4,
+          "open_sets": [
+            "long1,long2,short1,short2"
+          ],
+          "tests": {
+            "long1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 138465408712704,
+              "upper": 138466161714496,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 3382591,
+                "local/long/1/dispatch": 807756,
+                "local/long/2/share": 3957
+              }
+            },
+            "long2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 201148579446784,
+              "upper": 201148800411920,
+              "nonzero_weights": {
+                "local/long/1/dispatch": 4187084,
+                "local/long/1/loss": 7220
+              }
+            },
+            "short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 201147921465344,
+              "upper": 201148800411920,
+              "nonzero_weights": {
+                "local/long/1/dispatch": 4187084,
+                "local/long/1/loss": 7220
+              }
+            },
+            "short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 201148579446784,
+              "upper": 201148800411920,
+              "nonzero_weights": {
+                "local/long/1/dispatch": 4187084,
+                "local/long/1/loss": 7220
+              }
+            },
+            "long1,long2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 138465408712704,
+              "upper": 138466161714496,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 3382591,
+                "local/long/1/dispatch": 807756,
+                "local/long/2/share": 3957
+              }
+            },
+            "long1,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 138465408712704,
+              "upper": 138466161714496,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 3382591,
+                "local/long/1/dispatch": 807756,
+                "local/long/2/share": 3957
+              }
+            },
+            "long1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 138465764078280,
+              "upper": 138466161714496,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 3382591,
+                "local/long/1/dispatch": 807756,
+                "local/long/2/share": 3957
+              }
+            },
+            "long2,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 201148579446784,
+              "upper": 201148800411920,
+              "nonzero_weights": {
+                "local/long/1/dispatch": 4187084,
+                "local/long/1/loss": 7220
+              }
+            },
+            "long2,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 201148508143616,
+              "upper": 201148800411920,
+              "nonzero_weights": {
+                "local/long/1/dispatch": 4187084,
+                "local/long/1/loss": 7220
+              }
+            },
+            "short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 201148579446784,
+              "upper": 201148800411920,
+              "nonzero_weights": {
+                "local/long/1/dispatch": 4187084,
+                "local/long/1/loss": 7220
+              }
+            },
+            "long1,long2,short1": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 138465408712704,
+              "upper": 138466161714496,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 3382591,
+                "local/long/1/dispatch": 807756,
+                "local/long/2/share": 3957
+              }
+            },
+            "long1,long2,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 138465369915392,
+              "upper": 138466161714496,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 3382591,
+                "local/long/1/dispatch": 807756,
+                "local/long/2/share": 3957
+              }
+            },
+            "long1,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 138465369915392,
+              "upper": 138466161714496,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 3382591,
+                "local/long/1/dispatch": 807756,
+                "local/long/2/share": 3957
+              }
+            },
+            "long2,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 201148276777840,
+              "upper": 201148800411920,
+              "nonzero_weights": {
+                "local/long/1/dispatch": 4187084,
+                "local/long/1/loss": 7220
+              }
+            },
+            "long1,long2,short1,short2": {
+              "status": "open",
+              "denominator": 360287970189639680,
+              "lower": 138465093615616,
+              "upper": 138466161714496,
+              "nonzero_weights": {
+                "guarded/long/1/amend": 3382591,
+                "local/long/1/dispatch": 807756,
+                "local/long/2/share": 3957
+              }
+            }
+          }
+        }
+      },
+      "original": {
+        "guarded": {
+          "limit": 4,
+          "open_sets": [
+            "double1,double2,single1,single2"
+          ],
+          "tests": {
+            "double1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 71276822790144,
+              "upper": 71277509177376,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4099278,
+                "guarded/double/1/coverage": 42234,
+                "guarded/double/1/share": 52792
+              }
+            },
+            "double2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 2486193676185120,
+              "upper": 2486193788529952,
+              "nonzero_weights": {
+                "guarded/double/2/blank": 1757951,
+                "guarded/double/2/share": 2436353
+              }
+            },
+            "single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 217579026382848,
+              "upper": 217579768233776,
+              "nonzero_weights": {
+                "guarded/single/1/curtain": 621329,
+                "guarded/single/1/fuse": 3318941,
+                "guarded/single/1/phantom": 37198,
+                "guarded/single/1/coverage": 103819,
+                "guarded/single/1/share": 113017
+              }
+            },
+            "single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 2021603681868800,
+              "upper": 2021603725145980,
+              "nonzero_weights": {
+                "guarded/single/2/phantom": 4015689,
+                "guarded/single/2/share": 178615
+              }
+            },
+            "double1,double2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70802882887680,
+              "upper": 70803425837632,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4085144,
+                "guarded/double/1/coverage": 41589,
+                "guarded/double/1/share": 55104,
+                "guarded/double/2/share": 12467
+              }
+            },
+            "double1,single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 71276855623680,
+              "upper": 71277509177376,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4099278,
+                "guarded/double/1/coverage": 42234,
+                "guarded/double/1/share": 52792
+              }
+            },
+            "double1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70802906677248,
+              "upper": 70803425837632,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4085144,
+                "guarded/double/1/coverage": 41589,
+                "guarded/double/1/share": 55104,
+                "guarded/single/2/share": 12467
+              }
+            },
+            "double2,single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 209414260850688,
+              "upper": 209414656011076,
+              "nonzero_weights": {
+                "guarded/double/2/share": 383102,
+                "guarded/single/1/curtain": 1781987,
+                "guarded/single/1/fuse": 1299948,
+                "guarded/single/1/phantom": 500622,
+                "guarded/single/1/coverage": 100155,
+                "guarded/single/1/share": 128490
+              }
+            },
+            "double2,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 2021603681868800,
+              "upper": 2021603725145980,
+              "nonzero_weights": {
+                "guarded/double/2/share": 178615,
+                "guarded/single/2/phantom": 4015689
+              }
+            },
+            "single1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 209414141902848,
+              "upper": 209414656011076,
+              "nonzero_weights": {
+                "guarded/single/1/curtain": 1781987,
+                "guarded/single/1/fuse": 1299948,
+                "guarded/single/1/phantom": 500622,
+                "guarded/single/1/coverage": 100155,
+                "guarded/single/1/share": 128490,
+                "guarded/single/2/share": 383102
+              }
+            },
+            "double1,double2,single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70802882887680,
+              "upper": 70803425837632,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4085144,
+                "guarded/double/1/coverage": 41589,
+                "guarded/double/1/share": 55104,
+                "guarded/double/2/share": 12467
+              }
+            },
+            "double1,double2,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70802891735040,
+              "upper": 70803425837632,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4085144,
+                "guarded/double/1/coverage": 41589,
+                "guarded/double/1/share": 55104,
+                "guarded/double/2/share": 12467
+              }
+            },
+            "double1,single1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70802882887680,
+              "upper": 70803425837632,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4085144,
+                "guarded/double/1/coverage": 41589,
+                "guarded/double/1/share": 55104,
+                "guarded/single/2/share": 12467
+              }
+            },
+            "double2,single1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 209414312689664,
+              "upper": 209414656011076,
+              "nonzero_weights": {
+                "guarded/double/2/share": 383102,
+                "guarded/single/1/curtain": 1781987,
+                "guarded/single/1/fuse": 1299948,
+                "guarded/single/1/phantom": 500622,
+                "guarded/single/1/coverage": 100155,
+                "guarded/single/1/share": 128490
+              }
+            },
+            "double1,double2,single1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70802882887680,
+              "upper": 70803425837632,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4085144,
+                "guarded/double/1/coverage": 41589,
+                "guarded/double/1/share": 55104,
+                "guarded/single/2/share": 12467
+              }
+            }
+          }
+        },
+        "with_local": {
+          "limit": 4,
+          "open_sets": [
+            "double1,double2,single1,single2"
+          ],
+          "tests": {
+            "double1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 71267136503808,
+              "upper": 71268437088684,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4053155,
+                "guarded/double/1/coverage": 43166,
+                "guarded/double/1/share": 53048,
+                "local/single/1/curtain": 44935
+              }
+            },
+            "double2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 209467715354624,
+              "upper": 209467802996420,
+              "nonzero_weights": {
+                "guarded/double/2/share": 112525,
+                "local/double/1/parcel": 4081779
+              }
+            },
+            "single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 146138746847232,
+              "upper": 146138825552296,
+              "nonzero_weights": {
+                "guarded/single/1/fuse": 1404605,
+                "guarded/single/1/coverage": 125549,
+                "guarded/single/1/share": 129312,
+                "local/single/1/curtain": 2534838
+              }
+            },
+            "single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 209467715354624,
+              "upper": 209467802996420,
+              "nonzero_weights": {
+                "guarded/single/2/share": 112525,
+                "local/double/1/parcel": 4081779
+              }
+            },
+            "double1,double2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70641817550848,
+              "upper": 70642674672572,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4029761,
+                "guarded/double/1/coverage": 42082,
+                "guarded/double/1/share": 56916,
+                "guarded/double/2/share": 20869,
+                "local/single/1/curtain": 44676
+              }
+            },
+            "double1,single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 71267064676352,
+              "upper": 71268437088684,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4053155,
+                "guarded/double/1/coverage": 43166,
+                "guarded/double/1/share": 53048,
+                "local/single/1/curtain": 44935
+              }
+            },
+            "double1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70641817550848,
+              "upper": 70642674672572,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4029761,
+                "guarded/double/1/coverage": 42082,
+                "guarded/double/1/share": 56916,
+                "guarded/single/2/share": 20869,
+                "local/single/1/curtain": 44676
+              }
+            },
+            "double2,single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 96238486355968,
+              "upper": 96239023143852,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 16281,
+                "guarded/double/2/share": 710024,
+                "guarded/single/1/coverage": 87848,
+                "guarded/single/1/share": 292828,
+                "local/single/1/curtain": 3087323
+              }
+            },
+            "double2,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 209467715354624,
+              "upper": 209467802996420,
+              "nonzero_weights": {
+                "guarded/single/2/share": 112525,
+                "local/double/1/parcel": 4081779
+              }
+            },
+            "single1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 96238465056768,
+              "upper": 96239023143852,
+              "nonzero_weights": {
+                "guarded/single/1/coverage": 87848,
+                "guarded/single/1/share": 292828,
+                "guarded/single/2/coverage": 16281,
+                "guarded/single/2/share": 710024,
+                "local/single/1/curtain": 3087323
+              }
+            },
+            "double1,double2,single1": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70641817550848,
+              "upper": 70642674672572,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4029761,
+                "guarded/double/1/coverage": 42082,
+                "guarded/double/1/share": 56916,
+                "guarded/double/2/share": 20869,
+                "local/single/1/curtain": 44676
+              }
+            },
+            "double1,double2,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70641817550848,
+              "upper": 70642674672572,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4029761,
+                "guarded/double/1/coverage": 42082,
+                "guarded/double/1/share": 56916,
+                "guarded/double/2/share": 20869,
+                "local/single/1/curtain": 44676
+              }
+            },
+            "double1,single1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70641817550848,
+              "upper": 70642674672572,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4029761,
+                "guarded/double/1/coverage": 42082,
+                "guarded/double/1/share": 56916,
+                "guarded/single/2/share": 20869,
+                "local/single/1/curtain": 44676
+              }
+            },
+            "double2,single1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 96238486355968,
+              "upper": 96239023143852,
+              "nonzero_weights": {
+                "guarded/double/2/coverage": 16281,
+                "guarded/double/2/share": 710024,
+                "guarded/single/1/coverage": 87848,
+                "guarded/single/1/share": 292828,
+                "local/single/1/curtain": 3087323
+              }
+            },
+            "double1,double2,single1,single2": {
+              "status": "open",
+              "denominator": 90071992547409920,
+              "lower": 70641902157824,
+              "upper": 70642674672572,
+              "nonzero_weights": {
+                "guarded/double/1/overwrite": 4029761,
+                "guarded/double/1/coverage": 42082,
+                "guarded/double/1/share": 56916,
+                "guarded/single/2/share": 20869,
+                "local/single/1/curtain": 44676
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

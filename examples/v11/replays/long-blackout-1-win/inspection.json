@@ -1,0 +1,50 @@
+{
+  "mode": "locked",
+  "receipt": "db08aa6abc39417b871155b105386c6470fa5722193d0af1adb2ae0f0d976129",
+  "panel": "blackout",
+  "seed": 401002,
+  "budget": 1,
+  "workload": "inspected",
+  "candidate": "targeted",
+  "peer": "guarded",
+  "programs": {
+    "targeted": 1,
+    "guarded": 23
+  },
+  "pair": 557444,
+  "shard": "dispatch-0",
+  "family": "dispatch",
+  "index": 387,
+  "ticks": 273,
+  "first_error_tick": {
+    "targeted": null,
+    "guarded": 127
+  },
+  "public_ports": [
+    "SWAP",
+    "CANCEL",
+    "IDLE",
+    "ARM"
+  ],
+  "costs": {
+    "targeted": {
+      "labels": 74,
+      "unique": 74,
+      "ticks": 253
+    },
+    "guarded": {
+      "labels": 74,
+      "unique": 74,
+      "ticks": 250
+    }
+  },
+  "live": "live.html?workload=inspected#v11=401002,1,guarded,blackout",
+  "sha256": {
+    "guarded.cpt": "c6d2ee452a6b5e3e2c64059afe696110ebc484f007ac439f6bb6b98504496aaa",
+    "pair.json": "2aef2c1391a602947781cdc549ed134b88aeef06968f135bdfa4d814cfc1ad89",
+    "questions.csv": "a88bd2bd936dfa9f014648e73d390e46e878d6963f25a1ca043e0332c6f1b2ab",
+    "reference.cpt": "4cd65164026dafb8994b93d8cec84b7d18ee8e79729fba582be6b7b1c1586239",
+    "targeted.cpt": "aa89228b145831d1e4c4dc0668e03bdfb2b7b18f46a5adb90e15bb55b80e2d89",
+    "trace.csv": "6d72494950254fcd56adf1fe62cbdccb90fc4596ddd75b668dedb412bd9ec95a"
+  }
+}
